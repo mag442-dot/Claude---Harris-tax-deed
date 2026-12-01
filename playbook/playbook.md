@@ -54,3 +54,8 @@ COMPRA FUERTE · CONDICIONAL · VIGILAR · BAJA · DESCARTADA · SOLO CERCA DE L
 - Lien federal activo confirmado sin vía de extinción.
 - Casa móvil con título personal no transferido por la venta y valor que depende de ella.
 - Zonificación que impide el uso objetivo (p. ej. dúplex) sin posibilidad de variance razonable.
+
+## Estado "SALE CANCELLED" (aprendido el 2026-12-01)
+- La lista web del condado (hctax.net/Property/listings/taxsalelisting) NO muestra el estado de cancelacion; `fetch_harris_list.py` no lo detecta, asi que la rutina diaria reportaba 0 retiradas aunque muchas ventas ya estaban canceladas. El estado solo aparece en las listas fisicas que el Constable pega en la sala (sello "SALE CANCELLED", "LIST IS CURRENT AS OF ...").
+- Registro manual: `runs/<sale_id>/estado_en_sala.csv` (lo arma el analista a partir de fotos que mande Miguel). Dia 2026-12-01: 10 de las 25 aprobadas aparecian canceladas en las fotos (P1-P4); P5-P8 sin foto.
+- Antes de la siguiente venta: pedir a Miguel/Constable la lista de cancelaciones mas reciente, o revisar la lista la manana de la venta.
