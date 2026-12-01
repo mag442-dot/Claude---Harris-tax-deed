@@ -59,3 +59,8 @@ COMPRA FUERTE · CONDICIONAL · VIGILAR · BAJA · DESCARTADA · SOLO CERCA DE L
 - La lista web del condado (hctax.net/Property/listings/taxsalelisting) NO muestra el estado de cancelacion; `fetch_harris_list.py` no lo detecta, asi que la rutina diaria reportaba 0 retiradas aunque muchas ventas ya estaban canceladas. El estado solo aparece en las listas fisicas que el Constable pega en la sala (sello "SALE CANCELLED", "LIST IS CURRENT AS OF ...").
 - Registro manual: `runs/<sale_id>/estado_en_sala.csv` (lo arma el analista a partir de fotos que mande Miguel). Dia 2026-12-01 (fotos de P1 a P8): 16 de las 25 aprobadas aparecian canceladas (las 13 casas y 3 terrenos); solo 9 terrenos seguian vigentes.
 - Antes de la siguiente venta: pedir a Miguel/Constable la lista de cancelaciones mas reciente, o revisar la lista la manana de la venta.
+
+## Resultados observados de la subasta del 2026-12-01 (calibracion; datos dados por Miguel, sin verificar con el condado)
+- 0836200000021 (0 Laurelwood Dr, Channelview, lote 7,114 sf): vendida en $25,000. Apertura $11,860 (2.1x), valor HCAD $43,158 (0.58 del valor; el modelo usa 0.507), $3.51/sf. El modelo daba cierre esperado $21,881 y techo $29,346: el precio quedo 14% sobre el cierre esperado y por debajo del techo.
+- Bobby Burns y (un) Wedgefield: no se vendieron (confirmar cual Wedgefield). Probable paso a RESALE.
+- Registro estructurado: `runs/harris-2026-12-01/resultados_subasta.csv`.
