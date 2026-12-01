@@ -27,6 +27,8 @@ def main(argv):
     for f in sorted((run / "records").glob("*.json")):
         rec = json.loads(f.read_text())
         rv = rec.get("review") or {}
+        if str(g(rec, "intake", "hcad_homestead_on_roll") or "").lower() == "yes":
+            continue  # homestead siempre excluido (decision de Miguel), aunque tenga una revision vieja
         if not rv or "nunca COMPRA FUERTE sin esa revision" in rv.get("rationale", ""):
             continue  # no agent review
         contr = [c for c in (rv.get("contradictions") or []) if not c.startswith("[20")]   # skip auto 'cifras actualizadas' notes
