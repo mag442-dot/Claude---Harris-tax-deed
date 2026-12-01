@@ -22,115 +22,115 @@
       "value": "0 PINE BURR RD, HOUSTON, 77040",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "ANDSZEI GEDYMIN (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "ADDRESS UNKNOWN, HOUSTON, TX, 77005",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "C2",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "11456",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.2630",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "5728",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "5728",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "5728",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Land Neighborhood Section 2 11456.0000xSF $5728",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "TR 28 ABST 510 S LEWIS",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "01/02/1988",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {

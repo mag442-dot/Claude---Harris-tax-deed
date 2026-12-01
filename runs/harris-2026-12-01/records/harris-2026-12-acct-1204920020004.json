@@ -22,115 +22,115 @@
       "value": "18314 WESTLOCK ST, TOMBALL, 77377",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "SUMACEL INC (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "15019 TIMBERSHIRE CT, MAGNOLIA, TX, 77355-8023",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "4400",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.1010",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "1690",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1999",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "40040",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "238971",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "279011",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "273813",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 4400.0000xSF $40040",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 2135sf built 1999",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "01/29/2015 2015-0040801 | 04/06/2010 2010-0141536 | 07/16/2004 2004-X778367",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 4 BLK 2 WESTBOURNE SEC 3",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "01/29/2015",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,21 +139,21 @@
         {
           "year": 2025,
           "tax": 2253.5,
-          "penalties_interest": 495.77,
-          "collection_penalty": 444.82,
-          "total": 3194.09
+          "penalties_interest": 518.31,
+          "collection_penalty": 448.46,
+          "total": 3220.27
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 3194.09,
+      "value": 3220.27,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -162,40 +162,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
       "value": 0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 2253.5,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": 2253.5,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "SUMACEL INC 15019 TIMBERSHIRE CT MAGNOLIA TX 77355 18314 WESTLOCK ST LT 4 BLK 2 WESTBOURNE SEC 3",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1204920020004",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

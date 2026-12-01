@@ -22,115 +22,115 @@
       "value": "622 REGAL HOLLOW LN, HOUSTON, 77073",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "INSTINCT INVESTMENTS LLC (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "110 SAN ANTONIO ST UNIT 938, AUSTIN, TX, 78701-0033",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "5715",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.1312",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "2293",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "2004",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "43616",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "202405",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "246021",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "258061",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 5700.0000xSF $43605 | Res Improved Table Value 15.0000xSF $11",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 2728sf built 2004",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "09/05/2006 2006-0036436 | 09/08/2006 2006-0118601 | 09/29/2016 2016-RP-2016-450672",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 17 BLK 2 IMPERIAL RIDGE SEC 1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "09/29/2016",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,35 +139,35 @@
         {
           "year": 2023,
           "tax": 1460.15,
-          "penalties_interest": 671.67,
-          "collection_penalty": 352.03,
-          "total": 2483.85
+          "penalties_interest": 686.27,
+          "collection_penalty": 354.43,
+          "total": 2500.85
         },
         {
           "year": 2024,
           "tax": 2236.99,
-          "penalties_interest": 760.57,
-          "collection_penalty": 492.51,
-          "total": 3490.07
+          "penalties_interest": 782.95,
+          "collection_penalty": 496.2,
+          "total": 3516.14
         },
         {
           "year": 2025,
           "tax": 2252.88,
-          "penalties_interest": 495.62,
-          "collection_penalty": 153.69,
-          "total": 2902.19
+          "penalties_interest": 518.15,
+          "collection_penalty": 154.94,
+          "total": 2925.97
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26",
-      "note": "statement as of 11/26/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 8876.11,
+      "value": 8942.96,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -176,40 +176,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
-      "value": 2902.19,
+      "value": 2925.97,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 2252.88,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
-      "value": 5155.07,
+      "value": 5178.85,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "INSTINCT INVESTMENTS LLC 110 SAN ANTONIO ST UNIT 938 AUSTIN TX 78701 622 REGAL HOLLOW LN LT 17 BLK 2 IMPERIAL RIDGE SEC 1",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1241140020017",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

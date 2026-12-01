@@ -22,115 +22,115 @@
       "value": "1708 MANSFIELD ST, HOUSTON, 77091",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "HARPER REALTY PARTNERS LLC (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "PO BOX 6296, SAN ANTONIO, TX, 78209-0296",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "29040",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.6667",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "1020",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1946",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "267168",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "36012",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "303180",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "299234",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 29040.0000xSF $267168",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 1020sf built 1946",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "06/04/2014 2014-0289292",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "TR 7A BLK 25 HIGHLAND HEIGHTS ANNEX SEC 5",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "05/29/2026",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -138,7 +138,7 @@
       "value": null,
       "status": "blocked",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0600750000036",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
     }
   },

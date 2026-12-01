@@ -22,115 +22,115 @@
       "value": "4107 PINEBRIDGE LN, SPRING, 77388",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "ESPINOZA LEONEL (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "4107 PINEBRIDGE LN, SPRING, TX, 77388-4060",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "12939",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.2971",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "1406",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1983",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "53229",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "153014",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "206243",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "223734",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "RES (Residential Homestead)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "yes",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 6720.0000xSF $48720 | Res Improved Table Value 6219.0000xSF $4509",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 1892sf built 1983",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "10/03/2006 2006-0103243",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 15 BLK 4 BRIDGESTONE SEC 5",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "10/03/2006",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   }
 }

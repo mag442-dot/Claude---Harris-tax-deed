@@ -22,115 +22,115 @@
       "value": "13826 COLD SPRING ST, HUMBLE, 77396",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "RIVERA JORGE L (0.5000%); VILLARREAL ELISA I (0.5000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "13826 COLD SPRING ST, HUMBLE, TX, 77396-2711",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "14475",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.3323",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "1824",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1975",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "43350",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "341742",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "391861",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "386799",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 7200.0000xSF $28800 | Res Improved Table Value 7275.0000xSF $14550",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 3318sf built 1975",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "07/21/2016 2016-RP-2016-337679",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 34 BLK 6 HUMBLE ROAD PLACE SEC 2",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "07/21/2016",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,49 +139,49 @@
         {
           "year": 2021,
           "tax": 1651.46,
-          "penalties_interest": 1156.04,
-          "collection_penalty": 468.86,
-          "total": 3276.36
+          "penalties_interest": 1172.53,
+          "collection_penalty": 471.61,
+          "total": 3295.6
         },
         {
           "year": 2022,
           "tax": 1980.38,
-          "penalties_interest": 1148.62,
-          "collection_penalty": 525.2,
-          "total": 3654.2
+          "penalties_interest": 1168.42,
+          "collection_penalty": 528.53,
+          "total": 3677.33
         },
         {
           "year": 2023,
           "tax": 1951.5,
-          "penalties_interest": 897.71,
-          "collection_penalty": 476.95,
-          "total": 3326.16
+          "penalties_interest": 917.21,
+          "collection_penalty": 480.23,
+          "total": 3348.94
         },
         {
           "year": 2024,
           "tax": 2568.63,
-          "penalties_interest": 873.33,
-          "collection_penalty": 572.02,
-          "total": 4013.98
+          "penalties_interest": 899.02,
+          "collection_penalty": 576.28,
+          "total": 4043.93
         },
         {
           "year": 2025,
           "tax": 3150.62,
-          "penalties_interest": 693.13,
-          "collection_penalty": 637.39,
-          "total": 4481.14
+          "penalties_interest": 724.65,
+          "collection_penalty": 642.6,
+          "total": 4517.87
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 18751.84,
+      "value": 18883.67,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -190,40 +190,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
-      "value": 11411.7,
+      "value": 11490.8,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 3150.62,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
-      "value": 14562.32,
+      "value": 14641.42,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "RIVERA JORGE L VILLARREAL ELISA I 13826 COLD SPRING ST HUMBLE TX 77396 13826 COLD SPRING ST LT 34 BLK 6 HUMBLE ROAD PLACE SEC 2",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0835580000034",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

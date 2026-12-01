@@ -22,115 +22,115 @@
       "value": "705 MUNGER ST, PASADENA, 77506",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "HERNANDEZ RAQUEL (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "705 MUNGER ST, PASADENA, TX, 77506-3504",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "6750",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.1549",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "1462",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1944",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "57645",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "97628",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "156620",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "153348",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 5350.0000xSF $56175 | Res Improved Table Value 1400.0000xSF $1470",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 1774sf built 1944",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "01/16/2007 2007-0218621 | 01/25/2017 2017-RP-2017-35948 | 09/14/2006 2006-70218619",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 3 MCLEAN SEC 2",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "01/25/2017",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,28 +139,28 @@
         {
           "year": 2024,
           "tax": 1927.49,
-          "penalties_interest": 655.33,
-          "collection_penalty": 453.09,
-          "total": 3035.91
+          "penalties_interest": 674.62,
+          "collection_penalty": 456.49,
+          "total": 3058.6
         },
         {
           "year": 2025,
           "tax": 1915.52,
-          "penalties_interest": 421.4,
-          "collection_penalty": 408.57,
-          "total": 2745.49
+          "penalties_interest": 440.55,
+          "collection_penalty": 411.91,
+          "total": 2767.98
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 5781.4,
+      "value": 5826.58,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -172,40 +172,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
       "value": 0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 1915.52,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": 1915.52,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "HERNANDEZ RAQUEL 705 MUNGER ST PASADENA TX 77506 705 MUNGER ST LT 3 MCLEAN SEC 2",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0690740000003",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

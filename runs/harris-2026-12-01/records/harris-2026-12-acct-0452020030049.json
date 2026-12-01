@@ -22,115 +22,115 @@
       "value": "231 HAMBRICK RD, HOUSTON, 77060",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "FAIRBANKS INDUSTRIAL LLC (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "8676 TAUB ROAD, HOUSTON, TX, 77064-6603",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "115869",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "2.6600",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "2445",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1942",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "405542",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "129454",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "534996",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "555600",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Override 115869.0000xSF $405542",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 1388sf built 1947 | Residential 1325sf built 1942",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "07/05/2022 2022-RP-2022-348446 | 11/16/2005 2006-Z197146",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "TRS 8C-2 & 8F ABST 898 WCRR CO SEC 19 BLK 4",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "07/05/2022",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,28 +139,28 @@
         {
           "year": 2024,
           "tax": 5004.65,
-          "penalties_interest": 1701.58,
-          "collection_penalty": 1114.68,
-          "total": 7820.91
+          "penalties_interest": 1751.62,
+          "collection_penalty": 1122.98,
+          "total": 7879.25
         },
         {
           "year": 2025,
           "tax": 5111.93,
-          "penalties_interest": 1124.63,
-          "collection_penalty": 1034.16,
-          "total": 7270.72
+          "penalties_interest": 1175.75,
+          "collection_penalty": 1042.65,
+          "total": 7330.33
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 15091.63,
+      "value": 15209.58,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -169,40 +169,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
       "value": 0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 5111.93,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": 5111.93,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "FAIRBANKS INDUSTRIAL LLC 8676 TAUB ROAD HOUSTON TX 77064 231 HAMBRICK RD TRS 8C-2 & 8F ABST 898 WCRR CO SEC 19 BLK 4",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0452020030049",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

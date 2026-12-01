@@ -22,115 +22,115 @@
       "value": "0 LAURELWOOD DR, CHANNELVIEW, 77530",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "RODRIQUEZ R F (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "7244 AVENUE J, HOUSTON, TX, 77011-2716",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "C3",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "7193",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.1651",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "43158",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "43158",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "35965",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Vacant Table Value 7193.0000xSF $43158",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 21 BLK 1 FOREST RIVER ESTATES",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "01/02/1988",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,98 +139,98 @@
         {
           "year": 2014,
           "tax": 80.85,
-          "penalties_interest": 124.51,
-          "collection_penalty": 41.07,
-          "total": 246.43
+          "penalties_interest": 125.32,
+          "collection_penalty": 41.24,
+          "total": 247.41
         },
         {
           "year": 2015,
           "tax": 79.91,
-          "penalties_interest": 113.48,
-          "collection_penalty": 38.68,
-          "total": 232.07
+          "penalties_interest": 114.28,
+          "collection_penalty": 38.84,
+          "total": 233.03
         },
         {
           "year": 2016,
           "tax": 80.47,
-          "penalties_interest": 104.61,
-          "collection_penalty": 37.01,
-          "total": 222.09
+          "penalties_interest": 105.42,
+          "collection_penalty": 37.18,
+          "total": 223.07
         },
         {
           "year": 2017,
           "tax": 80.46,
-          "penalties_interest": 94.94,
-          "collection_penalty": 35.08,
-          "total": 210.48
+          "penalties_interest": 95.75,
+          "collection_penalty": 35.24,
+          "total": 211.45
         },
         {
           "year": 2018,
           "tax": 111.92,
-          "penalties_interest": 118.63,
-          "collection_penalty": 46.13,
-          "total": 276.68
+          "penalties_interest": 119.76,
+          "collection_penalty": 46.33,
+          "total": 278.01
         },
         {
           "year": 2019,
           "tax": 109.38,
-          "penalties_interest": 102.82,
-          "collection_penalty": 34.89,
-          "total": 247.09
+          "penalties_interest": 103.92,
+          "collection_penalty": 35.07,
+          "total": 248.37
         },
         {
           "year": 2020,
           "tax": 106.62,
-          "penalties_interest": 87.43,
-          "collection_penalty": 31.87,
-          "total": 225.92
+          "penalties_interest": 88.49,
+          "collection_penalty": 32.05,
+          "total": 227.16
         },
         {
           "year": 2021,
           "tax": 115.71,
-          "penalties_interest": 80.99,
-          "collection_penalty": 32.16,
-          "total": 228.86
+          "penalties_interest": 82.14,
+          "collection_penalty": 32.36,
+          "total": 230.21
         },
         {
           "year": 2022,
           "tax": 119.92,
-          "penalties_interest": 69.56,
-          "collection_penalty": 31.07,
-          "total": 220.55
+          "penalties_interest": 70.75,
+          "collection_penalty": 31.25,
+          "total": 221.92
         },
         {
           "year": 2023,
           "tax": 261.92,
-          "penalties_interest": 120.49,
-          "collection_penalty": 62.43,
-          "total": 444.84
+          "penalties_interest": 123.09,
+          "collection_penalty": 62.85,
+          "total": 447.86
         },
         {
           "year": 2024,
           "tax": 292.6,
-          "penalties_interest": 99.48,
-          "collection_penalty": 63.75,
-          "total": 455.83
+          "penalties_interest": 102.41,
+          "collection_penalty": 64.23,
+          "total": 459.24
         },
         {
           "year": 2025,
           "tax": 299.78,
-          "penalties_interest": 65.95,
-          "collection_penalty": 59.36,
-          "total": 425.09
+          "penalties_interest": 68.96,
+          "collection_penalty": 59.84,
+          "total": 428.58
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 3435.93,
+      "value": 3456.31,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -249,40 +249,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
       "value": 0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 299.78,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": 299.78,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "RODRIQUEZ R F 7244 AVENUE J HOUSTON TX 77011 LAURELWOOD DR LT 21 BLK 1 FOREST RIVER ESTATES",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0836200000021",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

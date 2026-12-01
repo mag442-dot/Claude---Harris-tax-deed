@@ -22,115 +22,115 @@
       "value": "2910 BERTRAND ST, HOUSTON, 77093",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "KIRK MARIE (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "5400 HERITAGE TREE LN APT 1003, CITRUS HEIGHTS, CA, 95610-7975",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "A1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "7300",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.1676",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "676",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1947",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "57254",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "45947",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "104879",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "77217",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Improved Table Value 6750.0000xSF $55013 | Res Improved Table Value 550.0000xSF $2241",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 708sf built 1947",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 15 BLK 13 MARY FRANCIS",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "01/02/1988",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,56 +139,56 @@
         {
           "year": 2020,
           "tax": 244.49,
-          "penalties_interest": 200.49,
-          "collection_penalty": 74.58,
-          "total": 519.56
+          "penalties_interest": 202.93,
+          "collection_penalty": 74.98,
+          "total": 522.4
         },
         {
           "year": 2021,
           "tax": 399.3,
-          "penalties_interest": 279.52,
-          "collection_penalty": 113.36,
-          "total": 792.18
+          "penalties_interest": 283.51,
+          "collection_penalty": 114.03,
+          "total": 796.84
         },
         {
           "year": 2022,
           "tax": 461.97,
-          "penalties_interest": 267.94,
-          "collection_penalty": 121.01,
-          "total": 850.92
+          "penalties_interest": 272.57,
+          "collection_penalty": 121.78,
+          "total": 856.32
         },
         {
           "year": 2023,
           "tax": 542.64,
-          "penalties_interest": 249.62,
-          "collection_penalty": 132.77,
-          "total": 925.03
+          "penalties_interest": 255.03,
+          "collection_penalty": 133.68,
+          "total": 931.35
         },
         {
           "year": 2024,
           "tax": 556.36,
-          "penalties_interest": 189.16,
-          "collection_penalty": 123.9,
-          "total": 869.42
+          "penalties_interest": 194.72,
+          "collection_penalty": 124.85,
+          "total": 875.93
         },
         {
           "year": 2025,
           "tax": 710.47,
-          "penalties_interest": 156.31,
-          "collection_penalty": 143.72,
-          "total": 1010.5
+          "penalties_interest": 163.41,
+          "collection_penalty": 144.91,
+          "total": 1018.79
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26",
-      "note": "statement as of 11/26/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 4967.61,
+      "value": 5001.63,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -211,40 +211,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
       "value": 0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 710.47,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": 710.47,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "KIRK MARIE 5400 HERITAGE TREE LN APT 1003 CITRUS HEIGHTS CA 95610 2910 BERTRAND ST LT 15 BLK 13 MARY FRANCIS",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0780290130015",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

@@ -22,115 +22,115 @@
       "value": "2100 WILCREST DR 124, HOUSTON, 77042",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "COUNTY OF HARRIS ET AL (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "P O BOX 1525, HOUSTON, TX, 77251-1525",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "Z3",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.0000",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "780",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1978",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "14476",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "61714",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "76190",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "92267",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "PRO (Prorated)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Condo Land 0.0000xGR $0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "Residential 780sf built 1978",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "05/31/2005 2005-Y515255",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "UNIT 124 BLDG B (PRORATED 08-04-26) .004400 INT COMMON LAND & ELE LAKECREST CONDO PH 1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "08/04/2026",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,126 +139,126 @@
         {
           "year": 2006,
           "tax": 867.48,
-          "penalties_interest": 1713.99,
-          "collection_penalty": 432.01,
-          "total": 3013.48
+          "penalties_interest": 1722.67,
+          "collection_penalty": 433.74,
+          "total": 3023.89
         },
         {
           "year": 2007,
           "tax": 583.08,
-          "penalties_interest": 1082.13,
-          "collection_penalty": 276.38,
-          "total": 1941.59
+          "penalties_interest": 1087.95,
+          "collection_penalty": 277.55,
+          "total": 1948.58
         },
         {
           "year": 2008,
           "tax": 825.14,
-          "penalties_interest": 1432.29,
-          "collection_penalty": 371.31,
-          "total": 2628.74
+          "penalties_interest": 1440.53,
+          "collection_penalty": 372.97,
+          "total": 2638.64
         },
         {
           "year": 2009,
           "tax": 807.72,
-          "penalties_interest": 1305.15,
-          "collection_penalty": 344.09,
-          "total": 2456.96
+          "penalties_interest": 1313.24,
+          "collection_penalty": 345.7,
+          "total": 2466.66
         },
         {
           "year": 2010,
           "tax": 807.89,
-          "penalties_interest": 1208.5,
-          "collection_penalty": 324.77,
-          "total": 2341.16
+          "penalties_interest": 1216.59,
+          "collection_penalty": 326.39,
+          "total": 2350.87
         },
         {
           "year": 2011,
           "tax": 593.25,
-          "penalties_interest": 816.21,
-          "collection_penalty": 224.25,
-          "total": 1633.71
+          "penalties_interest": 822.14,
+          "collection_penalty": 225.43,
+          "total": 1640.82
         },
         {
           "year": 2012,
           "tax": 593.26,
-          "penalties_interest": 745.03,
-          "collection_penalty": 210.02,
-          "total": 1548.31
+          "penalties_interest": 750.95,
+          "collection_penalty": 211.2,
+          "total": 1555.41
         },
         {
           "year": 2013,
           "tax": 760.18,
-          "penalties_interest": 863.43,
-          "collection_penalty": 250.86,
-          "total": 1874.47
+          "penalties_interest": 871.03,
+          "collection_penalty": 252.4,
+          "total": 1883.61
         },
         {
           "year": 2014,
           "tax": 867.47,
-          "penalties_interest": 881.2,
-          "collection_penalty": 265.45,
-          "total": 2014.12
+          "penalties_interest": 889.88,
+          "collection_penalty": 267.17,
+          "total": 2024.52
         },
         {
           "year": 2019,
           "tax": 1530.5,
-          "penalties_interest": 711.67,
-          "collection_penalty": 413.43,
-          "total": 2655.6
+          "penalties_interest": 726.98,
+          "collection_penalty": 416.32,
+          "total": 2673.8
         },
         {
           "year": 2020,
           "tax": 1596.26,
-          "penalties_interest": 742.26,
-          "collection_penalty": 431.51,
-          "total": 2770.03
+          "penalties_interest": 758.22,
+          "collection_penalty": 434.49,
+          "total": 2788.97
         },
         {
           "year": 2021,
           "tax": 1432.29,
-          "penalties_interest": 672.0,
-          "collection_penalty": 386.55,
-          "total": 2490.84
+          "penalties_interest": 686.33,
+          "collection_penalty": 389.25,
+          "total": 2507.87
         },
         {
           "year": 2022,
           "tax": 1784.66,
-          "penalties_interest": 829.87,
-          "collection_penalty": 482.75,
-          "total": 3097.28
+          "penalties_interest": 847.73,
+          "collection_penalty": 486.09,
+          "total": 3118.48
         },
         {
           "year": 2023,
           "tax": 1831.79,
-          "penalties_interest": 821.26,
-          "collection_penalty": 492.54,
-          "total": 3145.59
+          "penalties_interest": 839.56,
+          "collection_penalty": 495.95,
+          "total": 3167.3
         },
         {
           "year": 2024,
           "tax": 1902.3,
-          "penalties_interest": 646.78,
-          "collection_penalty": 472.74,
-          "total": 3021.82
+          "penalties_interest": 665.81,
+          "collection_penalty": 476.27,
+          "total": 3044.38
         },
         {
           "year": 2025,
           "tax": 1960.87,
-          "penalties_interest": 431.39,
-          "collection_penalty": 336.86,
-          "total": 2729.12
+          "penalties_interest": 451.01,
+          "collection_penalty": 339.62,
+          "total": 2751.5
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26",
-      "note": "statement as of 11/26/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 39362.82,
+      "value": 39585.3,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -284,40 +284,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
-      "value": 2729.12,
+      "value": 2751.5,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 1960.87,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
-      "value": 4689.99,
+      "value": 4712.37,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "CALFAT STELLA M 2100 WILCREST DR APT 124 HOUSTON TX 77042 2100 WILCREST DR 124 UNIT 124 BLDG B .004400 INT COMMON LAND & ELE LAKECREST CONDO PH 1",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": 76190.0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1132250000008",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

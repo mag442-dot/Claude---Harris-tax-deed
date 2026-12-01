@@ -22,115 +22,115 @@
       "value": "9113 NOEL ST, HOUSTON, 77033",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner": {
       "value": "GAYTAN CREW CONSTRUCTION CO INC (1.0000%)",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_mailing_address": {
       "value": "9505 BEECHNUT ST APT 1213, HOUSTON, TX, 77036-",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_state_class": {
       "value": "C1",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_sqft": {
       "value": "12400",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_acres": {
       "value": "0.2847",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_sqft": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_year_improved": {
       "value": "1940",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_value": {
       "value": "102000",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_building_value": {
       "value": "0",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_market_value": {
       "value": "102000",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_prior_market_value": {
       "value": "102000",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_exemptions": {
       "value": "none on roll",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_homestead_on_roll": {
       "value": "no",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_land_detail": {
       "value": "Res Vacant Table Value 8000.0000xSF $80000 | Res Vacant Table Value 4400.0000xSF $22000",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_buildings": {
       "value": "",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_deeds_recorded": {
       "value": "02/25/2015 2015-0079625 | 09/02/2014 2014-0420365 | 12/02/2014 2015-0010358",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_legal": {
       "value": "LT 18 BLK 25 SUNNYSIDE GARDENS",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     },
     "hcad_owner_since": {
       "value": "02/25/2015",
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-11-13"
+      "retrieved_at": "2026-12-01"
     }
   },
   "tax": {
@@ -139,63 +139,63 @@
         {
           "year": 2019,
           "tax": 500.81,
-          "penalties_interest": 470.77,
-          "collection_penalty": 182.25,
-          "total": 1153.83
+          "penalties_interest": 475.77,
+          "collection_penalty": 183.21,
+          "total": 1159.79
         },
         {
           "year": 2020,
           "tax": 795.41,
-          "penalties_interest": 652.24,
-          "collection_penalty": 271.76,
-          "total": 1719.41
+          "penalties_interest": 660.2,
+          "collection_penalty": 273.26,
+          "total": 1728.87
         },
         {
           "year": 2021,
           "tax": 1129.21,
-          "penalties_interest": 790.44,
-          "collection_penalty": 359.79,
-          "total": 2279.44
+          "penalties_interest": 801.74,
+          "collection_penalty": 361.89,
+          "total": 2292.84
         },
         {
           "year": 2022,
           "tax": 1796.74,
-          "penalties_interest": 1042.11,
-          "collection_penalty": 533.25,
-          "total": 3372.1
+          "penalties_interest": 1060.08,
+          "collection_penalty": 536.62,
+          "total": 3393.44
         },
         {
           "year": 2023,
           "tax": 2055.11,
-          "penalties_interest": 945.35,
-          "collection_penalty": 560.25,
-          "total": 3560.71
+          "penalties_interest": 965.89,
+          "collection_penalty": 564.08,
+          "total": 3585.08
         },
         {
           "year": 2024,
           "tax": 2134.21,
-          "penalties_interest": 725.63,
-          "collection_penalty": 405.57,
-          "total": 3265.41
+          "penalties_interest": 746.96,
+          "collection_penalty": 408.6,
+          "total": 3289.77
         },
         {
           "year": 2025,
           "tax": 2167.72,
-          "penalties_interest": 476.9,
-          "collection_penalty": 372.4,
-          "total": 3017.02
+          "penalties_interest": 498.56,
+          "collection_penalty": 375.44,
+          "total": 3041.72
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24",
-      "note": "statement as of 11/24/2026"
+      "retrieved_at": "2026-12-01",
+      "note": "statement as of 12/1/2026"
     },
     "total_due_all_years": {
-      "value": 18367.92,
+      "value": 18491.51,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "taxes_in_judgment": {
       "value": [
@@ -209,40 +209,40 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
     },
     "post_judgment_taxes": {
-      "value": 6282.43,
+      "value": 6331.49,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "current_year_estimate": {
       "value": 2167.72,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
-      "value": 8450.15,
+      "value": 8499.21,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24",
+      "retrieved_at": "2026-12-01",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "GAYTAN CREW CONSTRUCTION CO INC 9505 BEECHNUT ST APT 1213 HOUSTON TX 77036 9113 NOEL ST LT 18 BLK 25 SUNNYSIDE GARDENS",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     },
     "appraised_value_county": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0751990250018",
-      "retrieved_at": "2026-11-24"
+      "retrieved_at": "2026-12-01"
     }
   },
   "physical": {

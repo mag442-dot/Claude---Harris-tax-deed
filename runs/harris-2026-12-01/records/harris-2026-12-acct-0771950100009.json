@@ -1,0 +1,130 @@
+{
+  "property_id": "harris-2026-12-acct-0771950100009",
+  "sale_id": "harris-2026-12-01",
+  "county": "Harris",
+  "address": "2505 11TH ST GALENA PARK 77547",
+  "account_no": "0771950100009",
+  "cause_no": "202579409",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 2; tipo EOS; sale# 5; sentencia 05/05/2026; anios_en_sentencia yyyy - yyyy; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_site_address": {
+      "value": "2505 11TH ST, GALENA PARK, 77547",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_owner": {
+      "value": "RAPID PANTHER REALTY LLC (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_mailing_address": {
+      "value": "10907 GOLDEN GRAIN DR, HOUSTON, TX, 77064-4409",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_land_sqft": {
+      "value": "6042",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_acres": {
+      "value": "0.1387",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_building_sqft": {
+      "value": "1690",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_year_improved": {
+      "value": "1951",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_land_value": {
+      "value": "74015",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_building_value": {
+      "value": "74531",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_market_value": {
+      "value": "149218",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_prior_market_value": {
+      "value": "146318",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 6042.0000xSF $74015",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_buildings": {
+      "value": "Residential 2128sf built 1951",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_deeds_recorded": {
+      "value": "01/26/2024 2024-RP-2024-35410 | 01/26/2024 2024-RP-2024-38365",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_legal": {
+      "value": "LT 9 BLK 10 GALENA MANOR",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    },
+    "hcad_owner_since": {
+      "value": "01/26/2024",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-01"
+    }
+  }
+}
