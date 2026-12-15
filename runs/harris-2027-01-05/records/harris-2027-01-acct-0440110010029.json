@@ -498,17 +498,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $1,086,945 >= cierre esperado $721,552. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Propiedad de 2.3 acres con casa de 11,783 sf en Cypress (no incorporado) valuada $1,423,180, fuera de la estrategia de lotes y de alto capital. Hechos decisivos: la apertura $170,455 es 11x la deuda $14,991 (anios en sentencia desconocidos) y el titulo por nombre, con 27 filas de un dueno con muchas operaciones (fianzas JCB Bail Bonds, L/P, NOTICE), solo permite atribuir con certeza CORREC 2021-530657 y AFFT 2024-73810 a este predio. Legal bloqueado; ocupacion y redencion probables en inmueble de este valor. Attorney review recommended.",
     "bid_ceiling": 1086944.89,
     "all_in_cost_estimate": 762189.59,
-    "contradictions": [],
+    "contradictions": [
+      "Apertura $170,455 vs deuda $14,991: diferencia sin explicar (otras jurisdicciones/costas).",
+      "Impuesto 2025 $9,199 vs $2,277 en 2024: salto, posible mejora nueva (casa de 11,783 sf de 2015) o perdida de exencion.",
+      "Area: hoja 8,405 sf vs edificios 11,783+1,330 = 13,113 sf.",
+      "Cierre esperado $721,552 (ratio de lotes 0.507) y techo $1,086,945 son extrapolaciones de lotes a una propiedad de $1.4M; no confiables.",
+      "AFFT RP-2024-73810 (03/04/2024, desc COCO ESTATES Tract 29) sin leer; contenido desconocido. Taxes_in_judgment desconocido, cola de impuestos no separable."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Leer AFFT RP-2024-73810 y CORREC RP-2021-530657 (imagenes)",
+      "Explicar apertura $170,455 vs deuda $14,991",
+      "Capital elevado: solo avanzar con attorney review y visita al sitio",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }

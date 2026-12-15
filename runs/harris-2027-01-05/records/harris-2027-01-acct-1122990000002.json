@@ -570,17 +570,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $274,933 >= cierre esperado $185,950. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Casa de 1978 (5,514 sf) en Houston, fuera de la estrategia de lotes. Hechos decisivos: el Clerk muestra un L/P del 10/28/2026 de la asociacion de propietarios (Inwood Forest CIA) sobre Lot 2 Blk 1, la misma descripcion del predio, posterior a la sentencia y posible gravamen que no se extingue, ademas de deeds of trust y filas LIEN/A/J con nombre comun que no se pueden atribuir. La apertura $64,699 es 10x la deuda de impuestos $6,232. Legal bloqueado. Attorney review recommended.",
     "bid_ceiling": 274932.66,
     "all_in_cost_estimate": 201761.03,
-    "contradictions": [],
+    "contradictions": [
+      "Cola de impuestos solo 2025 ($6,232) vs sentencia 10/09/2025 con anios desconocidos; apertura $64,699 sin explicar.",
+      "Modelo asume liens = 0 pero hay L/P de HOA RP-2026-434738 (desc coincide) y NOTICE RP-2026-42426/84497 de la asociacion que podrian sobrevivir.",
+      "D/T RP-2026-298659 (07/24/2026, CHAMPIONS FUNDING) esta sobre Lot 1 Blk 1, no Lot 2: posible error de indice o lote contiguo; no atribuible sin leer imagen.",
+      "LIEN (Procurador General RP-2020-315736, RP-2017-120042) y A/J (Midland RP-2025-260541) son de HUGO distintos (SANCHEZ, DAVID, sin segundo nombre): probablemente ajenos, no confirmado.",
+      "Area: hoja 3,870 sf vs edificio 5,514 sf; lote HCAD 14,664 vs GIS 14,193."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Leer RP-2026-434738 (L/P HOA) y RP-2026-42426: saldo de cuotas y si hay ejecucion de HOA pendiente",
+      "Explicar apertura $64,699 vs deuda $6,232",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }

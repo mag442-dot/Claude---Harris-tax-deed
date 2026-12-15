@@ -475,17 +475,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $238,266 >= cierre esperado $166,665. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Casa de 1969 en Houston, fuera de la estrategia de lotes. Hechos decisivos: el dueno es ELNORA S IDLEBIRD ESTATE OF (sucesion; herederos/ocupantes y posible falta de citacion a herederos) y la apertura $138,428 es 16x los impuestos pendientes $8,395 (2025 salto a $5,699 desde $339 en 2024, posible perdida de exencion tras el fallecimiento). Titulo por nombre solo muestra 2 AFFT de 2017; legal bloqueado. Attorney review recommended.",
     "bid_ceiling": 238265.99,
     "all_in_cost_estimate": 189232.16,
-    "contradictions": [],
+    "contradictions": [
+      "Dueno 'ESTATE OF' con escritura de 1988 y dueno desde 2013: herederos no confirmados, posible defecto de citacion/redencion de herederos.",
+      "Apertura $138,428 vs total adeudado $8,395: la sentencia lista 2015-2024 pero la cuenta solo muestra 2024-2025 con saldo; falta explicar (costas, anios pagados, otros acreedores).",
+      "Impuesto 2025 $5,699 vs $339 en 2024: salto de ~17x, posible exencion perdida.",
+      "Cola $13,568 incluye proxy 2026 inferred; AFFT de 2017 (RP-2017-2103/2104) sin leer, podrian ser de herederos.",
+      "Area: hoja 2,371 sf vs edificio 3,103 sf. Modelo asume liens = 0."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Verificar sucesion/probate y herederos u ocupantes; leer AFFT RP-2017-2103 y 2104",
+      "Explicar apertura $138,428 vs deuda $8,395",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }

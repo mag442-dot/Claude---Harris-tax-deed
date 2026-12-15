@@ -467,17 +467,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $201,411 >= cierre esperado $138,749. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Casa de 2003 en Katy (no incorporado), ReSale, fuera de la estrategia de lotes. Hechos decisivos: la sentencia es del 12/01/2023 pero el dueno HCAD actual (JOHNSON & STARR, Austin) adquirio el 03/07/2025 (RP-2025-97789), es decir una transferencia posterior a la sentencia, posible defecto de citacion/parte no demandada; y la apertura es $50,000 (redonda, ReSale) contra solo $7,480 de impuestos. Legal bloqueado y anios en sentencia desconocidos. Attorney review recommended.",
     "bid_ceiling": 201410.92,
     "all_in_cost_estimate": 154390.67,
-    "contradictions": [],
+    "contradictions": [
+      "Dueno HCAD desde 03/07/2025 vs sentencia 12/01/2023: el demandado probablemente es el dueno anterior; el comprador posterior pudo no ser citado.",
+      "Apertura $50,000 vs deuda $7,480: 6.7x sin explicar (ReSale: venta previa no consumada).",
+      "taxes_in_judgment y post_judgment_taxes desconocidos: cola de impuestos $7,480 es cota, no verificada.",
+      "Area: hoja 2,274 sf vs edificio 2,722 sf.",
+      "Techo $201,411 / cierre $138,749 teoricos; liens = 0 con indice por nombre ('JOHNSON', 0 filas, nombre generico de una entidad)."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Leer la escritura RP-2025-97789 y confirmar si el nuevo dueno fue demandado/citado en el cause 202229506",
+      "Explicar por que es ReSale y el origen de la apertura de $50,000",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }

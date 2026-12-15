@@ -464,17 +464,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $153,020 >= cierre esperado $103,215. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF BAYTOWN. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Casa de 1939 con dos estructuras en Baytown, fuera de la estrategia de lotes. Hechos decisivos: el dueno HCAD (HILL R G & MARY, desde 1992) tiene direccion de envio 'c/o' un tercero, lo que sugiere dueno fallecido/sucesion o ausente, y el indice del Clerk por nombre dio 0 filas (busqueda 'HILL R' no concluyente). Apertura $31,280 es 15% del valor $203,580 pero 8x la deuda $3,928. Legal bloqueado; ocupacion probable. Attorney review recommended.",
     "bid_ceiling": 153019.74,
     "all_in_cost_estimate": 111565.18,
-    "contradictions": [],
+    "contradictions": [
+      "Dueno de 1992 con c/o tercero (CARLOS ANGEL VAZQUEZ): posible sucesion/heredero u ocupante; tax/legal no lo analizan.",
+      "Area: hoja 2,901 sf vs edificios 1,780+1,446 = 3,226 sf.",
+      "Apertura $31,280 vs deuda $3,928 sin explicar.",
+      "Lote HCAD 7,150 sf vs GIS 8,264 sf (16% de diferencia).",
+      "Techo $153,020 y cierre esperado $103,215 (ratio de lotes) son optimistas para una casa probablemente ocupada; liens = 0 sin leer el Clerk."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Confirmar si algun dueno (R G o Mary Hill) esta fallecido (obituario/probate) y quien ocupa la casa (c/o Vazquez)",
+      "Explicar apertura $31,280 vs deuda $3,928",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }

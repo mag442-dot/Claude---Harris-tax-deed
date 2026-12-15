@@ -495,16 +495,21 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $89,326 >= cierre esperado $61,365. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF BAYTOWN. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Casa de 1930 en Baytown, fuera de la estrategia de lotes (se juzga como reventa/rehab). Hechos decisivos: apertura $29,789 es 25% del valor HCAD $121,036 y siete veces la deuda de impuestos ($4,268), y no hay homestead en el roll ni filas del Clerk por nombre (indice por nombre, insuficiente). Legal esta bloqueado, asi que COMPRA FUERTE no esta permitido; con descuento de 20-30% al valor HCAD el techo teorico $89,326 sigue holgado, pero es optimista sin inspeccion. Attorney review recommended.",
     "bid_ceiling": 89326.5,
     "all_in_cost_estimate": 68028.71,
-    "contradictions": [],
+    "contradictions": [
+      "Area construida: hoja HCAD 1,104 sf vs detalle de edificios 1,756 sf; reventa depende de cual es.",
+      "Apertura $29,789 es ~7x el total de impuestos $4,268: falta explicar que incluye (costas, honorarios de abogado).",
+      "expected_close_from_ratio $61,365 (0.507 de lotes) vs apertura x1.088 = $32,411: el ratio de lotes sobreestima el cierre en casas; techo $89,326 es teorico.",
+      "Costos asumen liens = 0 (liens_que_sobreviven NO CUANTIFICADO) con titulo solo por nombre (0 filas, inferred)."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Visita al sitio: ocupacion y estado"
+      "Explicar por que la apertura ($29,789) es muy superior a la deuda ($4,268): pedir desglose al Constable/abogado del condado",
+      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
+      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
+      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
+      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
     ]
   }
 }
