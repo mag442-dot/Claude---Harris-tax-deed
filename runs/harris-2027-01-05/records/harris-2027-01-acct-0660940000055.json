@@ -484,16 +484,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $133,611 >= cierre esperado $95,872. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote grande (39,395 sf, ~0.9 acre) con valor HCAD $189,096 y techo teorico $133,611 contra apertura de $14,006 (7% del valor); el cierre esperado (~$95,900) lo vuelve la compra de mayor capital de la lista. Frena: la cola de impuestos que hereda el comprador es alta ($9,658, con 2025 ya vencido), la sentencia es de 06/03/2025 (ventana TRCP 329 abierta hasta 2027-06-03, o sea la venta cae dentro) y legal esta bloqueado. Attorney review recommended.",
     "bid_ceiling": 133610.71,
     "all_in_cost_estimate": 112405.59,
-    "contradictions": [],
+    "contradictions": [
+      "HCAD: ano mejorado 1973 con superficie construida 0 y valor $189,096 sin cambio frente al anterior: no se sabe si hay estructura o fue demolida; afecta ocupacion, valor y modelo de lote baldio.",
+      "La sentencia cubre 2019-2024 pero el estado de cuenta solo lista 2022-2025; 2019-2021 no aparecen (pagados o separados) y el impuesto salta de $29.96 (2022) a $3,810 (2023): cambio de clasificacion/exencion sin explicar.",
+      "La apertura ($14,006) es menor que el total adeudado ($18,674) porque excluye 2025 ($5,639) que el comprador hereda; la cola del modelo ($9,658 = 2025 + proxy 2026 de $4,019) es 'inferred' y no incluye penalidades 2026.",
+      "Title: solo 4 filas por nombre 'BENCHMARK HOLDINGS', ninguna con Desc de SOUTH END GARDENS; REL RP-2026-163418 (04/28/2026) lista al dueno entre muchos otorgantes 'SEE INSTRUMENT': naturaleza desconocida y modelo con liens = 0."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
+      "Leer RP-2026-163418 (REL 04/28/2026) para saber que libero o afecta.",
+      "Confirmar por visita/aerea si hay estructura (HCAD 1973) y ocupantes; verificar zonificacion para dos unidades en 2 lotes (55 y 57).",
+      "Explicar por que la apertura ($14,006) es menor que el total adeudado en el estado de cuenta ($18,674): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado. La apertura excluye 2025; confirmar que cubre solo los anos en sentencia.",
+      "Verificar la jump de impuesto 2022 a 2023 y el estado de cuenta actualizado; reservar capital de ~$96k mas cola.",
+      "Confirmar si el dueno LLC (Benchmark Holdings) esta activo y como fue citado."
     ]
   }
 }

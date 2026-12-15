@@ -1,496 +1,508 @@
 {
-  "property_id": "harris-2027-01-acct-0680550000010",
-  "sale_id": "harris-2027-01-05",
-  "county": "Harris",
-  "address": "0 THERON AVE HOUSTON 77022",
-  "account_no": "0680550000010",
-  "cause_no": "202536781",
-  "intake": {
-    "opening_bid": {
-      "value": 22514.22,
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "scout_notes": {
-      "value": "Precinct 1; tipo SALE; sale# 8; sentencia 09/04/2026; anios_en_sentencia 2021 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_site_address": {
-      "value": "0 THERON AVE, HOUSTON, 77022",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner": {
-      "value": "M & G SALES INC (1.0000%)",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_mailing_address": {
-      "value": "PO BOX 280, RICHARDS, TX, 77873-0280",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_state_class": {
-      "value": "C1",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_sqft": {
-      "value": "9170",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_acres": {
-      "value": "0.2105",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_sqft": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_year_improved": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_value": {
-      "value": "120445",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_value": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_market_value": {
-      "value": "120445",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_prior_market_value": {
-      "value": "120445",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_exemptions": {
-      "value": "none on roll",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_homestead_on_roll": {
-      "value": "no",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_detail": {
-      "value": "Res Vacant Table Value 5000.0000xSF $85000 | Res Vacant Table Value 4170.0000xSF $35445",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_buildings": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_deeds_recorded": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_legal": {
-      "value": "LT 10 GRAYSON COURT",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner_since": {
-      "value": "06/16/1997",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    }
+ "property_id": "harris-2027-01-acct-0680550000010",
+ "sale_id": "harris-2027-01-05",
+ "county": "Harris",
+ "address": "0 THERON AVE HOUSTON 77022",
+ "account_no": "0680550000010",
+ "cause_no": "202536781",
+ "intake": {
+  "opening_bid": {
+   "value": 22514.22,
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "tax": {
-    "delinquent_by_year": {
-      "value": [
-        {
-          "year": 2021,
-          "tax": 1816.41,
-          "penalties_interest": 1289.65,
-          "collection_penalty": 582.14,
-          "total": 3688.2
-        },
-        {
-          "year": 2022,
-          "tax": 1716.05,
-          "penalties_interest": 1012.48,
-          "collection_penalty": 512.52,
-          "total": 3241.05
-        },
-        {
-          "year": 2023,
-          "tax": 2105.57,
-          "penalties_interest": 989.61,
-          "collection_penalty": 577.95,
-          "total": 3673.13
-        },
-        {
-          "year": 2024,
-          "tax": 2520.14,
-          "penalties_interest": 882.05,
-          "collection_penalty": 630.94,
-          "total": 4033.13
-        },
-        {
-          "year": 2025,
-          "tax": 2559.73,
-          "penalties_interest": 588.75,
-          "collection_penalty": 583.11,
-          "total": 3731.59
-        }
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
-    },
-    "total_due_all_years": {
-      "value": 18367.1,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15"
-    },
-    "taxes_in_judgment": {
-      "value": [
-        2021,
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15",
-      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
-    },
-    "post_judgment_taxes": {
-      "value": 0,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15"
-    },
-    "current_year_estimate": {
-      "value": 2559.73,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15",
-      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
-    },
-    "buyer_tax_tail_estimate": {
-      "value": 2559.73,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15",
-      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
-    },
-    "assessed_owner_county": {
-      "value": "M & G SALES INC PO BOX 280 RICHARDS TX 77873 THERON AVE LT 10 GRAYSON COURT",
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15"
-    },
-    "appraised_value_county": {
-      "value": null,
-      "status": "unknown",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
-      "retrieved_at": "2026-12-15"
-    }
+  "scout_notes": {
+   "value": "Precinct 1; tipo SALE; sale# 8; sentencia 09/04/2026; anios_en_sentencia 2021 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "physical": {
-    "parcel_centroid": {
-      "value": {
-        "lon": -95.378435,
-        "lat": 29.827414
-      },
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
-      "retrieved_at": "2026-12-15"
-    },
-    "lot_sqft_gis": {
-      "value": 8516,
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
-      "retrieved_at": "2026-12-15",
-      "note": "area del poligono (aprox.); compara con HCAD land_ar"
-    },
-    "lot_dimensions_est": {
-      "value": "~64 x 133 ft (rectangulo minimo rotado)",
-      "status": "inferred",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
-      "retrieved_at": "2026-12-15",
-      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
-    },
-    "fema_effective_zone": {
-      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
-    },
-    "fema_zone_shares": {
-      "value": {
-        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
-      },
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "% del area del predio por zona"
-    },
-    "fema_sfha_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway": {
-      "value": "no",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "parcel_city": {
-      "value": "CITY OF HOUSTON",
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_site_address": {
+   "value": "0 THERON AVE, HOUSTON, 77022",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "legal": {
-    "sale_type": {
-      "value": "SALE",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "cause_no": {
-      "value": "202536781",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "judgment_date": {
-      "value": "09/04/2026",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "redemption_or_new_trial_risk": {
-      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-09-04: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
-      "status": "inferred",
-      "source": "calculo propio sobre lista oficial",
-      "retrieved_at": "2026-12-15",
-      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
-    },
-    "redemption_note": {
-      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
-      "status": "inferred",
-      "source": "inferido de HCAD jur_exempt",
-      "retrieved_at": "2026-12-15",
-      "note": "No es asesoria legal: attorney review recommended"
-    },
-    "tax_suit_defendants": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "service_method": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "bankruptcy": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://pacer.uscourts.gov",
-      "retrieved_at": "2026-12-15",
-      "note": "PACER requiere cuenta"
-    },
-    "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
-      "status": "inferred",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_owner": {
+   "value": "M & G SALES INC (1.0000%)",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "human_blockers": [
-    {
-      "agent": "legal",
-      "item": "Leer demandados y citacion del cause 202536781 en hcdistrictclerk.com (login)",
-      "why": "requiere login/cuenta"
-    },
-    {
-      "agent": "legal",
-      "item": "Buscar bancarrota de M & G SALES INC (1.0000%) en PACER",
-      "why": "requiere login/cuenta"
-    }
-  ],
-  "title": {
-    "rp_hits_grantee": {
-      "value": [],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_hits_grantor": {
-      "value": [],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {},
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
-      "retrieved_at": "2026-12-15"
-    },
-    "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'M')",
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    }
+  "hcad_mailing_address": {
+   "value": "PO BOX 280, RICHARDS, TX, 77873-0280",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "valuation": {
-    "value_base": {
-      "value": 120445.0,
-      "status": "inferred",
-      "source": "HCAD real_acct.txt tot_mkt_val",
-      "retrieved_at": "2026-12-15",
-      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
-    },
-    "value_low": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "value_high": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "comps": {
-      "value": [],
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "no accesibles desde este entorno"
-    },
-    "expected_close_from_ratio": {
-      "value": 61065.61,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
-    },
-    "expected_close_from_premium": {
-      "value": 24495.47,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "apertura x 1.088 (benchmark del playbook)"
-    },
-    "all_in_costs": {
-      "value": {
-        "puja_esperada": 61065.61,
-        "impuestos_que_hereda": 2559.73,
-        "quiet_title_supuesto": 4000,
-        "cierre_supuesto": 1831.97,
-        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
-      },
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
-    },
-    "all_in_cost_at_expected_close": {
-      "value": 69457.31,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    },
-    "bid_ceiling": {
-      "value": 87180.84,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
-    },
-    "margin_at_expected_close": {
-      "value": 0.734,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
-    },
-    "exit_strategy_used": {
-      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_state_class": {
+   "value": "C1",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $87,181 >= cierre esperado $61,066. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
-    "bid_ceiling": 87180.84,
-    "all_in_cost_estimate": 69457.31,
-    "contradictions": [],
-    "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
-    ]
+  "hcad_land_sqft": {
+   "value": "9170",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_acres": {
+   "value": "0.2105",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_sqft": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_year_improved": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_value": {
+   "value": "120445",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_value": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_market_value": {
+   "value": "120445",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_prior_market_value": {
+   "value": "120445",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_exemptions": {
+   "value": "none on roll",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_homestead_on_roll": {
+   "value": "no",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_detail": {
+   "value": "Res Vacant Table Value 5000.0000xSF $85000 | Res Vacant Table Value 4170.0000xSF $35445",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_buildings": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_deeds_recorded": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_legal": {
+   "value": "LT 10 GRAYSON COURT",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_owner_since": {
+   "value": "06/16/1997",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   }
+ },
+ "tax": {
+  "delinquent_by_year": {
+   "value": [
+    {
+     "year": 2021,
+     "tax": 1816.41,
+     "penalties_interest": 1289.65,
+     "collection_penalty": 582.14,
+     "total": 3688.2
+    },
+    {
+     "year": 2022,
+     "tax": 1716.05,
+     "penalties_interest": 1012.48,
+     "collection_penalty": 512.52,
+     "total": 3241.05
+    },
+    {
+     "year": 2023,
+     "tax": 2105.57,
+     "penalties_interest": 989.61,
+     "collection_penalty": 577.95,
+     "total": 3673.13
+    },
+    {
+     "year": 2024,
+     "tax": 2520.14,
+     "penalties_interest": 882.05,
+     "collection_penalty": 630.94,
+     "total": 4033.13
+    },
+    {
+     "year": 2025,
+     "tax": 2559.73,
+     "penalties_interest": 588.75,
+     "collection_penalty": 583.11,
+     "total": 3731.59
+    }
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15",
+   "note": "statement as of 12/15/2026"
+  },
+  "total_due_all_years": {
+   "value": 18367.1,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15"
+  },
+  "taxes_in_judgment": {
+   "value": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15",
+   "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+  },
+  "post_judgment_taxes": {
+   "value": 0,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15"
+  },
+  "current_year_estimate": {
+   "value": 2559.73,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15",
+   "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+  },
+  "buyer_tax_tail_estimate": {
+   "value": 2559.73,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15",
+   "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+  },
+  "assessed_owner_county": {
+   "value": "M & G SALES INC PO BOX 280 RICHARDS TX 77873 THERON AVE LT 10 GRAYSON COURT",
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15"
+  },
+  "appraised_value_county": {
+   "value": null,
+   "status": "unknown",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0680550000010",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "physical": {
+  "parcel_centroid": {
+   "value": {
+    "lon": -95.378435,
+    "lat": 29.827414
+   },
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
+   "retrieved_at": "2026-12-15"
+  },
+  "lot_sqft_gis": {
+   "value": 8516,
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
+   "retrieved_at": "2026-12-15",
+   "note": "area del poligono (aprox.); compara con HCAD land_ar"
+  },
+  "lot_dimensions_est": {
+   "value": "~64 x 133 ft (rectangulo minimo rotado)",
+   "status": "inferred",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0680550000010)",
+   "retrieved_at": "2026-12-15",
+   "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+  },
+  "fema_effective_zone": {
+   "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+  },
+  "fema_zone_shares": {
+   "value": {
+    "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+   },
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "% del area del predio por zona"
+  },
+  "fema_sfha_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway": {
+   "value": "no",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "parcel_city": {
+   "value": "CITY OF HOUSTON",
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "legal": {
+  "sale_type": {
+   "value": "SALE",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "cause_no": {
+   "value": "202536781",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "judgment_date": {
+   "value": "09/04/2026",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "redemption_or_new_trial_risk": {
+   "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-09-04: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+   "status": "inferred",
+   "source": "calculo propio sobre lista oficial",
+   "retrieved_at": "2026-12-15",
+   "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+  },
+  "redemption_note": {
+   "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+   "status": "inferred",
+   "source": "inferido de HCAD jur_exempt",
+   "retrieved_at": "2026-12-15",
+   "note": "No es asesoria legal: attorney review recommended"
+  },
+  "tax_suit_defendants": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "service_method": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "bankruptcy": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://pacer.uscourts.gov",
+   "retrieved_at": "2026-12-15",
+   "note": "PACER requiere cuenta"
+  },
+  "legal_summary": {
+   "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+   "status": "inferred",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "human_blockers": [
+  {
+   "agent": "legal",
+   "item": "Leer demandados y citacion del cause 202536781 en hcdistrictclerk.com (login)",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "legal",
+   "item": "Buscar bancarrota de M & G SALES INC (1.0000%) en PACER",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "reviewer",
+   "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
+   "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
+  }
+ ],
+ "title": {
+  "rp_hits_grantee": {
+   "value": [],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_hits_grantor": {
+   "value": [],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_type_counts": {
+   "value": {},
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
+   "retrieved_at": "2026-12-15"
+  },
+  "rp_summary": {
+   "value": "0 instruments as grantee, 0 as grantor (index, name 'M')",
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'M')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  }
+ },
+ "valuation": {
+  "value_base": {
+   "value": 120445.0,
+   "status": "inferred",
+   "source": "HCAD real_acct.txt tot_mkt_val",
+   "retrieved_at": "2026-12-15",
+   "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+  },
+  "value_low": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "value_high": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "comps": {
+   "value": [],
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "no accesibles desde este entorno"
+  },
+  "expected_close_from_ratio": {
+   "value": 61065.61,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+  },
+  "expected_close_from_premium": {
+   "value": 24495.47,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "apertura x 1.088 (benchmark del playbook)"
+  },
+  "all_in_costs": {
+   "value": {
+    "puja_esperada": 61065.61,
+    "impuestos_que_hereda": 2559.73,
+    "quiet_title_supuesto": 4000,
+    "cierre_supuesto": 1831.97,
+    "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+   },
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+  },
+  "all_in_cost_at_expected_close": {
+   "value": 69457.31,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  },
+  "bid_ceiling": {
+   "value": 87180.84,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+  },
+  "margin_at_expected_close": {
+   "value": 0.734,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+  },
+  "exit_strategy_used": {
+   "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "review": {
+  "decision": "CONDICIONAL",
+  "rationale": "Lote baldio de 9,170 sf (HCAD) de una corporacion, M & G SALES INC, dueno desde 1997, FEMA X, techo teorico $87,181 vs valor HCAD $120,445. Hechos decisivos: la busqueda del Clerk se hizo con el nombre truncado 'M' (resultado vacio sin valor) y legal esta bloqueado. Se mantiene CONDICIONAL porque no hay banderas fuertes, pero el estatus de la corporacion y el titulo son desconocidos. Duplex no evaluado. Attorney review recommended.",
+  "contradictions": [
+   "title busco por el nombre 'M' (truncado de 'M & G SALES INC'): las 0 filas no significan nada; el titulo esta efectivamente sin revisar.",
+   "Area de lote HCAD 9,170 sf vs GIS 8,516 sf (~7% menos); el valor HCAD esta en dos lineas de tabla (5,000 sf + 4,170 sf), posible predio compuesto o forma irregular.",
+   "Apertura $22,514 es mayor que el total adeudado $18,367 (~$4,147 sin explicar).",
+   "Cierre esperado por razon $61,066 vs por prima $24,495; el all-in usa el primero sin comparables. Techo y all-in copiados sin cambio."
+  ],
+  "bid_ceiling": 87180.84,
+  "all_in_cost_estimate": 69457.31,
+  "conditions_to_buy": [
+   "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended) (Lt 10 Grayson Court)",
+   "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
+   "Verificar estatus de M & G Sales Inc. en SOS Texas / Comptroller (activa o forfeited) y buscar bancarrota de la corporacion; direccion de correo PO Box Richards TX",
+   "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
+   "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
+   "Confirmar el tamano real del lote (8,516 vs 9,170 sf) y acceso por Theron Ave en visita o plano",
+   "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+  ]
+ }
 }

@@ -1,495 +1,508 @@
 {
-  "property_id": "harris-2027-01-acct-0420540000059",
-  "sale_id": "harris-2027-01-05",
-  "county": "Harris",
-  "address": "0 LANGLEY HOUSTON 77016",
-  "account_no": "0420540000059",
-  "cause_no": "202534821",
-  "intake": {
-    "opening_bid": {
-      "value": 43424.42,
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "scout_notes": {
-      "value": "Precinct 3; tipo SALE; sale# 9; sentencia 08/31/2026; anios_en_sentencia 2022 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_site_address": {
-      "value": "0 LANGLEY, HOUSTON, 77016",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner": {
-      "value": "LANGLEY ROAD BAPTIST CHURCH (1.0000%)",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_mailing_address": {
-      "value": "5400 LANGLEY RD, HOUSTON, TX, 77016-3002",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_state_class": {
-      "value": "C2",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_sqft": {
-      "value": "108900",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_acres": {
-      "value": "2.5000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_sqft": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_year_improved": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_value": {
-      "value": "272250",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_value": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_market_value": {
-      "value": "272250",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_prior_market_value": {
-      "value": "272250",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_exemptions": {
-      "value": "none on roll",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_homestead_on_roll": {
-      "value": "no",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_detail": {
-      "value": "Land Neighborhood Section 4 6600.0000xSF $16500 | Land Neighborhood Section 4 102300.0000xSF $255750",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_buildings": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_deeds_recorded": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_legal": {
-      "value": "TR 10G ABST 200 J CALLYHAN",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner_since": {
-      "value": "01/02/1999",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    }
+ "property_id": "harris-2027-01-acct-0420540000059",
+ "sale_id": "harris-2027-01-05",
+ "county": "Harris",
+ "address": "0 LANGLEY HOUSTON 77016",
+ "account_no": "0420540000059",
+ "cause_no": "202534821",
+ "intake": {
+  "opening_bid": {
+   "value": 43424.42,
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "tax": {
-    "delinquent_by_year": {
-      "value": [
-        {
-          "year": 2022,
-          "tax": 3596.77,
-          "penalties_interest": 2122.08,
-          "collection_penalty": 1074.23,
-          "total": 6793.08
-        },
-        {
-          "year": 2023,
-          "tax": 5485.33,
-          "penalties_interest": 2578.11,
-          "collection_penalty": 1505.61,
-          "total": 9569.05
-        },
-        {
-          "year": 2024,
-          "tax": 5696.45,
-          "penalties_interest": 1993.74,
-          "collection_penalty": 1426.19,
-          "total": 9116.38
-        },
-        {
-          "year": 2025,
-          "tax": 5785.9,
-          "penalties_interest": 1330.76,
-          "collection_penalty": 1318.04,
-          "total": 8434.7
-        }
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
-    },
-    "total_due_all_years": {
-      "value": 33913.21,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15"
-    },
-    "taxes_in_judgment": {
-      "value": [
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15",
-      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
-    },
-    "post_judgment_taxes": {
-      "value": 0,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15"
-    },
-    "current_year_estimate": {
-      "value": 5785.9,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15",
-      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
-    },
-    "buyer_tax_tail_estimate": {
-      "value": 5785.9,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15",
-      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
-    },
-    "assessed_owner_county": {
-      "value": "LANGLEY ROAD BAPTIST CHURCH 5400 LANGLEY RD HOUSTON TX 77016 LANGLEY TR 10G ABST 200 J CALLYHAN",
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15"
-    },
-    "appraised_value_county": {
-      "value": null,
-      "status": "unknown",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
-      "retrieved_at": "2026-12-15"
-    }
+  "scout_notes": {
+   "value": "Precinct 3; tipo SALE; sale# 9; sentencia 08/31/2026; anios_en_sentencia 2022 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "physical": {
-    "parcel_centroid": {
-      "value": {
-        "lon": -95.309694,
-        "lat": 29.868394
-      },
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
-      "retrieved_at": "2026-12-15"
-    },
-    "lot_sqft_gis": {
-      "value": 109531,
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
-      "retrieved_at": "2026-12-15",
-      "note": "area del poligono (aprox.); compara con HCAD land_ar"
-    },
-    "lot_dimensions_est": {
-      "value": "~146 x 756 ft (rectangulo minimo rotado)",
-      "status": "inferred",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
-      "retrieved_at": "2026-12-15",
-      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
-    },
-    "fema_effective_zone": {
-      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
-    },
-    "fema_zone_shares": {
-      "value": {
-        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
-      },
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "% del area del predio por zona"
-    },
-    "fema_sfha_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway": {
-      "value": "no",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "parcel_city": {
-      "value": "CITY OF HOUSTON",
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_site_address": {
+   "value": "0 LANGLEY, HOUSTON, 77016",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "legal": {
-    "sale_type": {
-      "value": "SALE",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "cause_no": {
-      "value": "202534821",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "judgment_date": {
-      "value": "08/31/2026",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "redemption_or_new_trial_risk": {
-      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-08-28: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
-      "status": "inferred",
-      "source": "calculo propio sobre lista oficial",
-      "retrieved_at": "2026-12-15",
-      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
-    },
-    "redemption_note": {
-      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
-      "status": "inferred",
-      "source": "inferido de HCAD jur_exempt",
-      "retrieved_at": "2026-12-15",
-      "note": "No es asesoria legal: attorney review recommended"
-    },
-    "tax_suit_defendants": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "service_method": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "bankruptcy": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://pacer.uscourts.gov",
-      "retrieved_at": "2026-12-15",
-      "note": "PACER requiere cuenta"
-    },
-    "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
-      "status": "inferred",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_owner": {
+   "value": "LANGLEY ROAD BAPTIST CHURCH (1.0000%)",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "human_blockers": [
-    {
-      "agent": "legal",
-      "item": "Leer demandados y citacion del cause 202534821 en hcdistrictclerk.com (login)",
-      "why": "requiere login/cuenta"
-    },
-    {
-      "agent": "legal",
-      "item": "Buscar bancarrota de LANGLEY ROAD BAPTIST CHURCH (1.0000%) en PACER",
-      "why": "requiere login/cuenta"
-    }
-  ],
-  "title": {
-    "rp_hits_grantee": {
-      "value": [],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_hits_grantor": {
-      "value": [
-        "RP-2026-83591 | 03/05/2026 | MAP | Grantor: LANGLEY ROAD LODGE Grantee: SEE INSTRUMENT | Desc: LANGLEY ROAD LODGE",
-        "RP-2021-674821 | 11/23/2021 | AFFT | Grantor: HOUSTON INTERNATIONAL CHURCH OF GOD Grantor: INTERNATIONAL CHURCH OF GOD Grantor: LANGLEY ROAD CHURCH OF GOD Grantor: NORTH BELT CHURCH OF GOD Grantee: SEE INSTRUMENT | Desc: HUMBLE ACRES Sec: 2 Block: 10",
-        "RP-2019-22344 | 01/17/2019 | MAP | Grantor: LANGLEY ROAD PLACE AMENDING PLAT NO 1 Grantee: SEE INSTRUMENT | Desc: LANGLEY ROAD PLACE AMENDING PLAT NO 1"
-      ],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {
-        "MAP": 2,
-        "AFFT": 1
-      },
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
-      "retrieved_at": "2026-12-15"
-    },
-    "rp_summary": {
-      "value": "0 instruments as grantee, 3 as grantor (index, name 'LANGLEY ROAD')",
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    }
+  "hcad_mailing_address": {
+   "value": "5400 LANGLEY RD, HOUSTON, TX, 77016-3002",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "valuation": {
-    "value_base": {
-      "value": 272250.0,
-      "status": "inferred",
-      "source": "HCAD real_acct.txt tot_mkt_val",
-      "retrieved_at": "2026-12-15",
-      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
-    },
-    "value_low": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "value_high": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "comps": {
-      "value": [],
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "no accesibles desde este entorno"
-    },
-    "expected_close_from_ratio": {
-      "value": 138030.75,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
-    },
-    "expected_close_from_premium": {
-      "value": 47245.77,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "apertura x 1.088 (benchmark del playbook)"
-    },
-    "all_in_costs": {
-      "value": {
-        "puja_esperada": 138030.75,
-        "impuestos_que_hereda": 5785.9,
-        "quiet_title_supuesto": 4000,
-        "cierre_supuesto": 4140.92,
-        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
-      },
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
-    },
-    "all_in_cost_at_expected_close": {
-      "value": 151957.57,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    },
-    "bid_ceiling": {
-      "value": 201955.44,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
-    },
-    "margin_at_expected_close": {
-      "value": 0.792,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
-    },
-    "exit_strategy_used": {
-      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_state_class": {
+   "value": "C2",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $201,955 >= cierre esperado $138,031. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
-    "bid_ceiling": 201955.44,
-    "all_in_cost_estimate": 151957.57,
-    "contradictions": [],
-    "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
-    ]
+  "hcad_land_sqft": {
+   "value": "108900",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_acres": {
+   "value": "2.5000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_sqft": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_year_improved": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_value": {
+   "value": "272250",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_value": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_market_value": {
+   "value": "272250",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_prior_market_value": {
+   "value": "272250",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_exemptions": {
+   "value": "none on roll",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_homestead_on_roll": {
+   "value": "no",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_detail": {
+   "value": "Land Neighborhood Section 4 6600.0000xSF $16500 | Land Neighborhood Section 4 102300.0000xSF $255750",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_buildings": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_deeds_recorded": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_legal": {
+   "value": "TR 10G ABST 200 J CALLYHAN",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_owner_since": {
+   "value": "01/02/1999",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   }
+ },
+ "tax": {
+  "delinquent_by_year": {
+   "value": [
+    {
+     "year": 2022,
+     "tax": 3596.77,
+     "penalties_interest": 2122.08,
+     "collection_penalty": 1074.23,
+     "total": 6793.08
+    },
+    {
+     "year": 2023,
+     "tax": 5485.33,
+     "penalties_interest": 2578.11,
+     "collection_penalty": 1505.61,
+     "total": 9569.05
+    },
+    {
+     "year": 2024,
+     "tax": 5696.45,
+     "penalties_interest": 1993.74,
+     "collection_penalty": 1426.19,
+     "total": 9116.38
+    },
+    {
+     "year": 2025,
+     "tax": 5785.9,
+     "penalties_interest": 1330.76,
+     "collection_penalty": 1318.04,
+     "total": 8434.7
+    }
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15",
+   "note": "statement as of 12/15/2026"
+  },
+  "total_due_all_years": {
+   "value": 33913.21,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15"
+  },
+  "taxes_in_judgment": {
+   "value": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15",
+   "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+  },
+  "post_judgment_taxes": {
+   "value": 0,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15"
+  },
+  "current_year_estimate": {
+   "value": 5785.9,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15",
+   "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+  },
+  "buyer_tax_tail_estimate": {
+   "value": 5785.9,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15",
+   "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+  },
+  "assessed_owner_county": {
+   "value": "LANGLEY ROAD BAPTIST CHURCH 5400 LANGLEY RD HOUSTON TX 77016 LANGLEY TR 10G ABST 200 J CALLYHAN",
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15"
+  },
+  "appraised_value_county": {
+   "value": null,
+   "status": "unknown",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0420540000059",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "physical": {
+  "parcel_centroid": {
+   "value": {
+    "lon": -95.309694,
+    "lat": 29.868394
+   },
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
+   "retrieved_at": "2026-12-15"
+  },
+  "lot_sqft_gis": {
+   "value": 109531,
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
+   "retrieved_at": "2026-12-15",
+   "note": "area del poligono (aprox.); compara con HCAD land_ar"
+  },
+  "lot_dimensions_est": {
+   "value": "~146 x 756 ft (rectangulo minimo rotado)",
+   "status": "inferred",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0420540000059)",
+   "retrieved_at": "2026-12-15",
+   "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+  },
+  "fema_effective_zone": {
+   "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+  },
+  "fema_zone_shares": {
+   "value": {
+    "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+   },
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "% del area del predio por zona"
+  },
+  "fema_sfha_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway": {
+   "value": "no",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "parcel_city": {
+   "value": "CITY OF HOUSTON",
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "legal": {
+  "sale_type": {
+   "value": "SALE",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "cause_no": {
+   "value": "202534821",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "judgment_date": {
+   "value": "08/31/2026",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "redemption_or_new_trial_risk": {
+   "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-08-28: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+   "status": "inferred",
+   "source": "calculo propio sobre lista oficial",
+   "retrieved_at": "2026-12-15",
+   "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+  },
+  "redemption_note": {
+   "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+   "status": "inferred",
+   "source": "inferido de HCAD jur_exempt",
+   "retrieved_at": "2026-12-15",
+   "note": "No es asesoria legal: attorney review recommended"
+  },
+  "tax_suit_defendants": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "service_method": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "bankruptcy": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://pacer.uscourts.gov",
+   "retrieved_at": "2026-12-15",
+   "note": "PACER requiere cuenta"
+  },
+  "legal_summary": {
+   "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+   "status": "inferred",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "human_blockers": [
+  {
+   "agent": "legal",
+   "item": "Leer demandados y citacion del cause 202534821 en hcdistrictclerk.com (login)",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "legal",
+   "item": "Buscar bancarrota de LANGLEY ROAD BAPTIST CHURCH (1.0000%) en PACER",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "reviewer",
+   "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
+   "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
+  }
+ ],
+ "title": {
+  "rp_hits_grantee": {
+   "value": [],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_hits_grantor": {
+   "value": [
+    "RP-2026-83591 | 03/05/2026 | MAP | Grantor: LANGLEY ROAD LODGE Grantee: SEE INSTRUMENT | Desc: LANGLEY ROAD LODGE",
+    "RP-2021-674821 | 11/23/2021 | AFFT | Grantor: HOUSTON INTERNATIONAL CHURCH OF GOD Grantor: INTERNATIONAL CHURCH OF GOD Grantor: LANGLEY ROAD CHURCH OF GOD Grantor: NORTH BELT CHURCH OF GOD Grantee: SEE INSTRUMENT | Desc: HUMBLE ACRES Sec: 2 Block: 10",
+    "RP-2019-22344 | 01/17/2019 | MAP | Grantor: LANGLEY ROAD PLACE AMENDING PLAT NO 1 Grantee: SEE INSTRUMENT | Desc: LANGLEY ROAD PLACE AMENDING PLAT NO 1"
+   ],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_type_counts": {
+   "value": {
+    "MAP": 2,
+    "AFFT": 1
+   },
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
+   "retrieved_at": "2026-12-15"
+  },
+  "rp_summary": {
+   "value": "0 instruments as grantee, 3 as grantor (index, name 'LANGLEY ROAD')",
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LANGLEY ROAD')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  }
+ },
+ "valuation": {
+  "value_base": {
+   "value": 272250.0,
+   "status": "inferred",
+   "source": "HCAD real_acct.txt tot_mkt_val",
+   "retrieved_at": "2026-12-15",
+   "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+  },
+  "value_low": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "value_high": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "comps": {
+   "value": [],
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "no accesibles desde este entorno"
+  },
+  "expected_close_from_ratio": {
+   "value": 138030.75,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+  },
+  "expected_close_from_premium": {
+   "value": 47245.77,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "apertura x 1.088 (benchmark del playbook)"
+  },
+  "all_in_costs": {
+   "value": {
+    "puja_esperada": 138030.75,
+    "impuestos_que_hereda": 5785.9,
+    "quiet_title_supuesto": 4000,
+    "cierre_supuesto": 4140.92,
+    "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+   },
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+  },
+  "all_in_cost_at_expected_close": {
+   "value": 151957.57,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  },
+  "bid_ceiling": {
+   "value": 201955.44,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+  },
+  "margin_at_expected_close": {
+   "value": 0.792,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+  },
+  "exit_strategy_used": {
+   "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "review": {
+  "decision": "CONDICIONAL",
+  "rationale": "Tracto de ~2.5 acres (108,900 sf), HCAD $272,250, de una iglesia (Langley Road Baptist Church) sin homestead, FEMA X, techo teorico $201,955 vs all-in $151,958. Hechos decisivos: es capital alto con un dueno institucional y la busqueda del Clerk uso el nombre truncado 'LANGLEY ROAD', cuyas 3 filas son de otras entidades, asi que el titulo esta sin revisar; y legal esta bloqueado. Es acreaje (Abst 200), no un lote platificado, por lo que el uso para duplex requiere subdivision y plat. CONDICIONAL con muchas condiciones. Attorney review recommended.",
+  "contradictions": [
+   "title busco 'LANGLEY ROAD' y las 3 filas (Langley Road Lodge, plat Langley Road Place, iglesia de Dios) no son del dueno ni del predio: 0 filas relevantes.",
+   "Estrategia de Miguel es lote para duplex; esto es un tracto de acreaje (TR 10G ABST 200) y valuation uso reventa al valor HCAD (con 100% de valor y $2.50/sf), sin comps; subdivision/plat no presupuestada.",
+   "Cierre esperado por razon $138,031 vs por prima $47,246 (2.9x) y apertura $43,424 es 16% del valor: el all-in depende de un supuesto no respaldado.",
+   "Apertura $43,424 mayor que lo adeudado $33,913. Una iglesia puede reclamar exencion religiosa o redimir; el roll muestra 'none' pero el uso real es desconocido."
+  ],
+  "bid_ceiling": 201955.44,
+  "all_in_cost_estimate": 151957.57,
+  "conditions_to_buy": [
+   "Leer el indice del Clerk por descripcion legal (Tr 10G Abst 200 J Callyhan) y por 'LANGLEY ROAD BAPTIST CHURCH' completo, con imagenes",
+   "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
+   "Verificar uso real y si hay edificios/estacionamiento, y si alguna exencion fue solicitada (HCAD/HCAD protests)",
+   "Confirmar acceso, frente a Langley Rd, plat y posibilidad de subdivision/duplex",
+   "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
+   "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
+   "Confirmar plazo de redencion para no-homestead con abogado",
+   "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+  ]
+ }
 }

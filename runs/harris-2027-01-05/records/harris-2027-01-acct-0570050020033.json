@@ -486,17 +486,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $41,731 >= cierre esperado $30,588. Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "NO PARA DUPLEX",
+    "rationale": "La descripcion legal es '.50 U/D INT IN LT 33': se subasta solo un interes indiviso del 50%, no el lote entero, asi que no se puede construir un duplex sin particion o compra del otro 50%. Ademas hay 6 LIEN de la Ciudad de Houston (2016-2022) cuya Desc coincide con Lot 33 Block 2 INDEPENDENCE HOME y el modelo los trata como cero, y una senal de dueno fallecido (EST). El techo de $41,731 supone reventa del lote completo y no es confiable. Fuera de estrategia; attorney review recommended.",
     "bid_ceiling": 41730.71,
     "all_in_cost_estimate": 36787.62,
-    "contradictions": [],
+    "contradictions": [
+      "El techo de puja ($41,731) y el valor $60,331 se usan como si fuera el lote completo, pero el legal es 50% indiviso; HCAD area 10,308 sf vs GIS 21,959 sf (HCAD ~47% del poligono).",
+      "Seis LIEN de la Ciudad con Desc que coincide con el predio (RP-2016-190691, RP-2018-551934, RP-2019-24296, RP-2020-480889, RP-2021-741820, RP-2022-282772) vs modelo de costos con liens 'NO CUANTIFICADO'/cero; si sobreviven la venta no estan en el costo total.",
+      "Posible dueno fallecido: AFFT RP-2023-209870 nombra 'SELLS LOUIS G EST' (otro lote, Pleasant View Lot 32, solo nombre); riesgo de herederos no citados.",
+      "La apertura ($15,004) es 135% mayor que el total adeudado ($6,386): no explicado."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
+      "Obtener cartas de saldo/liberacion de cada LIEN de la Ciudad y confirmar si se extinguen con la venta fiscal (attorney review recommended).",
+      "Confirmar quien es dueno del otro 50% y si hay particion/co-tenencia; solo vale la pena si Miguel acepta un interes indiviso.",
+      "Confirmar si el dueno Louis Sells esta fallecido y si hay sucesion/herederos citados.",
+      "Explicar por que la apertura ($15,004) es mayor que el total adeudado en el estado de cuenta ($6,386): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado."
     ]
   }
 }

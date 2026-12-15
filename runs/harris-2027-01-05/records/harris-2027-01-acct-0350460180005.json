@@ -493,6 +493,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de CURRENT OWNER (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Correr busqueda del Clerk por descripcion legal (no existe seccion title) y FEMA",
+      "why": "modo barato: sin agente title ni busquedas nuevas"
     }
   ],
   "valuation": {
@@ -579,17 +584,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $45,133 >= cierre esperado $32,797. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "El demandado es 'CURRENT OWNER' con direccion desconocida, lo que apunta a citacion por publicacion y deja abierta la ventana TRCP 329 hasta 2028-08-03; son 26 anos de impuestos (2000-2025) y propiedad desde 1988. Ademas el registro no tiene seccion title y FEMA es desconocido, asi que el techo de $45,133 se calculo sin gravamenes ni inundacion. Con evidencia tan escasa no se sube de VIGILAR. Attorney review recommended.",
     "bid_ceiling": 45133.34,
     "all_in_cost_estimate": 39043.78,
-    "contradictions": [],
+    "contradictions": [
+      "El registro no tiene seccion `title`: no hay evidencia de gravamenes aunque el modelo de costos los trata como cero ('NO CUANTIFICADO').",
+      "FEMA efectivo es 'unknown' y sin datos de floodway, pero el techo de puja ($45,133) y 'cierre esperado' se calcularon igual.",
+      "Area HCAD 8,172 sf vs GIS 9,107 sf (11% de diferencia) y legal 'TRS 17A & 17B' (dos tramos): el area real y el frente utilizable son inciertos.",
+      "La apertura ($17,849) es 25% mayor que el total adeudado ($14,237) sin explicacion; el dueno 'CURRENT OWNER / ADDRESS UNKNOWN' es una etiqueta, no un nombre, asi que ninguna busqueda por nombre es posible."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Correr el indice del Clerk por descripcion legal (TRS 17A & 17B BLK 15 SUMBARDO) y leer imagenes: no hay seccion title.",
+      "Obtener FEMA efectivo y floodway del predio (consulta no hecha/fallida).",
+      "Identificar al dueno real (HCAD dice 'CURRENT OWNER') y verificar citacion por publicacion y sucesion.",
+      "Confirmar el area real (HCAD 8,172 vs GIS 9,107 sf) y que ambos tramos 17A y 17B son los subastados.",
+      "Explicar por que la apertura ($17,849) es mayor que el total adeudado en el estado de cuenta ($14,237): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy)."
     ]
   }
 }

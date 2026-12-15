@@ -1,679 +1,693 @@
 {
-  "property_id": "harris-2027-01-acct-0222330140007",
-  "sale_id": "harris-2027-01-05",
-  "county": "Harris",
-  "address": "0 DELHI ST HOUSTON 77022",
-  "account_no": "0222330140007",
-  "cause_no": "202181889",
-  "intake": {
-    "opening_bid": {
-      "value": 31255.2,
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "scout_notes": {
-      "value": "Precinct 1; tipo SALE; sale# 2; sentencia 08/14/2026; anios_en_sentencia 2020 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
-      "status": "verified",
-      "source": "candidatos.csv (scout)",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_site_address": {
-      "value": "0 DELHI ST, HOUSTON, 77022",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner": {
-      "value": "CAMINO NUEVO LLC (1.0000%)",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_mailing_address": {
-      "value": "PO BOX 6296, SAN ANTONIO, TX, 78209-0296",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_state_class": {
-      "value": "C1",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_sqft": {
-      "value": "6000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_acres": {
-      "value": "0.1377",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_sqft": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_year_improved": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_value": {
-      "value": "168000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_building_value": {
-      "value": "0",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_market_value": {
-      "value": "168000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_prior_market_value": {
-      "value": "168000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_exemptions": {
-      "value": "none on roll",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_homestead_on_roll": {
-      "value": "no",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_land_detail": {
-      "value": "Res Vacant Table Value 6000.0000xSF $168000",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_buildings": {
-      "value": "",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_deeds_recorded": {
-      "value": "02/25/2019 2019-RP-2019-073535 | 03/05/2025 2025-RP-2025-100881 | 08/25/2004 2004-0363247",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_legal": {
-      "value": "LTS 7 & 8 BLK 14 LINCOLN HEIGHTS",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    },
-    "hcad_owner_since": {
-      "value": "03/05/2025",
-      "status": "verified",
-      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-      "retrieved_at": "2026-12-15"
-    }
+ "property_id": "harris-2027-01-acct-0222330140007",
+ "sale_id": "harris-2027-01-05",
+ "county": "Harris",
+ "address": "0 DELHI ST HOUSTON 77022",
+ "account_no": "0222330140007",
+ "cause_no": "202181889",
+ "intake": {
+  "opening_bid": {
+   "value": 31255.2,
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "tax": {
-    "delinquent_by_year": {
-      "value": [
-        {
-          "year": 2020,
-          "tax": 2879.27,
-          "penalties_interest": 2389.79,
-          "collection_penalty": 989.11,
-          "total": 6258.17
-        },
-        {
-          "year": 2021,
-          "tax": 1201.3,
-          "penalties_interest": 852.93,
-          "collection_penalty": 385.02,
-          "total": 2439.25
-        },
-        {
-          "year": 2022,
-          "tax": 3170.73,
-          "penalties_interest": 1870.74,
-          "collection_penalty": 946.99,
-          "total": 5988.46
-        },
-        {
-          "year": 2023,
-          "tax": 3384.87,
-          "penalties_interest": 1590.9,
-          "collection_penalty": 929.09,
-          "total": 5904.86
-        },
-        {
-          "year": 2025,
-          "tax": 3570.36,
-          "penalties_interest": 821.18,
-          "collection_penalty": 813.32,
-          "total": 5204.86
-        }
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
-    },
-    "total_due_all_years": {
-      "value": 25795.6,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15"
-    },
-    "taxes_in_judgment": {
-      "value": [
-        2020,
-        2021,
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15",
-      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
-    },
-    "post_judgment_taxes": {
-      "value": 0,
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15"
-    },
-    "current_year_estimate": {
-      "value": 3570.36,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15",
-      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
-    },
-    "buyer_tax_tail_estimate": {
-      "value": 3570.36,
-      "status": "inferred",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15",
-      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
-    },
-    "assessed_owner_county": {
-      "value": "CAMINO NUEVO LLC PO BOX 6296 SAN ANTONIO TX 78209 DELHI ST LTS 7 & 8 BLK 14 LINCOLN HEIGHTS",
-      "status": "verified",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15"
-    },
-    "appraised_value_county": {
-      "value": null,
-      "status": "unknown",
-      "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
-      "retrieved_at": "2026-12-15"
-    }
+  "scout_notes": {
+   "value": "Precinct 1; tipo SALE; sale# 2; sentencia 08/14/2026; anios_en_sentencia 2020 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+   "status": "verified",
+   "source": "candidatos.csv (scout)",
+   "retrieved_at": "2026-12-15"
   },
-  "physical": {
-    "parcel_centroid": {
-      "value": {
-        "lon": -95.387539,
-        "lat": 29.817064
-      },
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
-      "retrieved_at": "2026-12-15"
-    },
-    "lot_sqft_gis": {
-      "value": 6107,
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
-      "retrieved_at": "2026-12-15",
-      "note": "area del poligono (aprox.); compara con HCAD land_ar"
-    },
-    "lot_dimensions_est": {
-      "value": "~60 x 102 ft (rectangulo minimo rotado)",
-      "status": "inferred",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
-      "retrieved_at": "2026-12-15",
-      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
-    },
-    "fema_effective_zone": {
-      "value": "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
-    },
-    "fema_zone_shares": {
-      "value": {
-        "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)": 100.0
-      },
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15",
-      "note": "% del area del predio por zona"
-    },
-    "fema_sfha_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway": {
-      "value": "no",
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "floodway_pct": {
-      "value": 0.0,
-      "status": "verified",
-      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-      "retrieved_at": "2026-12-15"
-    },
-    "parcel_city": {
-      "value": "CITY OF HOUSTON",
-      "status": "verified",
-      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_site_address": {
+   "value": "0 DELHI ST, HOUSTON, 77022",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "legal": {
-    "sale_type": {
-      "value": "SALE",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "cause_no": {
-      "value": "202181889",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "judgment_date": {
-      "value": "08/14/2026",
-      "status": "verified",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    },
-    "redemption_or_new_trial_risk": {
-      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-08-14: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
-      "status": "inferred",
-      "source": "calculo propio sobre lista oficial",
-      "retrieved_at": "2026-12-15",
-      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
-    },
-    "redemption_note": {
-      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
-      "status": "inferred",
-      "source": "inferido de HCAD jur_exempt",
-      "retrieved_at": "2026-12-15",
-      "note": "No es asesoria legal: attorney review recommended"
-    },
-    "tax_suit_defendants": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "service_method": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://www.hcdistrictclerk.com",
-      "retrieved_at": "2026-12-15",
-      "note": "hcdistrictclerk.com requiere login"
-    },
-    "bankruptcy": {
-      "value": null,
-      "status": "blocked",
-      "source": "https://pacer.uscourts.gov",
-      "retrieved_at": "2026-12-15",
-      "note": "PACER requiere cuenta"
-    },
-    "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
-      "status": "inferred",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_owner": {
+   "value": "CAMINO NUEVO LLC (1.0000%)",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "human_blockers": [
-    {
-      "agent": "legal",
-      "item": "Leer demandados y citacion del cause 202181889 en hcdistrictclerk.com (login)",
-      "why": "requiere login/cuenta"
-    },
-    {
-      "agent": "legal",
-      "item": "Buscar bancarrota de CAMINO NUEVO LLC (1.0000%) en PACER",
-      "why": "requiere login/cuenta"
-    }
-  ],
-  "title": {
-    "rp_hits_grantee": {
-      "value": [
-        "RP-2026-423643 | 10/20/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
-        "RP-2026-338160 | 08/19/2026 | W/D | Grantor: MYERS VALERIE Grantor: RICHARDS JAMES N Grantee: CAMINO NUEVO LLC | Desc: LINCOLN HEIGHTS ADDITION Lot: 7-8 Block: 14",
-        "RP-2026-33056 | 01/29/2026 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2026-33055 | 01/29/2026 | AFFT | Grantor: BRUCE MONTEIL Grantor: CHRIST'S WAY MISSIONARY BAPTIST CHURCH Grantor: CHRIST-WAY MISSIONARY BAPTIST CHURCH Grantor: CHRISTWAY MISSIONARY BAPTIST CHURCH Grantor: JORDAN DONALD L SR Grantee: CAMINO NUEVO LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4 Related Docs",
-        "RP-2026-324696 | 08/11/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
-        "RP-2026-324695 | 08/11/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
-        "RP-2026-318523 | 08/05/2026 | L/P | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
-        "RP-2026-295690 | 07/22/2026 | W/D | Grantor: 10-45 M & N LIMITED Grantor: MCCONNELL DANA LEIGH Grantee: CAMINO NUEVO LLC | Desc: TARIN M Abstract: 778 Comment: 9.331 Related Docs",
-        "RP-2026-280421 | 07/13/2026 | W/D | Grantor: FLOHN RAYMOND ANTHONY III Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
-        "RP-2026-278016 | 07/10/2026 | W/D | Grantor: FLOW PROPERTY GROUP LLC Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE Sec: 1",
-        "RP-2026-273068 | 07/08/2026 | W/D | Grantor: FOLEY DAVID BRIAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2026-263099 | 07/01/2026 | W/D | Grantor: WRIGHT LAMIKA FRANSHAUN Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE Sec: 1",
-        "RP-2026-211247 | 05/29/2026 | W/D | Grantor: KENNEDY DAVID MICHAEL Grantee: CAMINO NUEVO LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71-72 Block: 3",
-        "RP-2026-208988 | 05/28/2026 | DEED | Grantor: ADAMS HENRY EDISON JR Grantor: LUSBY SHIRLEY ANN Grantor: ROSEN ALAN CONST Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST",
-        "RP-2026-185075 | 05/12/2026 | NOTICE | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
-        "RP-2026-181880 | 05/11/2026 | AFFT | Grantor: BOLEN CASZANDRA LYN Grantor: BRUCE MONTEIL Grantor: EVANS KAY HOPE Grantor: GARCIA DAVID Grantor: HOPE CHESTER FORREST JR Grantor: HOPE GEORGE BUSTER Grantor: HOPE RICHARD Grantor: HOPE TERRY DIANA Grantor: LEAL SHERRY ANN Grantor: MCAFEE TIFFANY DENISE Grantor: MCCLELLAN CHARLES SHANE Grantor: MCCLELLAN JOHN WINSTON Grantor: RAMIREZ JOE Grantor: RAMIREZ TONI MARIE Grantor: RAMIREZE TONY JOE Grantor: WARNER GEORGE WILLIAM Grantor: WARNER PAUL MATTHEW Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2026-15539 | 01/14/2026 | L/P | Grantor: KAPUR RAMESH Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2026-141341 | 04/14/2026 | LIEN | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2026-12406 | 01/13/2026 | W/D | Grantor: ALVAREZ RAYMOND GONZALES Grantor: GUTIERREZ RAYMOND Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137",
-        "RP-2025-8347 | 01/08/2025 | W/D | Grantor: TRAINA MARCIA ANN Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2025-67973 | 02/26/2025 | W/D | Grantor: EVANS KAY HOPE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-67972 | 02/26/2025 | W/D | Grantor: HOPE TERRY DIANA Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-67971 | 02/26/2025 | W/D | Grantor: MCCLELLAN CHARLES SHANE Grantor: MCCLELLAN JOHN WINSTON Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-65948 | 02/25/2025 | W/D | Grantor: PORTER JAMES ALVIN Grantee: CAMINO NUEVO LLC | Desc: CARVERCREST ADDITION Lot: 6-7 Block: 7",
-        "RP-2025-65780 | 02/25/2025 | W/D | Grantor: WYDERMYRE TOMMY EARL Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-65779 | 02/25/2025 | W/D | Grantor: HENLEY MICHAEL BERNARD Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-54026 | 02/14/2025 | W/D | Grantor: MINNICK TERRY MACK Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2025-53945 | 02/14/2025 | W/D | Grantor: HOPE RICHARD Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-53944 | 02/14/2025 | W/D | Grantor: HOPE CHESTER FORREST JR Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-53943 | 02/14/2025 | W/D | Grantor: RAMIREZ TONY JOE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-53942 | 02/14/2025 | W/D | Grantor: MCAFEE TIFFANY DENISE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-495875 | 12/17/2025 | ORDER | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Desc: THOMPSON J Abstract: 764 Comment: 0.4741 Related Docs",
-        "RP-2025-477354 | 12/03/2025 | NOTICE | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Desc: THOMPSON J Abstract: 764 Comment: 0.4741 Related Docs",
-        "RP-2025-390338 | 10/01/2025 | AFFT | Grantor: BROWN GLORIA LOREE Grantor: BRUCE MONTEIL Grantee: CAMINO NUEVO LLC | Desc: WASHINGTON TERRACE Lot: 9 Block: 29 Related Docs",
-        "RP-2025-388732 | 10/01/2025 | W/D | Grantor: BUCKNER LARHONDA ESTELLE Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE",
-        "RP-2025-354083 | 09/08/2025 | W/D | Grantor: ANDERSON JOANN CAMPBELL Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
-        "RP-2025-347996 | 09/03/2025 | W/D | Grantor: BROWN GLORIA LOREE Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2025-347990 | 09/03/2025 | W/D | Grantor: ANDERSON KATHRYN RENEE Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
-        "RP-2025-336259 | 08/26/2025 | W/D | Grantor: ANDERSON JAMIE HUGH JR Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
-        "RP-2025-328011 | 08/20/2025 | W/D | Grantor: SANFORD MITZI LOUISE HOUSTON Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-319524 | 08/14/2025 | AFFT | Grantor: MANYAZEWAL ASNAKE SHIMELS Grantor: OVERLAND SURVEYORS CONSORTIUM INC Grantee: CAMINO NUEVO LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1-3 Block: 1 Related Docs",
-        "RP-2025-301186 | 08/01/2025 | W/D | Grantor: DAVIS CODY RAY Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1",
-        "RP-2025-296543 | 07/30/2025 | AFFT | Grantor: 1ST OPTION TITLE Grantor: RANSOM AMANDA ELIZABETH Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5 Related Docs",
-        "RP-2025-296542 | 07/30/2025 | AFFT | Grantor: 1ST OPTION TITLE Grantor: RANSOM CLAY THOMAS Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5 Related Docs",
-        "RP-2025-27725 | 01/27/2025 | W/D | Grantor: MCMILLAN WILLIAM ELMO Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2025-27719 | 01/27/2025 | W/D | Grantor: LOREDO CHRIS TINA Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2025-266712 | 07/10/2025 | W/D | Grantor: ARMSTRONG JAIME LYNN Grantee: CAMINO NUEVO LLC | Desc: NORTHLINE TERRACE Sec: 2 Lot: 470-471 Block: 11 Related Docs",
-        "RP-2025-266694 | 07/10/2025 | W/D | Grantor: SANFORD KEVIN RAY Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-266467 | 07/10/2025 | W/D | Grantor: AGUA MARY PONDER Grantor: LA TAZALEA PONDER MARY Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 5 Lot: 27 Block: 5",
-        "RP-2025-266345 | 07/10/2025 | W/D | Grantor: CHRIST'S WAY MISSIONARY BAPTIST CHURCH Grantor: CHRIST-WAY MISSIONARY BAPTIST CHURCH Grantor: CHRISTWAY MISSIONARY BAPTIST CHURCH Grantee: CAMINO NUEVO LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4 Related Docs",
-        "RP-2025-256990 | 07/03/2025 | W/D | Grantor: CONLEY DIANNA TRANEY Grantee: CAMINO NUEVO LLC | Desc: WESTOVER ADDITION Sec: 3 Lot: 8 Block: 3",
-        "RP-2025-256856 | 07/03/2025 | W/D | Grantor: DALE BILLIE DIANE Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-256790 | 07/03/2025 | W/D | Grantor: PONDER DUDLEY WAYNE III Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 5 Lot: 27 Block: 5",
-        "RP-2025-234923 | 06/18/2025 | W/D | Grantor: RANSOM AMANDA ELIZABETH Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 48 Block: 5 Related Docs",
-        "RP-2025-234922 | 06/18/2025 | W/D | Grantor: RANSOM CLAY THOMAS Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 48 Block: 5 Related Docs",
-        "RP-2025-231047 | 06/16/2025 | W/D | Grantor: MANYAZEWAL ASNAKE SHIMELS Grantee: CAMINO NUEVO LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1 Block: 1 Related Docs",
-        "RP-2025-222487 | 06/11/2025 | DEED | Grantor: HOUSTON SOCIETY FOR PREVENTION OF CRUELTY TO ANIMALS Grantor: HOUSTON SPCA Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
-        "RP-2025-212912 | 06/04/2025 | W/D | Grantor: WARNER PAUL MATTHEW Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-211700 | 06/03/2025 | W/D | Grantor: ADAMS BRANDON DEMETRI Grantee: CAMINO NUEVO LLC | Desc: LA SALETTE PLACE Sec: 4 Lot: 17 Block: 18",
-        "RP-2025-204854 | 05/29/2025 | W/D | Grantor: HOPE GEORGE BUSTER III Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-204853 | 05/29/2025 | W/D | Grantor: BOLEN CASZANDRA LYN Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-204820 | 05/29/2025 | W/D | Grantor: MINOR PATRICIA JEAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-204558 | 05/29/2025 | W/D | Grantor: WASHINGTON MICHELLE LANAE Grantee: CAMINO NUEVO LLC | Desc: OAK MANOR Sec: 4 Lot: 7 Block: 3",
-        "RP-2025-202793 | 05/28/2025 | W/D | Grantor: SANFORD MICHAEL EDWARD Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-202792 | 05/28/2025 | W/D | Grantor: DEMMER SANDRA PARSLEY Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-202791 | 05/28/2025 | W/D | Grantor: DEMMER SANDRA PARSLEY Grantor: SANFORD DONALD CARL Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Block: 10",
-        "RP-2025-202790 | 05/28/2025 | W/D | Grantor: SANFORD JASON DANIEL Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Block: 10",
-        "RP-2025-202789 | 05/28/2025 | W/D | Grantor: SANFORD TINA BERNEICE Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-187827 | 05/19/2025 | W/D | Grantor: KENNEDY STEVEN CRAIG Grantee: CAMINO NUEVO LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71-72 Block: 3",
-        "RP-2025-187737 | 05/19/2025 | W/D | Grantor: BLADE HAWATHA HOBERT HOLMAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-187727 | 05/19/2025 | W/D | Grantor: FOLEY CLAUDIS-MICHAEL JOHNSON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-187726 | 05/19/2025 | W/D | Grantor: FOLEY JORDAN-SAMUEL JOHNSON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-173595 | 05/08/2025 | W/D | Grantor: LEAL SHERRY ANN Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-173593 | 05/08/2025 | W/D | Grantor: PIERRE JOHN B JR Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
-        "RP-2025-173592 | 05/08/2025 | W/D | Grantor: SMITH ESTHER RUTH Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
-        "RP-2025-173591 | 05/08/2025 | W/D | Grantor: PIERRE BRIDGET MONIQUE Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
-        "RP-2025-173546 | 05/08/2025 | W/D | Grantor: POSTGATE ROBERT SCOTT Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
-        "RP-2025-173545 | 05/08/2025 | W/D | Grantor: POSTGATE CRYSTLE RENEE Grantee: CAMINO NUEVO LLC | Desc: SAN JACINTO TERRACE Block: 2",
-        "RP-2025-173544 | 05/08/2025 | W/D | Grantor: FLOHN KIM MARIE Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
-        "RP-2025-173536 | 05/08/2025 | W/D | Grantor: HALLADAY SHELLY Grantor: LEVENS SHELLY SUE Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
-        "RP-2025-173535 | 05/08/2025 | W/D | Grantor: LIVINGSTON PATTY Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
-        "RP-2025-173534 | 05/08/2025 | W/D | Grantor: CRUTCHFIELD MARY KAY Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
-        "RP-2025-149696 | 04/23/2025 | W/D | Grantor: MINNICK MARVIN BENJAMIN JR Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2025-148086 | 04/22/2025 | W/D | Grantor: LEVENS LYN HALL EST Grantor: LEVENS ROSEMARY CATHERINE EST Grantor: MOYER LANASA LEA Grantee: CAMINO NUEVO LLC | Desc: CHAPMANS Sec: 2 Block: 19 Tract: 1A-2A",
-        "RP-2025-148085 | 04/22/2025 | W/D | Grantor: LEVENS LAYNE HALL Grantor: LEVENS LYN HALL EST Grantor: LEVENS ROSEMARY CATHERINE EST Grantee: CAMINO NUEVO LLC | Desc: CHAPMANS Sec: 2 Block: 19 Tract: 1A - 2A",
-        "RP-2025-133139 | 04/10/2025 | W/D | Grantor: MCCALLA DUANE WHITNEY Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-133138 | 04/10/2025 | W/D | Grantor: CARTER MICHELLE ANGELIQUE Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-133137 | 04/10/2025 | W/D | Grantor: MCCALLA ERROL WHITNEY Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-133136 | 04/10/2025 | W/D | Grantor: MCCALLA ANN WILLIAMS Grantor: MUHAMMAD JANELLE MCCALLA EST Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-132874 | 04/10/2025 | W/D | Grantor: FOLEY LARRY D Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2025-116751 | 04/01/2025 | W/D | Grantor: GARCIA DAVID Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-116478 | 04/01/2025 | W/D | Grantor: WALKER NATALIE ANN Grantee: CAMINO NUEVO LLC | Desc: BROWN S Abstract: 7 Comment: 1.00000",
-        "RP-2025-101094 | 03/21/2025 | W/D | Grantor: WARNER GEORGE WILLLAM Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
-        "RP-2025-100881 | 03/20/2025 | W/D | Grantor: JOHNSON ANDRA D Grantee: CAMINO NUEVO LLC | Desc: LINCOLN HEIGHTS ADDITION Lot: 7-8 Block: 14",
-        "RP-2024-94908 | 03/19/2024 | W/D | Grantor: MURRAY STANLEY JR Grantee: CAMINO NUEVO LLC | Desc: EASTEX OAKS VILLAGE Sec: 1 Lot: 17 Block: 1",
-        "RP-2024-94907 | 03/19/2024 | W/D | Grantor: MURRAY MARIKA LANITA Grantee: CAMINO NUEVO LLC | Desc: EASTEX OAKS VILLAGE Sec: 1 Lot: 17 Block: 1",
-        "RP-2024-50167 | 02/13/2024 | W/D | Grantor: DAVIS VIVON SR Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
-        "RP-2024-471492 | 12/19/2024 | W/D | Grantor: MCHENRY RONALD WAYNE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2024-471491 | 12/19/2024 | W/D | Grantor: MCHENRY KENNETH LEE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2024-471433 | 12/18/2024 | W/D | Grantor: SIZER DONNA MERRITT Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2024-463222 | 12/13/2024 | ASSGN | Grantor: MINNICK DENNNS LEE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5 Related Docs",
-        "RP-2024-460835 | 12/11/2024 | W/D | Grantor: HENLEY VINCENT GERARD Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2024-457417 | 12/09/2024 | W/D | Grantor: RUNNELS JOHN ALFRED Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2024-457408 | 12/09/2024 | W/D | Grantor: CURTIS DEBORAH VERDUN Grantee: CAMINO NUEVO LLC | Desc: BONITA GARDENS Lot: 81 Block: 5",
-        "RP-2024-457364 | 12/09/2024 | W/D | Grantor: TURNER CECIL WOODSON JR Grantee: CAMINO NUEVO LLC | Desc: MILBY-DALE Lot: 6 Block: 5",
-        "RP-2024-457335 | 12/09/2024 | W/D | Grantor: HENLEY VINCENT GERARD Grantee: CAMINO NUEVO LLC | Desc: LULA B MCCOMB ADDITION Lot: 8 Block: 3",
-        "RP-2024-452521 | 12/04/2024 | W/D | Grantor: HOBBS KELLEY HUBBARD Grantee: CAMINO NUEVO LLC | Desc: CYPRESS POINT Sec: 1 Lot: 12 Block: 9",
-        "RP-2024-452251 | 12/04/2024 | W/D | Grantor: GARRISON AMANDA NOELLE Grantee: CAMINO NUEVO LLC | Desc: WOODLAND TRAILS Sec: 2 Lot: 32 Block: 8",
-        "RP-2024-438575 | 11/22/2024 | W/D | Grantor: TUBBS BRETT ALLEN Grantee: CAMINO NUEVO LLC | Desc: GREENGATE PLACE Sec: 5 Lot: 3 Block: 30",
-        "RP-2024-362523 | 10/01/2024 | W/D | Grantor: BRITTON DORELLE DRUMOND Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 8 Lot: 14 Block: 5",
-        "RP-2024-3542 | 01/03/2024 | W/D | Grantor: DAVIS DUNCAN TODD Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
-        "RP-2024-237620 | 06/28/2024 | W/D | Grantor: TELEMACQUE ROLAND JAMES Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-237619 | 06/28/2024 | W/D | Grantor: LOUIS RAHEEM JOSEPH Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-237618 | 06/28/2024 | W/D | Grantor: GARDENER JASON Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-234524 | 06/27/2024 | W/D | Grantor: JOHN MICHAEL ERIC Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-234523 | 06/27/2024 | W/D | Grantor: JAMES JOYCE Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-234228 | 06/27/2024 | W/D | Grantor: EDD ALBERTINA Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46 Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-221512 | 06/18/2024 | W/D | Grantor: JAMES STEVE EGBERT Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-175519 | 05/14/2024 | W/D | Grantor: MOLDEN JORDAN MARCELLUS Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD PARK TERRACE Sec: 2 Lot: 250 Block: 7",
-        "RP-2024-165828 | 05/07/2024 | W/D | Grantor: MITCHELL BRADLEY TERRILL Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
-        "RP-2024-165826 | 05/07/2024 | W/D | Grantor: GOEHRING ROXANNE LOUISE Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
-        "RP-2024-165825 | 05/07/2024 | W/D | Grantor: MITCHELL TRACY WAYNE Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
-        "RP-2024-15744 | 01/17/2024 | W/D | Grantor: MEZA MARIA Grantor: ROBLES JUAN RAMON Grantor: ROBLES MARIA Grantee: CAMINO NUEVO LLC | Desc: IRVINGTON ADDITION Lot: 3 Block: 78",
-        "RP-2024-15721 | 01/17/2024 | W/D | Grantor: DAVIS MITCHELL L Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
-        "RP-2024-127704 | 04/10/2024 | W/D | Grantor: DAVIS JAYSON Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
-        "RP-2023-481347 | 12/22/2023 | W/D | Grantor: NARCISSE FREDERICK RODRIGUEZ Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20"
-      ],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_hits_grantor": {
-      "value": [
-        "RP-2026-67850 | 02/24/2026 | CONVEY | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Comment: SEE INSTRUMENT",
-        "RP-2026-466141 | 11/20/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: MC CALAIS RE LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1-2 Block: 1 Related Docs",
-        "RP-2026-420330 | 10/16/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ZARAH HOMES BUILDERS LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1",
-        "RP-2026-387659 | 09/24/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: GARCIA JOSE LUIS Grantee: GARCIA SANDRA M | Desc: SOUTH ENDS GARDENS",
-        "RP-2026-371482 | 09/11/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: RED BLUE TEXAS LLC | Desc: SHEPHERD FOREST Lot: 26 Block: 4",
-        "RP-2026-368712 | 09/10/2026 | DEED | Grantor: ALLBRITTON TERRY CONST Grantor: CAMINO NUEVO LLC Grantor: CLARK MICHAEL ERWIN Grantor: KENNEDY DAVID MICHAEL Grantor: KENNEDY STEVEN CRAIG Grantor: MUENCH BILL Grantee: LILCON HUDSON HOME TEAM LLC | Desc: BONHAM ACRES Sec: 2 Lot: 72 Block: 3",
-        "RP-2026-346987 | 08/26/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: REVIVE HOUSTON LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71 Block: 3",
-        "RP-2026-33057 | 01/29/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BUFFALO CREEK 1340 LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4",
-        "RP-2026-33056 | 01/29/2026 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
-        "RP-2026-302712 | 07/27/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ARAUJO MIKAL | Desc: NORTHLINE TERRACE Sec: 2 Lot: 470 Block: 11 Related Docs",
-        "RP-2026-302711 | 07/27/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ARAUJO MIKAL | Desc: NORTHLINE TERRACE Sec: 2 Lot: 471 Block: 11 Related Docs",
-        "RP-2026-285245 | 07/15/2026 | DEED | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Desc: SHEPHERD FOREST Block: 4-5",
-        "RP-2026-273912 | 07/08/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: KJG REALTY LLC | Desc: SHEPERD FOREST Lot: 46 Block: 5",
-        "RP-2026-181881 | 05/11/2026 | W/D | Grantor: BATSCH CHARLES EDWARD III EST Grantor: BAUTSCH ANITA CLAIRE Grantor: BAUTSCH CHARLES EDWARD III EST Grantor: CAMINO NUEVO LLC Grantor: FLEMING WENDY KAY Grantor: PERRY ANITA CLAIRE Grantee: SUAREZ DAVID R | Desc: EAST HOUSTON Block: 137",
-        "RP-2026-144068 | 04/16/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Comment: SEE INSTRUMENT",
-        "RP-2026-126807 | 04/06/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BROWN GLORIA LOREE | Desc: COLONY CROSSING VILLAGE OF TALBOTS MILL Sec: 1 Lot: 5 Block: 1",
-        "RP-2026-104942 | 03/20/2026 | A/J | Grantor: CAMINO NUEVO LLC Grantee: ADAMS HENRY EDISON JR | Comment: SEE INSTRUMENT",
-        "RP-2026-104524 | 03/19/2026 | A/J | Grantor: CAMINO NUEVO LLC Grantee: LUSBY SHIRLEY ANN | Comment: SEE INSTRUMENT",
-        "RP-2025-85345 | 03/10/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: LPHAM ENTERPRISES LLC | Desc: LULA B MCCOMB ADDITION Lot: 3 Block: 17",
-        "RP-2025-83678 | 03/10/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BURNETT PAMELA LOUISE | Desc: MILBY-DALE Lot: 6 Block: 5",
-        "RP-2025-67755 | 02/26/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: HENLEY MICHAEL BERNARD Grantee: WYDERMYRE TOMMY EARL | Comment: SEE INSTRUMENT",
-        "RP-2025-456908 | 11/18/2025 | A/J | Grantor: CAMINO NUEVO LLC Grantee: ALIGASPIDI GHOLAM Grantee: KAPUR RAMESH | Comment: SEE INSTRUMENT",
-        "RP-2025-451023 | 11/13/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: NGUYEN NGAN MY HOANG | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
-        "RP-2025-412641 | 10/17/2025 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: GASPIDI GHOLAM ALI Grantee: KAPUR RAMESH | Comment: SEE INSTRUMENT",
-        "RP-2025-390339 | 10/01/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: FAROOQ AHMAD | Desc: WASHINGTON TERRACE Lot: 9 Block: 29",
-        "RP-2025-38918 | 02/04/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SEYAH REALTY LLC | Desc: WOODLAND TRAILS Sec: 2 Lot: 32 Block: 8",
-        "RP-2025-364461 | 09/15/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: AA GOLDEN INVESTMENT LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19 Related Docs",
-        "RP-2025-343274 | 08/29/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CG ANTHONY DELIVERIES LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
-        "RP-2025-330534 | 08/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: S&Z HOMES LLC | Desc: WESTOVER ADDITION Sec: 3 Lot: 8 Block: 3",
-        "RP-2025-296544 | 07/30/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: TRUONG HUY | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5",
-        "RP-2025-261864 | 07/08/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: TERRA CONSTRUCTION SOLUTIONS LLC | Desc: OAK MANOR Lot: 7 Block: 3",
-        "RP-2025-193352 | 05/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: MARTINEZ MARIO Grantee: PAREDES EDITH | Desc: BROWN S Abstract: 7 Comment: 0.9999 Related Docs",
-        "RP-2025-174495 | 05/08/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CJ PROPERTY VENTURES LLC | Desc: PECAN GARDENS Lot: 22",
-        "RP-2025-126028 | 04/07/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: P S PROPERTIES HOUSTON LLC | Desc: SOUTH ACRES ESTATES Sec: 6 Lot: 15 Block: 4",
-        "RP-2025-106643 | 03/25/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BRIDGEGATE LLC | Desc: GREENGATE PLACE Sec: 5 Lot: 3 Block: 30",
-        "RP-2025-102442 | 03/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: R & A CUSTOM BUILDERS LLC | Desc: CYPRESS POINT Sec: 1 Lot: 12 Block: 9",
-        "RP-2025-100242 | 03/20/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CIVIC STAR HOMES LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 9 Block: 7",
-        "RP-2024-485184 | 12/30/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SPENCE LATOYA T | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
-        "RP-2024-40501 | 02/05/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SLENTZ SAMANTA | Desc: IRVINGTON ADDITION Lot: 3 Block: 78",
-        "RP-2024-284544 | 08/06/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BENBOBLAND LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
-        "RP-2024-207537 | 06/07/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SOPHIES LEGAEY LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
-        "RP-2024-179642 | 05/20/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantor: DARDEN DEREK D Grantor: DARDEN DORIE Grantor: DARDEN TIFFANI NICOLE Grantor: MOLDEN JORDAN Grantor: RANDLE ANTHONY Grantor: RANDLE JARVIS JR Grantor: RANDLE LASHORNNA Grantor: RANDLE LOUMACI VANNETTE Grantor: RANDLE MYLES Grantee: HARKOR HOMES LLC | Desc: SHEPHERD PARK TERRACE Sec: 2 Lot: 250 Block: 7"
-      ],
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {
-        "REL": 3,
-        "W/D": 141,
-        "ORDER": 4,
-        "AFFT": 6,
-        "L/P": 2,
-        "DEED": 4,
-        "NOTICE": 2,
-        "LIEN": 1,
-        "ASSGN": 1,
-        "CONVEY": 1,
-        "A/J": 3
-      },
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
-      "retrieved_at": "2026-12-15"
-    },
-    "rp_summary": {
-      "value": "126 instruments as grantee, 42 as grantor (index, name 'CAMINO NUEVO')",
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    }
+  "hcad_mailing_address": {
+   "value": "PO BOX 6296, SAN ANTONIO, TX, 78209-0296",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "valuation": {
-    "value_base": {
-      "value": 168000.0,
-      "status": "inferred",
-      "source": "HCAD real_acct.txt tot_mkt_val",
-      "retrieved_at": "2026-12-15",
-      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
-    },
-    "value_low": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "value_high": {
-      "value": null,
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "sin comparables no se inventa rango"
-    },
-    "comps": {
-      "value": [],
-      "status": "unknown",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "no accesibles desde este entorno"
-    },
-    "expected_close_from_ratio": {
-      "value": 85176.0,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
-    },
-    "expected_close_from_premium": {
-      "value": 34005.66,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "apertura x 1.088 (benchmark del playbook)"
-    },
-    "all_in_costs": {
-      "value": {
-        "puja_esperada": 85176.0,
-        "impuestos_que_hereda": 3570.36,
-        "quiet_title_supuesto": 4000,
-        "cierre_supuesto": 2555.28,
-        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
-      },
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
-    },
-    "all_in_cost_at_expected_close": {
-      "value": 95301.64,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    },
-    "bid_ceiling": {
-      "value": 123135.57,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
-    },
-    "margin_at_expected_close": {
-      "value": 0.763,
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15",
-      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
-    },
-    "exit_strategy_used": {
-      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
-      "status": "inferred",
-      "source": "calculo propio (scripts/valuation.py)",
-      "retrieved_at": "2026-12-15"
-    }
+  "hcad_state_class": {
+   "value": "C1",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   },
-  "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $123,136 >= cierre esperado $85,176. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
-    "bid_ceiling": 123135.57,
-    "all_in_cost_estimate": 95301.64,
-    "contradictions": [],
-    "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
-    ]
+  "hcad_land_sqft": {
+   "value": "6000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_acres": {
+   "value": "0.1377",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_sqft": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_year_improved": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_value": {
+   "value": "168000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_building_value": {
+   "value": "0",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_market_value": {
+   "value": "168000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_prior_market_value": {
+   "value": "168000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_exemptions": {
+   "value": "none on roll",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_homestead_on_roll": {
+   "value": "no",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_land_detail": {
+   "value": "Res Vacant Table Value 6000.0000xSF $168000",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_buildings": {
+   "value": "",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_deeds_recorded": {
+   "value": "02/25/2019 2019-RP-2019-073535 | 03/05/2025 2025-RP-2025-100881 | 08/25/2004 2004-0363247",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_legal": {
+   "value": "LTS 7 & 8 BLK 14 LINCOLN HEIGHTS",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
+  },
+  "hcad_owner_since": {
+   "value": "03/05/2025",
+   "status": "verified",
+   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+   "retrieved_at": "2026-12-15"
   }
+ },
+ "tax": {
+  "delinquent_by_year": {
+   "value": [
+    {
+     "year": 2020,
+     "tax": 2879.27,
+     "penalties_interest": 2389.79,
+     "collection_penalty": 989.11,
+     "total": 6258.17
+    },
+    {
+     "year": 2021,
+     "tax": 1201.3,
+     "penalties_interest": 852.93,
+     "collection_penalty": 385.02,
+     "total": 2439.25
+    },
+    {
+     "year": 2022,
+     "tax": 3170.73,
+     "penalties_interest": 1870.74,
+     "collection_penalty": 946.99,
+     "total": 5988.46
+    },
+    {
+     "year": 2023,
+     "tax": 3384.87,
+     "penalties_interest": 1590.9,
+     "collection_penalty": 929.09,
+     "total": 5904.86
+    },
+    {
+     "year": 2025,
+     "tax": 3570.36,
+     "penalties_interest": 821.18,
+     "collection_penalty": 813.32,
+     "total": 5204.86
+    }
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15",
+   "note": "statement as of 12/15/2026"
+  },
+  "total_due_all_years": {
+   "value": 25795.6,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15"
+  },
+  "taxes_in_judgment": {
+   "value": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15",
+   "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+  },
+  "post_judgment_taxes": {
+   "value": 0,
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15"
+  },
+  "current_year_estimate": {
+   "value": 3570.36,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15",
+   "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+  },
+  "buyer_tax_tail_estimate": {
+   "value": 3570.36,
+   "status": "inferred",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15",
+   "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+  },
+  "assessed_owner_county": {
+   "value": "CAMINO NUEVO LLC PO BOX 6296 SAN ANTONIO TX 78209 DELHI ST LTS 7 & 8 BLK 14 LINCOLN HEIGHTS",
+   "status": "verified",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15"
+  },
+  "appraised_value_county": {
+   "value": null,
+   "status": "unknown",
+   "source": "https://www.hctax.net/property/listings/saledetail?account=0222330140007",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "physical": {
+  "parcel_centroid": {
+   "value": {
+    "lon": -95.387539,
+    "lat": 29.817064
+   },
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
+   "retrieved_at": "2026-12-15"
+  },
+  "lot_sqft_gis": {
+   "value": 6107,
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
+   "retrieved_at": "2026-12-15",
+   "note": "area del poligono (aprox.); compara con HCAD land_ar"
+  },
+  "lot_dimensions_est": {
+   "value": "~60 x 102 ft (rectangulo minimo rotado)",
+   "status": "inferred",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0222330140007)",
+   "retrieved_at": "2026-12-15",
+   "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+  },
+  "fema_effective_zone": {
+   "value": "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+  },
+  "fema_zone_shares": {
+   "value": {
+    "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)": 100.0
+   },
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15",
+   "note": "% del area del predio por zona"
+  },
+  "fema_sfha_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway": {
+   "value": "no",
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "floodway_pct": {
+   "value": 0.0,
+   "status": "verified",
+   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+   "retrieved_at": "2026-12-15"
+  },
+  "parcel_city": {
+   "value": "CITY OF HOUSTON",
+   "status": "verified",
+   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "legal": {
+  "sale_type": {
+   "value": "SALE",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "cause_no": {
+   "value": "202181889",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "judgment_date": {
+   "value": "08/14/2026",
+   "status": "verified",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  },
+  "redemption_or_new_trial_risk": {
+   "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-08-14: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+   "status": "inferred",
+   "source": "calculo propio sobre lista oficial",
+   "retrieved_at": "2026-12-15",
+   "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+  },
+  "redemption_note": {
+   "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+   "status": "inferred",
+   "source": "inferido de HCAD jur_exempt",
+   "retrieved_at": "2026-12-15",
+   "note": "No es asesoria legal: attorney review recommended"
+  },
+  "tax_suit_defendants": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "service_method": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://www.hcdistrictclerk.com",
+   "retrieved_at": "2026-12-15",
+   "note": "hcdistrictclerk.com requiere login"
+  },
+  "bankruptcy": {
+   "value": null,
+   "status": "blocked",
+   "source": "https://pacer.uscourts.gov",
+   "retrieved_at": "2026-12-15",
+   "note": "PACER requiere cuenta"
+  },
+  "legal_summary": {
+   "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+   "status": "inferred",
+   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "human_blockers": [
+  {
+   "agent": "legal",
+   "item": "Leer demandados y citacion del cause 202181889 en hcdistrictclerk.com (login)",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "legal",
+   "item": "Buscar bancarrota de CAMINO NUEVO LLC (1.0000%) en PACER",
+   "why": "requiere login/cuenta"
+  },
+  {
+   "agent": "reviewer",
+   "item": "Leer escrituras posteriores a la sentencia y confirmar parte demandada (attorney review recommended)",
+   "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
+  }
+ ],
+ "title": {
+  "rp_hits_grantee": {
+   "value": [
+    "RP-2026-423643 | 10/20/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
+    "RP-2026-338160 | 08/19/2026 | W/D | Grantor: MYERS VALERIE Grantor: RICHARDS JAMES N Grantee: CAMINO NUEVO LLC | Desc: LINCOLN HEIGHTS ADDITION Lot: 7-8 Block: 14",
+    "RP-2026-33056 | 01/29/2026 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2026-33055 | 01/29/2026 | AFFT | Grantor: BRUCE MONTEIL Grantor: CHRIST'S WAY MISSIONARY BAPTIST CHURCH Grantor: CHRIST-WAY MISSIONARY BAPTIST CHURCH Grantor: CHRISTWAY MISSIONARY BAPTIST CHURCH Grantor: JORDAN DONALD L SR Grantee: CAMINO NUEVO LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4 Related Docs",
+    "RP-2026-324696 | 08/11/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
+    "RP-2026-324695 | 08/11/2026 | REL | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantor: MCLAIN MELISSA Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
+    "RP-2026-318523 | 08/05/2026 | L/P | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
+    "RP-2026-295690 | 07/22/2026 | W/D | Grantor: 10-45 M & N LIMITED Grantor: MCCONNELL DANA LEIGH Grantee: CAMINO NUEVO LLC | Desc: TARIN M Abstract: 778 Comment: 9.331 Related Docs",
+    "RP-2026-280421 | 07/13/2026 | W/D | Grantor: FLOHN RAYMOND ANTHONY III Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
+    "RP-2026-278016 | 07/10/2026 | W/D | Grantor: FLOW PROPERTY GROUP LLC Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE Sec: 1",
+    "RP-2026-273068 | 07/08/2026 | W/D | Grantor: FOLEY DAVID BRIAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2026-263099 | 07/01/2026 | W/D | Grantor: WRIGHT LAMIKA FRANSHAUN Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE Sec: 1",
+    "RP-2026-211247 | 05/29/2026 | W/D | Grantor: KENNEDY DAVID MICHAEL Grantee: CAMINO NUEVO LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71-72 Block: 3",
+    "RP-2026-208988 | 05/28/2026 | DEED | Grantor: ADAMS HENRY EDISON JR Grantor: LUSBY SHIRLEY ANN Grantor: ROSEN ALAN CONST Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST",
+    "RP-2026-185075 | 05/12/2026 | NOTICE | Grantor: ATASCOCITA FOREST COMMUNITY ASSOCIATION Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1 Related Docs",
+    "RP-2026-181880 | 05/11/2026 | AFFT | Grantor: BOLEN CASZANDRA LYN Grantor: BRUCE MONTEIL Grantor: EVANS KAY HOPE Grantor: GARCIA DAVID Grantor: HOPE CHESTER FORREST JR Grantor: HOPE GEORGE BUSTER Grantor: HOPE RICHARD Grantor: HOPE TERRY DIANA Grantor: LEAL SHERRY ANN Grantor: MCAFEE TIFFANY DENISE Grantor: MCCLELLAN CHARLES SHANE Grantor: MCCLELLAN JOHN WINSTON Grantor: RAMIREZ JOE Grantor: RAMIREZ TONI MARIE Grantor: RAMIREZE TONY JOE Grantor: WARNER GEORGE WILLIAM Grantor: WARNER PAUL MATTHEW Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT Related Docs",
+    "RP-2026-15539 | 01/14/2026 | L/P | Grantor: KAPUR RAMESH Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2026-141341 | 04/14/2026 | LIEN | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2026-12406 | 01/13/2026 | W/D | Grantor: ALVAREZ RAYMOND GONZALES Grantor: GUTIERREZ RAYMOND Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137",
+    "RP-2025-8347 | 01/08/2025 | W/D | Grantor: TRAINA MARCIA ANN Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2025-67973 | 02/26/2025 | W/D | Grantor: EVANS KAY HOPE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-67972 | 02/26/2025 | W/D | Grantor: HOPE TERRY DIANA Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-67971 | 02/26/2025 | W/D | Grantor: MCCLELLAN CHARLES SHANE Grantor: MCCLELLAN JOHN WINSTON Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-65948 | 02/25/2025 | W/D | Grantor: PORTER JAMES ALVIN Grantee: CAMINO NUEVO LLC | Desc: CARVERCREST ADDITION Lot: 6-7 Block: 7",
+    "RP-2025-65780 | 02/25/2025 | W/D | Grantor: WYDERMYRE TOMMY EARL Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-65779 | 02/25/2025 | W/D | Grantor: HENLEY MICHAEL BERNARD Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-54026 | 02/14/2025 | W/D | Grantor: MINNICK TERRY MACK Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2025-53945 | 02/14/2025 | W/D | Grantor: HOPE RICHARD Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-53944 | 02/14/2025 | W/D | Grantor: HOPE CHESTER FORREST JR Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-53943 | 02/14/2025 | W/D | Grantor: RAMIREZ TONY JOE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-53942 | 02/14/2025 | W/D | Grantor: MCAFEE TIFFANY DENISE Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-495875 | 12/17/2025 | ORDER | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Desc: THOMPSON J Abstract: 764 Comment: 0.4741 Related Docs",
+    "RP-2025-477354 | 12/03/2025 | NOTICE | Grantor: CITY OF HOUSTON Grantee: CAMINO NUEVO LLC | Desc: THOMPSON J Abstract: 764 Comment: 0.4741 Related Docs",
+    "RP-2025-390338 | 10/01/2025 | AFFT | Grantor: BROWN GLORIA LOREE Grantor: BRUCE MONTEIL Grantee: CAMINO NUEVO LLC | Desc: WASHINGTON TERRACE Lot: 9 Block: 29 Related Docs",
+    "RP-2025-388732 | 10/01/2025 | W/D | Grantor: BUCKNER LARHONDA ESTELLE Grantee: CAMINO NUEVO LLC | Desc: WINCHESTER PLACE",
+    "RP-2025-354083 | 09/08/2025 | W/D | Grantor: ANDERSON JOANN CAMPBELL Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
+    "RP-2025-347996 | 09/03/2025 | W/D | Grantor: BROWN GLORIA LOREE Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT Related Docs",
+    "RP-2025-347990 | 09/03/2025 | W/D | Grantor: ANDERSON KATHRYN RENEE Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
+    "RP-2025-336259 | 08/26/2025 | W/D | Grantor: ANDERSON JAMIE HUGH JR Grantee: CAMINO NUEVO LLC | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
+    "RP-2025-328011 | 08/20/2025 | W/D | Grantor: SANFORD MITZI LOUISE HOUSTON Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-319524 | 08/14/2025 | AFFT | Grantor: MANYAZEWAL ASNAKE SHIMELS Grantor: OVERLAND SURVEYORS CONSORTIUM INC Grantee: CAMINO NUEVO LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1-3 Block: 1 Related Docs",
+    "RP-2025-301186 | 08/01/2025 | W/D | Grantor: DAVIS CODY RAY Grantee: CAMINO NUEVO LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1",
+    "RP-2025-296543 | 07/30/2025 | AFFT | Grantor: 1ST OPTION TITLE Grantor: RANSOM AMANDA ELIZABETH Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5 Related Docs",
+    "RP-2025-296542 | 07/30/2025 | AFFT | Grantor: 1ST OPTION TITLE Grantor: RANSOM CLAY THOMAS Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5 Related Docs",
+    "RP-2025-27725 | 01/27/2025 | W/D | Grantor: MCMILLAN WILLIAM ELMO Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2025-27719 | 01/27/2025 | W/D | Grantor: LOREDO CHRIS TINA Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2025-266712 | 07/10/2025 | W/D | Grantor: ARMSTRONG JAIME LYNN Grantee: CAMINO NUEVO LLC | Desc: NORTHLINE TERRACE Sec: 2 Lot: 470-471 Block: 11 Related Docs",
+    "RP-2025-266694 | 07/10/2025 | W/D | Grantor: SANFORD KEVIN RAY Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-266467 | 07/10/2025 | W/D | Grantor: AGUA MARY PONDER Grantor: LA TAZALEA PONDER MARY Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 5 Lot: 27 Block: 5",
+    "RP-2025-266345 | 07/10/2025 | W/D | Grantor: CHRIST'S WAY MISSIONARY BAPTIST CHURCH Grantor: CHRIST-WAY MISSIONARY BAPTIST CHURCH Grantor: CHRISTWAY MISSIONARY BAPTIST CHURCH Grantee: CAMINO NUEVO LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4 Related Docs",
+    "RP-2025-256990 | 07/03/2025 | W/D | Grantor: CONLEY DIANNA TRANEY Grantee: CAMINO NUEVO LLC | Desc: WESTOVER ADDITION Sec: 3 Lot: 8 Block: 3",
+    "RP-2025-256856 | 07/03/2025 | W/D | Grantor: DALE BILLIE DIANE Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-256790 | 07/03/2025 | W/D | Grantor: PONDER DUDLEY WAYNE III Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 5 Lot: 27 Block: 5",
+    "RP-2025-234923 | 06/18/2025 | W/D | Grantor: RANSOM AMANDA ELIZABETH Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 48 Block: 5 Related Docs",
+    "RP-2025-234922 | 06/18/2025 | W/D | Grantor: RANSOM CLAY THOMAS Grantee: CAMINO NUEVO LLC | Desc: GALWAY MEADOWS Sec: 1 Lot: 48 Block: 5 Related Docs",
+    "RP-2025-231047 | 06/16/2025 | W/D | Grantor: MANYAZEWAL ASNAKE SHIMELS Grantee: CAMINO NUEVO LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1 Block: 1 Related Docs",
+    "RP-2025-222487 | 06/11/2025 | DEED | Grantor: HOUSTON SOCIETY FOR PREVENTION OF CRUELTY TO ANIMALS Grantor: HOUSTON SPCA Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
+    "RP-2025-212912 | 06/04/2025 | W/D | Grantor: WARNER PAUL MATTHEW Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-211700 | 06/03/2025 | W/D | Grantor: ADAMS BRANDON DEMETRI Grantee: CAMINO NUEVO LLC | Desc: LA SALETTE PLACE Sec: 4 Lot: 17 Block: 18",
+    "RP-2025-204854 | 05/29/2025 | W/D | Grantor: HOPE GEORGE BUSTER III Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-204853 | 05/29/2025 | W/D | Grantor: BOLEN CASZANDRA LYN Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-204820 | 05/29/2025 | W/D | Grantor: MINOR PATRICIA JEAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-204558 | 05/29/2025 | W/D | Grantor: WASHINGTON MICHELLE LANAE Grantee: CAMINO NUEVO LLC | Desc: OAK MANOR Sec: 4 Lot: 7 Block: 3",
+    "RP-2025-202793 | 05/28/2025 | W/D | Grantor: SANFORD MICHAEL EDWARD Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-202792 | 05/28/2025 | W/D | Grantor: DEMMER SANDRA PARSLEY Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-202791 | 05/28/2025 | W/D | Grantor: DEMMER SANDRA PARSLEY Grantor: SANFORD DONALD CARL Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Block: 10",
+    "RP-2025-202790 | 05/28/2025 | W/D | Grantor: SANFORD JASON DANIEL Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Block: 10",
+    "RP-2025-202789 | 05/28/2025 | W/D | Grantor: SANFORD TINA BERNEICE Grantee: CAMINO NUEVO LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-187827 | 05/19/2025 | W/D | Grantor: KENNEDY STEVEN CRAIG Grantee: CAMINO NUEVO LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71-72 Block: 3",
+    "RP-2025-187737 | 05/19/2025 | W/D | Grantor: BLADE HAWATHA HOBERT HOLMAN Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-187727 | 05/19/2025 | W/D | Grantor: FOLEY CLAUDIS-MICHAEL JOHNSON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-187726 | 05/19/2025 | W/D | Grantor: FOLEY JORDAN-SAMUEL JOHNSON Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-173595 | 05/08/2025 | W/D | Grantor: LEAL SHERRY ANN Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-173593 | 05/08/2025 | W/D | Grantor: PIERRE JOHN B JR Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
+    "RP-2025-173592 | 05/08/2025 | W/D | Grantor: SMITH ESTHER RUTH Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
+    "RP-2025-173591 | 05/08/2025 | W/D | Grantor: PIERRE BRIDGET MONIQUE Grantee: CAMINO NUEVO LLC | Desc: TRINITY GARDENS Sec: 3",
+    "RP-2025-173546 | 05/08/2025 | W/D | Grantor: POSTGATE ROBERT SCOTT Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
+    "RP-2025-173545 | 05/08/2025 | W/D | Grantor: POSTGATE CRYSTLE RENEE Grantee: CAMINO NUEVO LLC | Desc: SAN JACINTO TERRACE Block: 2",
+    "RP-2025-173544 | 05/08/2025 | W/D | Grantor: FLOHN KIM MARIE Grantee: CAMINO NUEVO LLC | Desc: SAN-JACINTO TERRACE Block: 2",
+    "RP-2025-173536 | 05/08/2025 | W/D | Grantor: HALLADAY SHELLY Grantor: LEVENS SHELLY SUE Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
+    "RP-2025-173535 | 05/08/2025 | W/D | Grantor: LIVINGSTON PATTY Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
+    "RP-2025-173534 | 05/08/2025 | W/D | Grantor: CRUTCHFIELD MARY KAY Grantee: CAMINO NUEVO LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19",
+    "RP-2025-149696 | 04/23/2025 | W/D | Grantor: MINNICK MARVIN BENJAMIN JR Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2025-148086 | 04/22/2025 | W/D | Grantor: LEVENS LYN HALL EST Grantor: LEVENS ROSEMARY CATHERINE EST Grantor: MOYER LANASA LEA Grantee: CAMINO NUEVO LLC | Desc: CHAPMANS Sec: 2 Block: 19 Tract: 1A-2A",
+    "RP-2025-148085 | 04/22/2025 | W/D | Grantor: LEVENS LAYNE HALL Grantor: LEVENS LYN HALL EST Grantor: LEVENS ROSEMARY CATHERINE EST Grantee: CAMINO NUEVO LLC | Desc: CHAPMANS Sec: 2 Block: 19 Tract: 1A - 2A",
+    "RP-2025-133139 | 04/10/2025 | W/D | Grantor: MCCALLA DUANE WHITNEY Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-133138 | 04/10/2025 | W/D | Grantor: CARTER MICHELLE ANGELIQUE Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-133137 | 04/10/2025 | W/D | Grantor: MCCALLA ERROL WHITNEY Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-133136 | 04/10/2025 | W/D | Grantor: MCCALLA ANN WILLIAMS Grantor: MUHAMMAD JANELLE MCCALLA EST Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-132874 | 04/10/2025 | W/D | Grantor: FOLEY LARRY D Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2025-116751 | 04/01/2025 | W/D | Grantor: GARCIA DAVID Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-116478 | 04/01/2025 | W/D | Grantor: WALKER NATALIE ANN Grantee: CAMINO NUEVO LLC | Desc: BROWN S Abstract: 7 Comment: 1.00000",
+    "RP-2025-101094 | 03/21/2025 | W/D | Grantor: WARNER GEORGE WILLLAM Grantee: CAMINO NUEVO LLC | Desc: EAST HOUSTON Block: 137 Related Docs",
+    "RP-2025-100881 | 03/20/2025 | W/D | Grantor: JOHNSON ANDRA D Grantee: CAMINO NUEVO LLC | Desc: LINCOLN HEIGHTS ADDITION Lot: 7-8 Block: 14",
+    "RP-2024-94908 | 03/19/2024 | W/D | Grantor: MURRAY STANLEY JR Grantee: CAMINO NUEVO LLC | Desc: EASTEX OAKS VILLAGE Sec: 1 Lot: 17 Block: 1",
+    "RP-2024-94907 | 03/19/2024 | W/D | Grantor: MURRAY MARIKA LANITA Grantee: CAMINO NUEVO LLC | Desc: EASTEX OAKS VILLAGE Sec: 1 Lot: 17 Block: 1",
+    "RP-2024-50167 | 02/13/2024 | W/D | Grantor: DAVIS VIVON SR Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
+    "RP-2024-471492 | 12/19/2024 | W/D | Grantor: MCHENRY RONALD WAYNE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2024-471491 | 12/19/2024 | W/D | Grantor: MCHENRY KENNETH LEE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2024-471433 | 12/18/2024 | W/D | Grantor: SIZER DONNA MERRITT Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2024-463222 | 12/13/2024 | ASSGN | Grantor: MINNICK DENNNS LEE Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5 Related Docs",
+    "RP-2024-460835 | 12/11/2024 | W/D | Grantor: HENLEY VINCENT GERARD Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2024-457417 | 12/09/2024 | W/D | Grantor: RUNNELS JOHN ALFRED Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2024-457408 | 12/09/2024 | W/D | Grantor: CURTIS DEBORAH VERDUN Grantee: CAMINO NUEVO LLC | Desc: BONITA GARDENS Lot: 81 Block: 5",
+    "RP-2024-457364 | 12/09/2024 | W/D | Grantor: TURNER CECIL WOODSON JR Grantee: CAMINO NUEVO LLC | Desc: MILBY-DALE Lot: 6 Block: 5",
+    "RP-2024-457335 | 12/09/2024 | W/D | Grantor: HENLEY VINCENT GERARD Grantee: CAMINO NUEVO LLC | Desc: LULA B MCCOMB ADDITION Lot: 8 Block: 3",
+    "RP-2024-452521 | 12/04/2024 | W/D | Grantor: HOBBS KELLEY HUBBARD Grantee: CAMINO NUEVO LLC | Desc: CYPRESS POINT Sec: 1 Lot: 12 Block: 9",
+    "RP-2024-452251 | 12/04/2024 | W/D | Grantor: GARRISON AMANDA NOELLE Grantee: CAMINO NUEVO LLC | Desc: WOODLAND TRAILS Sec: 2 Lot: 32 Block: 8",
+    "RP-2024-438575 | 11/22/2024 | W/D | Grantor: TUBBS BRETT ALLEN Grantee: CAMINO NUEVO LLC | Desc: GREENGATE PLACE Sec: 5 Lot: 3 Block: 30",
+    "RP-2024-362523 | 10/01/2024 | W/D | Grantor: BRITTON DORELLE DRUMOND Grantee: CAMINO NUEVO LLC | Desc: SOUTH ACRE ESTATES Sec: 8 Lot: 14 Block: 5",
+    "RP-2024-3542 | 01/03/2024 | W/D | Grantor: DAVIS DUNCAN TODD Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
+    "RP-2024-237620 | 06/28/2024 | W/D | Grantor: TELEMACQUE ROLAND JAMES Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-237619 | 06/28/2024 | W/D | Grantor: LOUIS RAHEEM JOSEPH Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-237618 | 06/28/2024 | W/D | Grantor: GARDENER JASON Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-234524 | 06/27/2024 | W/D | Grantor: JOHN MICHAEL ERIC Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-234523 | 06/27/2024 | W/D | Grantor: JAMES JOYCE Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-234228 | 06/27/2024 | W/D | Grantor: EDD ALBERTINA Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46 Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-221512 | 06/18/2024 | W/D | Grantor: JAMES STEVE EGBERT Grantee: CAMINO NUEVO LLC | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-175519 | 05/14/2024 | W/D | Grantor: MOLDEN JORDAN MARCELLUS Grantee: CAMINO NUEVO LLC | Desc: SHEPHERD PARK TERRACE Sec: 2 Lot: 250 Block: 7",
+    "RP-2024-165828 | 05/07/2024 | W/D | Grantor: MITCHELL BRADLEY TERRILL Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
+    "RP-2024-165826 | 05/07/2024 | W/D | Grantor: GOEHRING ROXANNE LOUISE Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
+    "RP-2024-165825 | 05/07/2024 | W/D | Grantor: MITCHELL TRACY WAYNE Grantee: CAMINO NUEVO LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
+    "RP-2024-15744 | 01/17/2024 | W/D | Grantor: MEZA MARIA Grantor: ROBLES JUAN RAMON Grantor: ROBLES MARIA Grantee: CAMINO NUEVO LLC | Desc: IRVINGTON ADDITION Lot: 3 Block: 78",
+    "RP-2024-15721 | 01/17/2024 | W/D | Grantor: DAVIS MITCHELL L Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
+    "RP-2024-127704 | 04/10/2024 | W/D | Grantor: DAVIS JAYSON Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
+    "RP-2023-481347 | 12/22/2023 | W/D | Grantor: NARCISSE FREDERICK RODRIGUEZ Grantee: CAMINO NUEVO LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20"
+   ],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_hits_grantor": {
+   "value": [
+    "RP-2026-67850 | 02/24/2026 | CONVEY | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Comment: SEE INSTRUMENT",
+    "RP-2026-466141 | 11/20/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: MC CALAIS RE LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 1-2 Block: 1 Related Docs",
+    "RP-2026-420330 | 10/16/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ZARAH HOMES BUILDERS LLC | Desc: ATASCOCITA FOREST Sec: 1 Lot: 11 Block: 1",
+    "RP-2026-387659 | 09/24/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: GARCIA JOSE LUIS Grantee: GARCIA SANDRA M | Desc: SOUTH ENDS GARDENS",
+    "RP-2026-371482 | 09/11/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: RED BLUE TEXAS LLC | Desc: SHEPHERD FOREST Lot: 26 Block: 4",
+    "RP-2026-368712 | 09/10/2026 | DEED | Grantor: ALLBRITTON TERRY CONST Grantor: CAMINO NUEVO LLC Grantor: CLARK MICHAEL ERWIN Grantor: KENNEDY DAVID MICHAEL Grantor: KENNEDY STEVEN CRAIG Grantor: MUENCH BILL Grantee: LILCON HUDSON HOME TEAM LLC | Desc: BONHAM ACRES Sec: 2 Lot: 72 Block: 3",
+    "RP-2026-346987 | 08/26/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: REVIVE HOUSTON LLC | Desc: BONHAM ACRES Sec: 2 Lot: 71 Block: 3",
+    "RP-2026-33057 | 01/29/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BUFFALO CREEK 1340 LLC | Desc: HUNTINGTON PLACE Lot: 329-330 Block: 4",
+    "RP-2026-33056 | 01/29/2026 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: CAMINO NUEVO LLC | Comment: SEE INSTRUMENT",
+    "RP-2026-302712 | 07/27/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ARAUJO MIKAL | Desc: NORTHLINE TERRACE Sec: 2 Lot: 470 Block: 11 Related Docs",
+    "RP-2026-302711 | 07/27/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: ARAUJO MIKAL | Desc: NORTHLINE TERRACE Sec: 2 Lot: 471 Block: 11 Related Docs",
+    "RP-2026-285245 | 07/15/2026 | DEED | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Desc: SHEPHERD FOREST Block: 4-5",
+    "RP-2026-273912 | 07/08/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: KJG REALTY LLC | Desc: SHEPERD FOREST Lot: 46 Block: 5",
+    "RP-2026-181881 | 05/11/2026 | W/D | Grantor: BATSCH CHARLES EDWARD III EST Grantor: BAUTSCH ANITA CLAIRE Grantor: BAUTSCH CHARLES EDWARD III EST Grantor: CAMINO NUEVO LLC Grantor: FLEMING WENDY KAY Grantor: PERRY ANITA CLAIRE Grantee: SUAREZ DAVID R | Desc: EAST HOUSTON Block: 137",
+    "RP-2026-144068 | 04/16/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: DIMICK WILLIAM E III Grantee: FULLMER LOGAN B Grantee: KLW MINERAL FUND TRUST Grantee: WED MINERAL FUND TRUST Grantee: WESTBROOK KYLE L | Comment: SEE INSTRUMENT",
+    "RP-2026-126807 | 04/06/2026 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BROWN GLORIA LOREE | Desc: COLONY CROSSING VILLAGE OF TALBOTS MILL Sec: 1 Lot: 5 Block: 1",
+    "RP-2026-104942 | 03/20/2026 | A/J | Grantor: CAMINO NUEVO LLC Grantee: ADAMS HENRY EDISON JR | Comment: SEE INSTRUMENT",
+    "RP-2026-104524 | 03/19/2026 | A/J | Grantor: CAMINO NUEVO LLC Grantee: LUSBY SHIRLEY ANN | Comment: SEE INSTRUMENT",
+    "RP-2025-85345 | 03/10/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: LPHAM ENTERPRISES LLC | Desc: LULA B MCCOMB ADDITION Lot: 3 Block: 17",
+    "RP-2025-83678 | 03/10/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BURNETT PAMELA LOUISE | Desc: MILBY-DALE Lot: 6 Block: 5",
+    "RP-2025-67755 | 02/26/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: HENLEY MICHAEL BERNARD Grantee: WYDERMYRE TOMMY EARL | Comment: SEE INSTRUMENT",
+    "RP-2025-456908 | 11/18/2025 | A/J | Grantor: CAMINO NUEVO LLC Grantee: ALIGASPIDI GHOLAM Grantee: KAPUR RAMESH | Comment: SEE INSTRUMENT",
+    "RP-2025-451023 | 11/13/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: NGUYEN NGAN MY HOANG | Desc: CREEKMONT Sec: 1 Lot: 16 Block: 4",
+    "RP-2025-412641 | 10/17/2025 | ORDER | Grantor: CAMINO NUEVO LLC Grantee: GASPIDI GHOLAM ALI Grantee: KAPUR RAMESH | Comment: SEE INSTRUMENT",
+    "RP-2025-390339 | 10/01/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: FAROOQ AHMAD | Desc: WASHINGTON TERRACE Lot: 9 Block: 29",
+    "RP-2025-38918 | 02/04/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SEYAH REALTY LLC | Desc: WOODLAND TRAILS Sec: 2 Lot: 32 Block: 8",
+    "RP-2025-364461 | 09/15/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: AA GOLDEN INVESTMENT LLC | Desc: CHAPMAN'S SECOND ADDITION Lot: 1-2 Block: 19 Related Docs",
+    "RP-2025-343274 | 08/29/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CG ANTHONY DELIVERIES LLC | Desc: RECREATION FARMS Lot: 3-4 Block: 10",
+    "RP-2025-330534 | 08/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: S&Z HOMES LLC | Desc: WESTOVER ADDITION Sec: 3 Lot: 8 Block: 3",
+    "RP-2025-296544 | 07/30/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: TRUONG HUY | Desc: GALWAY MEADOWS Sec: 1 Lot: 46 Block: 5",
+    "RP-2025-261864 | 07/08/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: TERRA CONSTRUCTION SOLUTIONS LLC | Desc: OAK MANOR Lot: 7 Block: 3",
+    "RP-2025-193352 | 05/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: MARTINEZ MARIO Grantee: PAREDES EDITH | Desc: BROWN S Abstract: 7 Comment: 0.9999 Related Docs",
+    "RP-2025-174495 | 05/08/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CJ PROPERTY VENTURES LLC | Desc: PECAN GARDENS Lot: 22",
+    "RP-2025-126028 | 04/07/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: P S PROPERTIES HOUSTON LLC | Desc: SOUTH ACRES ESTATES Sec: 6 Lot: 15 Block: 4",
+    "RP-2025-106643 | 03/25/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BRIDGEGATE LLC | Desc: GREENGATE PLACE Sec: 5 Lot: 3 Block: 30",
+    "RP-2025-102442 | 03/21/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: R & A CUSTOM BUILDERS LLC | Desc: CYPRESS POINT Sec: 1 Lot: 12 Block: 9",
+    "RP-2025-100242 | 03/20/2025 | W/D | Grantor: CAMINO NUEVO LLC Grantee: CIVIC STAR HOMES LLC | Desc: SOUTH PARK ADDITION Sec: 2 Lot: 9 Block: 7",
+    "RP-2024-485184 | 12/30/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SPENCE LATOYA T | Desc: WALDEN ON LAKE HOUSTON PHASE VII SPRINTERS VILLAGE Lot: 100 Block: 46",
+    "RP-2024-40501 | 02/05/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SLENTZ SAMANTA | Desc: IRVINGTON ADDITION Lot: 3 Block: 78",
+    "RP-2024-284544 | 08/06/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: BENBOBLAND LLC | Desc: CATALINA SQUARE Sec: 4 Lot: 6 Block: 10",
+    "RP-2024-207537 | 06/07/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantee: SOPHIES LEGAEY LLC | Desc: HOUSTON HEIGHTS Lot: 30-31 Block: 20",
+    "RP-2024-179642 | 05/20/2024 | W/D | Grantor: CAMINO NUEVO LLC Grantor: DARDEN DEREK D Grantor: DARDEN DORIE Grantor: DARDEN TIFFANI NICOLE Grantor: MOLDEN JORDAN Grantor: RANDLE ANTHONY Grantor: RANDLE JARVIS JR Grantor: RANDLE LASHORNNA Grantor: RANDLE LOUMACI VANNETTE Grantor: RANDLE MYLES Grantee: HARKOR HOMES LLC | Desc: SHEPHERD PARK TERRACE Sec: 2 Lot: 250 Block: 7"
+   ],
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  },
+  "rp_type_counts": {
+   "value": {
+    "REL": 3,
+    "W/D": 141,
+    "ORDER": 4,
+    "AFFT": 6,
+    "L/P": 2,
+    "DEED": 4,
+    "NOTICE": 2,
+    "LIEN": 1,
+    "ASSGN": 1,
+    "CONVEY": 1,
+    "A/J": 3
+   },
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
+   "retrieved_at": "2026-12-15"
+  },
+  "rp_summary": {
+   "value": "126 instruments as grantee, 42 as grantor (index, name 'CAMINO NUEVO')",
+   "status": "inferred",
+   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CAMINO NUEVO')",
+   "retrieved_at": "2026-12-15",
+   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+  }
+ },
+ "valuation": {
+  "value_base": {
+   "value": 168000.0,
+   "status": "inferred",
+   "source": "HCAD real_acct.txt tot_mkt_val",
+   "retrieved_at": "2026-12-15",
+   "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+  },
+  "value_low": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "value_high": {
+   "value": null,
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "sin comparables no se inventa rango"
+  },
+  "comps": {
+   "value": [],
+   "status": "unknown",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "no accesibles desde este entorno"
+  },
+  "expected_close_from_ratio": {
+   "value": 85176.0,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+  },
+  "expected_close_from_premium": {
+   "value": 34005.66,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "apertura x 1.088 (benchmark del playbook)"
+  },
+  "all_in_costs": {
+   "value": {
+    "puja_esperada": 85176.0,
+    "impuestos_que_hereda": 3570.36,
+    "quiet_title_supuesto": 4000,
+    "cierre_supuesto": 2555.28,
+    "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+   },
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+  },
+  "all_in_cost_at_expected_close": {
+   "value": 95301.64,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  },
+  "bid_ceiling": {
+   "value": 123135.57,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+  },
+  "margin_at_expected_close": {
+   "value": 0.763,
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15",
+   "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+  },
+  "exit_strategy_used": {
+   "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+   "status": "inferred",
+   "source": "calculo propio (scripts/valuation.py)",
+   "retrieved_at": "2026-12-15"
+  }
+ },
+ "review": {
+  "decision": "VIGILAR",
+  "rationale": "Lote de $168,000 (HCAD, 6,000 sf, 2 lotes) con techo teorico $123,136, pero hay banderas de cadena y citacion. Hechos decisivos: el dueno (Camino Nuevo LLC, un inversionista con 126 instrumentos) compro en marzo de 2025 con la demanda ya abierta (cause 2021) y el indice muestra otro W/D de la misma descripcion legal registrado el 08/19/2026, 5 dias despues de la sentencia del 08/14/2026. Hay ademas un LIEN de la ciudad de Houston (04/2026) sin descripcion que no se puede asignar al predio. Hasta leer esas escrituras y la citacion no se debe pujar fuerte. Attorney review recommended.",
+  "contradictions": [
+   "Escritura W/D RP-2026-338160 (Myers/Richards a Camino Nuevo, Lincoln Heights Lt 7-8 Blk 14) registrada 08/19/2026, DESPUES de la sentencia (08/14/2026): posible defecto de citacion o titulo en disputa.",
+   "hcad_owner_since 03/05/2025 vs el indice del Clerk: RP-2025-100881 registrada 03/20/2025; el dueno compro durante la demanda (cause 2021): confirmar si fue citado/sustituido.",
+   "LIEN RP-2026-141341 (City of Houston -> Camino Nuevo, 04/14/2026) sin descripcion: puede afectar este predio y el modelo lo supone cero ('NO CUANTIFICADO'). Tambien L/P y A/J del mismo nombre, no asignables al predio.",
+   "Apertura $31,255 es mayor que lo adeudado $25,796; y cierre esperado por razon $85,176 vs por prima $34,006 (2.5x). El all-in usa $85,176 sin comparables.",
+   "Casi todas las filas del indice (126+42) son de otros predios por nombre; solo 2 coinciden con la descripcion legal. Zona FEMA X sombreada 0.2% (no SFHA), sin conflicto."
+  ],
+  "bid_ceiling": 123135.57,
+  "all_in_cost_estimate": 95301.64,
+  "conditions_to_buy": [
+   "Leer RP-2025-100881 y RP-2026-338160 (imagenes) y obtener la cadena de titulo completa por descripcion legal",
+   "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER: verificar si Camino Nuevo LLC fue parte/citado y la fecha de la sentencia",
+   "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended)",
+   "Obtener carta de pago/estado del LIEN RP-2026-141341 de la City of Houston y confirmar si grava este predio",
+   "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
+   "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
+   "Confirmar apertura final y que sigue en la lista",
+   "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+  ]
+ }
 }

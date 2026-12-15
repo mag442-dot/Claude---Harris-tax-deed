@@ -545,16 +545,23 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $59,734 >= cierre esperado $42,588. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Techo teorico $59,734 contra una apertura de solo $13,839 (16% del valor HCAD de $84,000) y cierre esperado $42,588; zona X sin floodway en Houston. Los dos puntos que frenan: HCAD marca 'ano mejorado 2025' con 0 sf construidos (posible obra nueva u ocupacion) y el indice muestra una sucesion/PROB (RP-2026-320132) con 'JOHNSON DANNY' entre los beneficiarios, mas escrituras de la misma familia en la misma cuadra. Legal bloqueado; attorney review recommended.",
     "bid_ceiling": 59734.35,
     "all_in_cost_estimate": 49539.26,
-    "contradictions": [],
+    "contradictions": [
+      "HCAD: ano mejorado 2025 pero superficie construida 0 y valor de mercado subio de $78,750 a $84,000: posible construccion nueva u ocupantes no reflejados; el modelo lo trata como lote baldio.",
+      "Senal de sucesion: PROB 08/06/2026 (RP-2026-320132, solo nombre, sin Desc) con JOHNSON DANNY como grantee, ~3 semanas antes de la sentencia (08/31/2026); y 'DANNY LEON JOHNSON' vendio los lotes 9 y 11 de la misma cuadra en 2018/2020 junto a 'BESSIE MOORE JOHNSON ESTATE'. Posible dueno fallecido o cadena por herederos; hcad_deeds_recorded esta vacio pese a 'dueno desde 2010'.",
+      "La busqueda por nombre 'JOHNSON DANNY' devolvio 58 filas de personas distintas y ninguna con Desc de EAST SUNNYSIDE COURT Lot 10 Block 7; los LIEN de la Ciudad son de otros lotes (WILSON WM A, BAYOU ESTATES): no hay evidencia sobre este predio y el modelo asume liens = 0.",
+      "La apertura ($13,839) es 46% mayor que el total adeudado ($9,483)."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
+      "Confirmar por visita al sitio si hay estructura u ocupantes (HCAD dice ano mejorado 2025).",
+      "Leer RP-2026-320132 (PROB) y determinar si el demandado esta fallecido/sucesion y si los herederos fueron citados.",
+      "Explicar por que la apertura ($13,839) es mayor que el total adeudado en el estado de cuenta ($9,483): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy)."
     ]
   }
 }

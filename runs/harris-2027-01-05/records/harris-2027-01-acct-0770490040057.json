@@ -541,16 +541,23 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $42,386 >= cierre esperado $30,934. Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Techo teorico $42,386 contra apertura $16,616 (27% del valor de $61,013) y cierre esperado $30,934; lote 62 x 130 ft en zona X, Houston, sin homestead. Frena un LIEN de la Ciudad (RP-2025-356866, 09/09/2025) cuya Desc coincide con Lot 57 Block 4 FONTAINE PLACE y que el modelo trata como cero, y que el dueno es una empresa (Worthless Lot Inc) con legal bloqueado. Attorney review recommended.",
     "bid_ceiling": 42385.56,
     "all_in_cost_estimate": 37014.87,
-    "contradictions": [],
+    "contradictions": [
+      "LIEN de la Ciudad RP-2025-356866 coincide con la descripcion legal y fue registrado antes de la sentencia (09/03/2026); el modelo de costos tiene 'liens NO CUANTIFICADO' (cero): si sobrevive, el techo esta sobrestimado.",
+      "La busqueda por nombre 'WORTHLESS LOT' solo devolvio el LIEN; la escritura de 2013 (2013-0443465) no aparece: el indice por nombre es incompleto.",
+      "La apertura ($16,616) es 27% mayor que el total adeudado ($13,036)."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
+      "Leer RP-2025-356866 (imagen), obtener saldo y confirmar si el lien se extingue con la venta o hay que pagarlo (sumar al costo).",
+      "Explicar por que la apertura ($16,616) es mayor que el total adeudado en el estado de cuenta ($13,036): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
+      "Confirmar estado activo de Worthless Lot Inc (SOS Texas) y como fue citada.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy).",
+      "Verificar en sitio ocupacion/mejoras, acceso, linderos y restricciones del lote."
     ]
   }
 }

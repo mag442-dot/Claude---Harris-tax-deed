@@ -524,16 +524,23 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $44,696 >= cierre esperado $32,448. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Techo teorico $44,696 contra apertura $14,172 (22% del valor de $64,000) y cierre esperado $32,448; zona X en Houston, sin homestead. Frena que el lote mide ~41 x 104 ft (4,000 sf), muy angosto para un duplex, y que el indice del Clerk dio 0 filas por nombre pese a dos escrituras recientes (2010 y 2011), lo que muestra que la busqueda por nombre no es confiable. Legal bloqueado; attorney review recommended.",
     "bid_ceiling": 44696.19,
     "all_in_cost_estimate": 38584.36,
-    "contradictions": [],
+    "contradictions": [
+      "Hay dos escrituras en HCAD (2010-0187736 y 2011-0297717) pero la busqueda del Clerk por nombre devolvio 0 instrumentos: el indice por nombre fallo (variantes del nombre/truncado) y no demuestra ausencia de gravamenes; el modelo asume liens = 0.",
+      "La apertura ($14,172) es 51% mayor que el total adeudado ($9,406).",
+      "Lote de 4,000 sf / ~41 ft de frente vs estrategia de duplex: la factibilidad no fue evaluada (exit 'resale')."
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
+      "Leer las dos escrituras (2010-0187736, 2011-0297717) y confirmar cadena de titulo y que el dueno demandado es el dueno actual.",
+      "Verificar con la Ciudad de Houston si un duplex cabe en ~41 ft de frente (setbacks, ancho minimo).",
+      "Explicar por que la apertura ($14,172) es mayor que el total adeudado en el estado de cuenta ($9,406): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy).",
+      "Verificar en sitio ocupacion/mejoras, acceso, linderos y restricciones del lote."
     ]
   }
 }
