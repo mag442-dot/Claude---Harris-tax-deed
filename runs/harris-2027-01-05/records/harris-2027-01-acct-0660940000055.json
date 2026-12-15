@@ -374,6 +374,11 @@
       "agent": "title",
       "item": "Confirm Mahavir Irrevocable Trust was a defendant in the tax suit (cause_no in record)",
       "why": "hcdistrictclerk login"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar el día de la venta (2027-01-05) que no esté cancelada y leer imágenes/probate indicadas en conditions_to_buy",
+      "why": "las cancelaciones no aparecen en la web del condado; el índice del Clerk no muestra imágenes"
     }
   ],
   "title": {
@@ -647,25 +652,28 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Lote grande (39,395 sf, ~0.9 acre) con valor HCAD $189,096 y techo teorico $133,611 contra apertura de $14,006 (7% del valor); el cierre esperado (~$95,900) lo vuelve la compra de mayor capital de la lista. Frena: la cola de impuestos que hereda el comprador es alta ($9,658, con 2025 ya vencido), la sentencia es de 06/03/2025 (ventana TRCP 329 abierta hasta 2027-06-03, o sea la venta cae dentro) y legal esta bloqueado. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Parcela de 39,395 sf (~132x300 ft, X 0.2% sin SFHA, sin homestead, valor HCAD $189,096), techo teórico $133,611 y cierre esperado ~$95,872, con cola de impuestos de $9,658. Los dos hechos decisivos: la D/T RP-2017-380193 a favor de Mahavir Irrevocable Trust sobre South End Gardens no tiene liberación indexada, y la cadena sale y vuelve a la LLC (escritura 2019 a Mahavir, 2023 de regreso a Benchmark), de modo que si el fideicomiso no fue parte de la demanda fiscal el gravamen sobrevive sin precio en el modelo; además la escritura de 2013 se indexa bajo C M Roberts 1.589 ac, no South End Gardens lotes 55 y 57. Un lien sobreviviente sin cuantificar y una cadena con salida y regreso son materiales en una parcela de este valor. Attorney review recommended; legal sigue bloqueado.",
     "bid_ceiling": 133610.71,
     "all_in_cost_estimate": 112405.59,
     "contradictions": [
-      "HCAD: ano mejorado 1973 con superficie construida 0 y valor $189,096 sin cambio frente al anterior: no se sabe si hay estructura o fue demolida; afecta ocupacion, valor y modelo de lote baldio.",
-      "La sentencia cubre 2019-2024 pero el estado de cuenta solo lista 2022-2025; 2019-2021 no aparecen (pagados o separados) y el impuesto salta de $29.96 (2022) a $3,810 (2023): cambio de clasificacion/exencion sin explicar.",
-      "La apertura ($14,006) es menor que el total adeudado ($18,674) porque excluye 2025 ($5,639) que el comprador hereda; la cola del modelo ($9,658 = 2025 + proxy 2026 de $4,019) es 'inferred' y no incluye penalidades 2026.",
-      "Title: solo 4 filas por nombre 'BENCHMARK HOLDINGS', ninguna con Desc de SOUTH END GARDENS; REL RP-2026-163418 (04/28/2026) lista al dueno entre muchos otorgantes 'SEE INSTRUMENT': naturaleza desconocida y modelo con liens = 0."
+      "Modelo de costos pone liens_que_sobreviven en 'NO CUANTIFICADO' (cero implícito) mientras title lista la D/T RP-2017-380193 (Mahavir) sin liberación: un acreedor hipotecario no demandado no queda cortado por la venta; monto desconocido pero material (instrumento de 15 pp)",
+      "Escritura vesting 20130612492 indexada bajo 'ROBERTS C M Abs 661, 1.589 acres' (≈69,200 sf) mientras la parcela HCAD son 39,395 sf (~0.90 acres) y el legal es South End Gardens lotes 55 y 57: la escritura no coincide con la descripción gravada",
+      "Nombre: HCAD 'BENCHMARK HOLDINGS LLC' vs grantee 'BENCHMARK HOLDING LLC' (una letra); fecha HCAD 12/04/2013 vs Clerk 12/09/2013",
+      "Cadena: 2019 RP-2019-437451 (Benchmark y Spencer a Mahavir) y 2023 RP-2023-428441 (Mahavir a Benchmark, sin legal indexado): no se sabe si la escritura de 2023 cubre estos lotes; judgment 06/03/2025 posterior a la escritura de 2023, por lo que no hay transferencia post-sentencia, pero el hueco sí",
+      "Tax: taxes_in_judgment 2019-2024 pero el estado de cuenta solo muestra deuda 2022-2025 (2019-2021 no aparecen); el año 2022 con $29.96 de impuesto parece anómalo: puede haberse pagado o dividido la cuenta; la cola $9,657.77 (2025 post-judgment + proxy 2026) está incluida correctamente, pero la apertura $14,005.96 vs total $18,673.97 requiere explicación",
+      "Cierre esperado por razón $95,872 vs por prima $15,238 (6x): el techo $133,611 es teórico y la apertura no es tope; salida solo reventa, dúplex no evaluado",
+      "Dos A/J 2021 contra la LLC liberados en 2026 solo según el índice (podrían ser liberaciones parciales)"
     ],
     "conditions_to_buy": [
-      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
-      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
-      "Leer RP-2026-163418 (REL 04/28/2026) para saber que libero o afecta.",
-      "Confirmar por visita/aerea si hay estructura (HCAD 1973) y ocupantes; verificar zonificacion para dos unidades en 2 lotes (55 y 57).",
-      "Explicar por que la apertura ($14,006) es menor que el total adeudado en el estado de cuenta ($18,674): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado. La apertura excluye 2025; confirmar que cubre solo los anos en sentencia.",
-      "Verificar la jump de impuesto 2022 a 2023 y el estado de cuenta actualizado; reservar capital de ~$96k mas cola.",
-      "Confirmar si el dueno LLC (Benchmark Holdings) esta activo y como fue citado."
+      "Leer imágenes de 20130612492, RP-2017-380193, RP-2019-437451 y RP-2023-428441 para confirmar que los lotes 55 y 57 South End Gardens están cubiertos y quién tiene título y la D/T hoy",
+      "Pedir payoff letter de la D/T de Mahavir Irrevocable Trust o su liberación; confirmar en hcdistrictclerk.com si el fideicomiso fue demandado en el cause 202257090 (TRCP 329 abierta hasta 2027-06-03)",
+      "Confirmar que las liberaciones RP-2026-163418, 163419 y 182613 liberan por completo los A/J de 2021",
+      "Estatus de BENCHMARK HOLDINGS LLC en TX SOS/Comptroller y reconciliar la grafía HOLDING/HOLDINGS",
+      "Confirmar con el estado de cuenta del condado si 2019-2021 están pagados y qué incluye la apertura $14,005.96",
+      "Visita al sitio: HCAD year_improved 1973 con 0 sf de construcción; confirmar estructuras u ocupantes; leer restricciones y zonificación para dúplex",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala",
+      "Attorney review recommended: leer demandados y método de citación del cause 202257090 en hcdistrictclerk.com (login) y bancarrota en PACER (legal sigue bloqueado)"
     ]
   }
 }

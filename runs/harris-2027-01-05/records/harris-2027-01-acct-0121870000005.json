@@ -478,6 +478,11 @@
       "agent": "title",
       "item": "Confirm owner identity/status (Gaylord A Thayer; Des Moines IA address) and who was served",
       "why": "hcdistrictclerk login / probate"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar el día de la venta (2027-01-05) que no esté cancelada y leer imágenes/probate indicadas en conditions_to_buy",
+      "why": "las cancelaciones no aparecen en la web del condado; el índice del Clerk no muestra imágenes"
     }
   ],
   "title": {
@@ -689,25 +694,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $21,107 contra cierre esperado $16,683 (holgura de ~27%) y lote vacio de 6,750 sf sin homestead en el roll. Pero el dueno figura 'c/o Iowa State Bank' (Des Moines) con tenencia desde 1988 y 22 anos de impuestos atrasados, FEMA quedo desconocido por error de consulta, legal esta bloqueado y el indice del Clerk solo se busco por nombre (0 filas, que no prueba titulo limpio). Por eso queda CONDICIONAL y no sube de ahi. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 6,750 sf (~50x135 ft, sin homestead, valor HCAD $32,906), techo teórico $21,107 y cierre esperado ~$16,683, con 22 años de impuestos en el juicio (2004-2025) por $6,955. Los dos hechos decisivos: no hay ni una sola escritura indexada para East Houston Lt 5 Blk 14 ni para 'Thayer Gaylord', así que el título de récord frente al dueño gravado es desconocido, y el dueño tiene una dirección de oficina fuera del estado (%Iowa State Bank, Des Moines) que sugiere fideicomiso o sucesión, posiblemente fallecido. Además falta el dato de inundación FEMA. Hueco en la cadena y dueño posiblemente fallecido son motivo de VIGILAR; legal sigue bloqueado. Attorney review recommended.",
     "bid_ceiling": 21107.02,
     "all_in_cost_estimate": 21768.41,
     "contradictions": [
-      "La apertura ($10,936) es 57% mayor que el total adeudado ($6,955): no esta explicado que incluye.",
-      "FEMA efectivo es 'unknown' (conexion rechazada) pero el techo de puja se calculo como si el riesgo de inundacion fuera nulo.",
-      "Title muestra 0 instrumentos por nombre 'THAYER GAYLORD' mientras el dueno HCAD aparece 'c/o IOWA STATE BANK': 0 filas por nombre NO es evidencia de ausencia de gravamenes; el modelo de costos dice 'liens NO CUANTIFICADO' (se asume 0).",
-      "Valor HCAD subio 19.6% ($27,506 a $32,906) y es la unica base del techo; sin comparables."
+      "title: 0 instrumentos para la descripción legal y 0 para el nombre, pero HCAD muestra dueño desde 02/25/1988 sin referencia de escritura: no hay evidencia de que Thayer sea el titular de récord (record_title_matches_taxed_owner = UNKNOWN)",
+      "physical: fema_effective_zone 'unknown' (falló la consulta por conexión reseteada); el resto de physical está vacío, de modo que zona, % SFHA y floodway no se verificaron y no se puede descartar floodway ni evaluar dúplex",
+      "Modelo de costos con liens_que_sobreviven 'NO CUANTIFICADO' apoyado en ausencia de liens que title califica como evidencia débil (el índice no tiene la parcela)",
+      "Apertura $10,935.61 vs deuda total $6,955.48 (apertura 57% mayor; incluye costas de juicio no explicadas) y cierre esperado por razón $16,683 vs por prima $11,898: el techo $21,107 es teórico, la apertura no es tope. Opening 33% del valor",
+      "Playbook anota que 'Bobby Burns' no se vendió el 2026-12-01: si es esta misma cuenta, ya fue ofrecida sin postor (señal de mercado o de problema de título)",
+      "HCAD year_improved vacío y mailing 'LBBY LOBBY' (dirección de oficina): posible agente fiduciario; no se sabe quién fue citado"
     ],
     "conditions_to_buy": [
-      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
-      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
-      "Reintentar FEMA efectivo/MAAPnext para el predio (la consulta fallo) y confirmar que no hay floodway.",
-      "Explicar por que la apertura ($10,936) es mayor que el total adeudado en el estado de cuenta ($6,955): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
-      "Averiguar la relacion del Iowa State Bank (acreedor, dueno fiduciario o direccion antigua) y si el dueno vive o hay sucesion.",
-      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy).",
-      "Verificar en sitio ocupacion/mejoras, acceso, linderos y restricciones del lote."
+      "Obtener la escritura vesting vía HCAD deed history / imagen del Clerk (probablemente pre-1960 o con otra descripción) y confirmar que Gaylord A. Thayer es el titular de récord",
+      "Confirmar si el dueño falleció (Probate Court) y quién fue citado en el cause 202284195, cómo (personal vs publicación; TRCP 329 hasta 2028-08-04)",
+      "Re-ejecutar la consulta FEMA NFHL (efectivo) y el borrador MAAPnext: confirmar zona X, 0% SFHA y no floodway antes de cualquier puja",
+      "Confirmar si 'Bobby Burns' no vendida el 2026-12-01 es esta cuenta y por qué no tuvo postores",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala",
+      "Attorney review recommended: leer demandados y método de citación del cause 202284195 en hcdistrictclerk.com (login) y bancarrota en PACER (legal sigue bloqueado)"
     ]
   }
 }

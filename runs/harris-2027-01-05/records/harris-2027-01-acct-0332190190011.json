@@ -367,11 +367,6 @@
       "why": "requiere login/cuenta"
     },
     {
-      "agent": "reviewer",
-      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
-      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
-    },
-    {
       "agent": "title",
       "item": "Confirm the two IRS tax liens (RP-2019-340626, RP-2020-110812) and Harris County A/J 20150419869 belong to owner Luis Antonio Dominguez (images; address/middle name)",
       "why": "needs document images"
@@ -380,6 +375,11 @@
       "agent": "title",
       "item": "Read the 2012 City release 20120003675 to see which lien it releases",
       "why": "index shows no name"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar el día de la venta (2027-01-05) que no esté cancelada y leer imágenes/probate indicadas en conditions_to_buy",
+      "why": "las cancelaciones no aparecen en la web del condado; el índice del Clerk no muestra imágenes"
     }
   ],
   "title": {
@@ -679,23 +679,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Lote de 5,150 sf (X 100%, sin homestead) con valor HCAD $103,000 y techo teorico $71,009 vs cierre esperado $52,221, pero el indice del Clerk por nombre muestra dos NOTICE/T-L del IRS (RP-2019-340626 y RP-2020-110812) contra 'DOMINGUEZ LUIS A' que el modelo no cuantifica. Un lien federal puede sobrevivir una venta de impuestos si no se notifico al IRS (attorney review recommended), aunque la identidad del deudor no esta confirmada y no es descarte automatico. El dueño vive en el lote contiguo (6732 England) y la cola de impuestos ($5,260) ya es alta.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 5,150 sf (~50x103 ft, X 100%, sin homestead, valor HCAD $103,000), techo teórico $71,009 y cierre esperado ~$52,221. Los dos hechos decisivos: dos T/L del IRS (RP-2019-340626 y RP-2020-110812) contra 'Luis A Dominguez' y Veronica Aguilar, archivados después de la compra de 2019, sin liberación y dentro de los 10 años, que probablemente sobreviven a una venta del condado y que el modelo de costos deja en cero; y un A/J del condado 2015 posiblemente vencido. La identidad del deudor no está confirmada (son banderas, no hechos), pero el monto potencial es material para un lote de este valor; atribuirlos sería motivo de bajar a BAJA. Attorney review recommended; legal sigue bloqueado.",
     "bid_ceiling": 71009.14,
     "all_in_cost_estimate": 63048.22,
     "contradictions": [
-      "Posibles liens federales IRS (T/L 2019 y 2020) contra Luis A Dominguez vs liens_que_sobreviven = NO CUANTIFICADO y techo $71,009 que los asume en cero; identidad y saldos sin confirmar",
-      "taxes_in_judgment incluye 2020 pero delinquent_by_year empieza en 2021: la cola/total puede estar incompleta o 2020 pagada; total adeudado $13,149.75 incluye $3,071.60 post-judgment",
-      "HCAD $103,000 para 5,150 sf (~$20/sf, 1.7x otros lotes de la venta) con year_improved 1942 y building_sqft 0; el dueno tiene su direccion postal en el predio contiguo (posible uso/ocupacion del lote)"
+      "Modelo de costos pone liens_que_sobreviven en 'NO CUANTIFICADO' (cero implícito) mientras title lista dos T/L del IRS (2019/2020) sin liberación contra 'Luis A Dominguez', coincidente con el copropietario HCAD (50%); sobrevivirían salvo notificación al IRS (26 USC 7425, redención 120 días)",
+      "A/J 20150419869 (Harris County, 09/2015, debtor 'Luis Antonio Dominguez') vs vida de 10 años: probablemente vencido ~09/2025 pero sin renovación verificada (inferred)",
+      "HCAD fecha de escritura 11/09/2018 vs Clerk RP-2019-224279 de 05/29/2019: diferencia de fechas sin explicar; además la grafía 'DOMINGEZ' sugiere error de índice",
+      "Liens City 2011 (20110321786 contra 'WEY O') con liberación 20120003675 sin nombre ni número de lien en el índice: no se sabe cuál libera; el lien R817863 de 1996 y orden P971331 de 1994 pre-fechan la escritura de impuestos 2008 (probablemente cortados, no confirmado)",
+      "Juicio 05/19/2025 vs venta 2027-01-05: impuestos post-judgment $3,071.60 (2025) ya incluidos en la cola de $5,260.59, correcto; pero TRCP 329 sigue abierta hasta 2027-05-19 y no hay método de citación leído",
+      "Apertura $10,918.70 vs deuda total $13,149.75: la apertura es menor que lo adeudado (el total incluye 2025 post-judgment); cierre esperado por razón $52,221 vs por prima $11,880: el techo es teórico"
     ],
     "conditions_to_buy": [
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 11 BLK 19 FOSTER PLACE), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento; leer los T/L del IRS (RP-2019-340626, RP-2020-110812) para confirmar si es el mismo Luis A Dominguez y si se notifico al IRS (26 USC 7425)",
-      "Confirmar que el IRS no tiene lien activo contra el predio o que se extingue con la venta; sin esto no avanzar",
-      "Visita al sitio: ocupacion, cercas, estructura o uso por el vecino-dueno",
-      "Explicar apertura $10,918.70 vs deuda judgment-years (~$10,078) y la cola heredada $5,260.59 (2025 ya vencido)",
-      "Recalcular techo con comparables de lotes; HCAD parece alto",
-      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
-      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
+      "Leer las imágenes de RP-2019-340626, RP-2020-110812 y 20150419869 para confirmar si el deudor es Luis Antonio Dominguez (dirección/SSN-redactado) y pedir payoff o lien search de una empresa de título",
+      "Confirmar en hcdistrictclerk.com si el IRS fue notificado/citado en el cause 202435119 (si no, el T/L sobrevive y la redención de 120 días aplica)",
+      "Leer 20120003675 para ver qué lien de la Ciudad libera y confirmar que 20110321786 está cerrado",
+      "Visita al sitio: confirmar lote vacante y sin ocupantes (HCAD year_improved 1942, 0 sf); leer restricciones de Foster Place para dúplex",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala",
+      "Attorney review recommended: leer demandados y método de citación del cause 202435119 en hcdistrictclerk.com (login) y bancarrota en PACER (legal sigue bloqueado)"
     ]
   }
 }

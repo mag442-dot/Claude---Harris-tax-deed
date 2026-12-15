@@ -351,11 +351,6 @@
       "why": "requiere login/cuenta"
     },
     {
-      "agent": "reviewer",
-      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
-      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
-    },
-    {
       "agent": "title",
       "item": "Open image of RP-2023-107825 (and any probate/heirship instrument for Beaulah Marie Washington) to confirm grantor authority and the chain gap",
       "why": "images/paid or unavailable to agent; index only"
@@ -369,6 +364,11 @@
       "agent": "title",
       "item": "Search liens against the LLC by an index method that accepts '&' (clerk counter/paid search) or by TX SOS name variants",
       "why": "web name search returned 0 rows for every E&F spelling"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar el día de la venta (2027-01-05) que no esté cancelada y leer imágenes/probate indicadas en conditions_to_buy",
+      "why": "las cancelaciones no aparecen en la web del condado; el índice del Clerk no muestra imágenes"
     }
   ],
   "title": {
@@ -618,22 +618,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Lote de 7,800 sf (X 100%, sin homestead) de una LLC dueña desde 2023, techo teorico $46,890 vs cierre esperado $34,048. El hecho decisivo es que la busqueda del Clerk uso el nombre 'E' (0 filas), por lo que el titulo no tiene evidencia alguna, y HCAD muestra year improved 1950 con 0 sf de construccion (posibles restos o estructura). Una entidad puede estar inactiva o citada por publicacion con legal bloqueado. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 7,800 sf (X 100%, sin homestead, valor HCAD $67,155) de una LLC, con techo teórico $46,890 y cierre esperado ~$34,048. Los dos hechos decisivos: la cadena tiene un hueco (el título entra a la LLC en 2023 por escritura de Eric Carr y la sucesión de Beaulah Marie Washington, sin ningún instrumento indexado que ponga el título en ellos desde 1969/1989) y no se puede buscar gravámenes contra la LLC (0 filas con ocho variantes del nombre), mientras que los liens de IRS contra 'Eric Carr' (2010-2026, probable principal de la LLC) son banderas sin atribuir. Como el modelo de costos pone los liens sobrevivientes en 'no cuantificado' y legal sigue bloqueado, no pasa a CONDICIONAL; se vigila hasta leer las imágenes. Attorney review recommended.",
     "bid_ceiling": 46890.12,
     "all_in_cost_estimate": 40496.19,
     "contradictions": [
-      "Busqueda del Clerk hecha con el nombre truncado 'E': 0 filas invalidas, no demuestran ausencia de gravamenes (liens_que_sobreviven sin cuantificar)",
-      "HCAD year_improved 1950 con building_sqft 0 y clase C1 (vacante): ¿hay estructura, restos o demolicion? Afecta estado fisico, costo y uso para duplex; apertura $9,429.50 vs deuda $7,107.01 sin explicar"
+      "Cadena: vesting deed RP-2023-107825 con grantor sucesión (EST) y Carr, pero ningún instrumento indexado da título a ellos (último 1969/1989); title lo marca inferred, y valuation lo trata como 'record title matches' sin imagen leída",
+      "Modelo de costos pone liens_que_sobreviven en 'NO CUANTIFICADO' (cero implícito) mientras title lista 4 T/L del IRS contra 'Eric Carr' (RP-2026-142924, RP-2019-196514, RP-2017-173359, 20100374368), no atribuidos pero tampoco descartados; si Carr tenía título antes de 03/28/2023 podrían adherirse (26 USC 7425, redención IRS 120 días)",
+      "Búsqueda de liens contra la LLC imposible (0 filas para 8 variantes aunque el índice sí contiene a la LLC): la ausencia de City/County/A-J no es evidencia",
+      "HCAD year_improved 1950 con building_sqft 0 y clase C1 (vacante): ¿estructura, escombros o demolición? Afecta costo y dúplex",
+      "Apertura $9,429.50 vs deuda total $7,107.01 (sin explicar qué incluye); cierre esperado por razón $34,048 vs por prima $10,259: el techo $46,890 es teórico (la apertura no es tope de puja)"
     ],
     "conditions_to_buy": [
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 209 BLK 14 PARKHURST ESTATES), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento y por 'E & F CONSTRUCTION ENTERPRISES LLC' completo",
-      "Consultar estatus de la LLC en Texas SOS/Comptroller (activa/inactiva, agente registrado) para evaluar citacion y redencion",
-      "Visita al sitio: confirmar si hay estructura/escombros u ocupantes",
-      "Explicar apertura $9,429.50 vs deuda $7,107.01",
-      "Verificar zonificacion/restricciones para duplex",
-      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
-      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
+      "Leer la imagen de RP-2023-107825 y la prueba de autoridad de la sucesión de Beaulah Marie Washington (testamentaria/heirship) para cerrar el hueco 1969/1989 a 2023",
+      "Confirmar con el IRS/abogado si los T/L contra 'Eric Carr' son de la misma persona y si algún NFTL anterior a 03/28/2023 se adhiere al lote; obtener payoff/lien search por empresa de título",
+      "Búsqueda de liens contra E & F CONSTRUCTION ENTERPRISES LLC por método que acepte '&' (mostrador del Clerk o título de pago) y estatus de la LLC en TX SOS/Comptroller",
+      "Visita al sitio: confirmar si hay estructura, escombros u ocupantes",
+      "Explicar apertura $9,429.50 vs deuda $7,107.01 y leer restricciones de Parkhurst Estates Sec 1 para dúplex",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala",
+      "Attorney review recommended: leer demandados y método de citación del cause 202563987 en hcdistrictclerk.com (login) y bancarrota en PACER (legal sigue bloqueado)"
     ]
   }
 }

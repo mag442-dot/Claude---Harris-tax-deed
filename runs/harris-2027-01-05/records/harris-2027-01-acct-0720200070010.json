@@ -367,6 +367,11 @@
       "agent": "title",
       "item": "Confirm identity of 1990 IRS T/L M536201 and 1995 A/J R642649 (images)",
       "why": "same-name risk; no address/legal in index"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar el día de la venta (2027-01-05) que no esté cancelada y leer imágenes/probate indicadas en conditions_to_buy",
+      "why": "las cancelaciones no aparecen en la web del condado; el índice del Clerk no muestra imágenes"
     }
   ],
   "title": {
@@ -591,24 +596,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $59,734 contra una apertura de solo $13,839 (16% del valor HCAD de $84,000) y cierre esperado $42,588; zona X sin floodway en Houston. Los dos puntos que frenan: HCAD marca 'ano mejorado 2025' con 0 sf construidos (posible obra nueva u ocupacion) y el indice muestra una sucesion/PROB (RP-2026-320132) con 'JOHNSON DANNY' entre los beneficiarios, mas escrituras de la misma familia en la misma cuadra. Legal bloqueado; attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 5,250 sf (~50x105 ft, X 100%, sin homestead, valor HCAD $84,000), techo teórico $59,734 y cierre esperado ~$42,588. Los dos hechos decisivos: no existe ningún instrumento indexado para East Sunnyside Court Sec 1 Lt 10 Blk 7 (solo filas de Sec 3 o part-lots sin sección de otros dueños, posible error Sec 1/Sec 3) y el dueño, Danny L. Johnson, parece heredero de Bessie Moore Johnson, por lo que el título de récord podría seguir en la sucesión o en otro dueño. Hueco en la cadena y dueño/predecesor fallecido son motivo de VIGILAR; liens de la Ciudad contra el mismo nombre son de otros predios (banderas, no hechos). Attorney review recommended.",
     "bid_ceiling": 59734.35,
     "all_in_cost_estimate": 49539.26,
     "contradictions": [
-      "HCAD: ano mejorado 2025 pero superficie construida 0 y valor de mercado subio de $78,750 a $84,000: posible construccion nueva u ocupantes no reflejados; el modelo lo trata como lote baldio.",
-      "Senal de sucesion: PROB 08/06/2026 (RP-2026-320132, solo nombre, sin Desc) con JOHNSON DANNY como grantee, ~3 semanas antes de la sentencia (08/31/2026); y 'DANNY LEON JOHNSON' vendio los lotes 9 y 11 de la misma cuadra en 2018/2020 junto a 'BESSIE MOORE JOHNSON ESTATE'. Posible dueno fallecido o cadena por herederos; hcad_deeds_recorded esta vacio pese a 'dueno desde 2010'.",
-      "La busqueda por nombre 'JOHNSON DANNY' devolvio 58 filas de personas distintas y ninguna con Desc de EAST SUNNYSIDE COURT Lot 10 Block 7; los LIEN de la Ciudad son de otros lotes (WILSON WM A, BAYOU ESTATES): no hay evidencia sobre este predio y el modelo asume liens = 0.",
-      "La apertura ($13,839) es 46% mayor que el total adeudado ($9,483)."
+      "Dirección: record dice '0 WHITE ROCK ST' pero tax.assessed_owner_county dice '4601 WHITE ROCK ST': el sitio del lote debe confirmarse",
+      "HCAD owner_since 05/08/2010 sin escritura indexada; HCAD year_improved 2025 con building_sqft 0 y clase C1 (¿construcción nueva o permiso en 2025 sobre un lote supuestamente vacante?): afecta valor y estado físico",
+      "Sec 1 (HCAD) vs Sec 3 (filas del Clerk para Lt 10 Blk 7): puede ser un error de etiquetado y las D/T de Sec 3 (Prosperity, American Advisors/HUD) o las ventas a otros dueños podrían ser de este predio; title no las atribuye",
+      "Modelo de costos con liens_que_sobreviven 'NO CUANTIFICADO' mientras el deudor del mismo nombre tiene liens de la Ciudad 2016-2026 en otras parcelas (no atribuidos), un T/L del IRS de 1990 y un A/J de 1995 probablemente vencidos: banderas, ausencia de lien en este lote es evidencia débil",
+      "Dueño probablemente heredero con estado de estate: record title puede estar en 'JOHNSON BESSIE MOORE EST' mientras la demanda fiscal nombra a Danny L Johnson: posible defecto de citación",
+      "Apertura $13,839.03 vs deuda $9,483.11 sin explicar; cierre esperado por razón $42,588 vs por prima $15,057: el techo $59,734 es teórico y la apertura no es tope"
     ],
     "conditions_to_buy": [
-      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
-      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
-      "Confirmar por visita al sitio si hay estructura u ocupantes (HCAD dice ano mejorado 2025).",
-      "Leer RP-2026-320132 (PROB) y determinar si el demandado esta fallecido/sucesion y si los herederos fueron citados.",
-      "Explicar por que la apertura ($13,839) es mayor que el total adeudado en el estado de cuenta ($9,483): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
-      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy)."
+      "Obtener historial de escrituras HCAD y leer imágenes del Clerk para identificar el titular de récord de Sec 1 Lt 10 Blk 7 y resolver Sec 1 vs Sec 3",
+      "Buscar en el Probate Court la sucesión de Bessie Moore Johnson y confirmar si el lote está en la sucesión; confirmar a quién se demandó y cómo se citó en el cause 202525574 (TRCP 329 hasta 2028-08-28)",
+      "Confirmar la dirección y el estado físico (HCAD year_improved 2025): visita al sitio o permiso de construcción de la Ciudad",
+      "Confirmar la identidad de T/L IRS M536201 (1990) y A/J R642649 (1995) y que no se adhieren al lote",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala",
+      "Attorney review recommended: leer demandados y método de citación del cause 202525574 en hcdistrictclerk.com (login) y bancarrota en PACER (legal sigue bloqueado)"
     ]
   }
 }
