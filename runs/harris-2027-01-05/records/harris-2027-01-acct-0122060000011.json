@@ -361,35 +361,178 @@
       "agent": "reviewer",
       "item": "Reintentar consulta FEMA NFHL/MAAPnext (falló por conexión) para 0122060000011",
       "why": "fisico incompleto: floodway sin verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de P494999 (W/D 10/08/1993 a ICEMAKERS INC) para confirmar que incluye Lot 11 Block 33 East Houston; y del A/J U347949 (2000, impuestos)",
+      "why": "el indice muestra solo una descripcion por instrumento; imagenes no leidas (cuenta/copia del Clerk)"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "L928778 | 11/10/1988 | W/D | Grantor: KENNERLY THOMAS H TRE Grantee: ADAMS DONALD JOSEPH JR | Desc: EAST HO Lot: 11 Block: 33",
+        "J288505 | 12/20/1983 | W/D | Grantor: FORT CAROLYN ETAL Grantor: FORT TYLER ETAL Grantee: KENNERLY THOMAS H TRE | Desc: EAST HOUSTON Lot: 11 Block: 33",
+        "D059203 | 02/10/1970 | W/D 7906 212 | Grantor: BUCKNER CHARLES E Grantee: FORT CAROLYN ETAL Grantee: FORT TYLER ETAL | Desc: EAST HOUSTON Lot: 11 Block: 33",
+        "B986910 | 11/06/1964 | W/D 5717 571 | Grantor: ROWE LEE D Grantee: BUCKNER CHARLES E | Desc: EAST HOUSTON Lot: 11 Block: 33",
+        "B985086 | 11/03/1964 | W/D 5714 221 | Grantor: BROWN J W ETAL Grantor: BROWN MINERVA MRS ETAL Grantor: DODD H W ETAL Grantor: DODD MONONA MRS ETAL Grantee: THORPE C D | Desc: EAST HOUSTON Lot: 11 Block: 33",
+        "P494999 | 10/08/1993 | W/D | Grantor: ADAMS CLARA ETAL Grantor: ADAMS DONALD JOSEPH JR ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHL & CC ETAL | Desc: CALLIHAN J Abstract: 200"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'ICEMAKERS INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen. Filas por descripcion EAST HOUSTON Lot 11 Block 33 (+ la W/D P494999 del 10/08/1993 a ICEMAKERS, que lleva otra descripcion 'CALLIHAN J Abstract 200'; el indice muestra una sola descripcion por instrumento: puede cubrir el lote. NO confirmado). Filas de EASTHAVEN/EASTWOOD/EAST BAYTOWN Lot 11 Blk 33 son otras subdivisiones: no atribuidas."
     },
     "rp_hits_grantor": {
-      "value": [],
+      "value": [
+        "U698394 | 10/26/2000 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+        "U347949 | 04/24/2000 | A/J | Grantor: CITY OF HO ETAL Grantor: HARRIS CTY EDUCTN DEPT ETAL Grantor: HARRIS CTY ETAL Grantor: HARRIS CTY FLD CD ETAL Grantor: HARRIS CTY HOSP DIST ETAL Grantor: NORTH FST INDEP SD ETAL Grantor: PORT OF HO HARRIS CA ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHL & CC ETAL | Related Docs",
+        "20100554609 | 12/30/2010 | T/L | Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL AIR CONDITIONING ETAL Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "X216044 | 11/25/2003 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'ICEMAKERS INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {},
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'ICEMAKERS INC')",
-      "retrieved_at": "2026-12-15"
+      "note": "Gravamenes por NOMBRE 'ICEMAKERS INC' sin descripcion legal; atan el lote solo si ICEMAKERS era dueno del lote al registrarse (HCAD dice dueno desde 10/07/1993). Lista completa de gravamenes en liens_federal/liens_city_county."
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'ICEMAKERS INC')",
+      "value": "Cadena por descripcion: 1964 Brown/Dodd->Thorpe; 1964 Rowe->Buckner; 1970 Buckner->Fort; 12/20/1983 Fort->Kennerly Thomas H TRE (J288505); 11/10/1988 Kennerly->ADAMS DONALD JOSEPH JR (L928778). NO se ve en el indice por descripcion ninguna escritura a ICEMAKERS INC: HCAD dice dueno desde 10/07/1993; la W/D P494999 (10/08/1993, Adams Clara/Adams Donald Joseph Jr -> ICEMAKERS INC y SUPER COOL MECHL & CC) esta indexada bajo 'CALLIHAN J Abstract 200'. Titulo de registro vs dueno del condado: sin confirmar.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'ICEMAKERS INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "P494999 (probable, NO confirmado)",
+        "fecha_indice": "10/08/1993",
+        "tipo": "W/D",
+        "grantor": "ADAMS CLARA ETAL; ADAMS DONALD JOSEPH JR ETAL",
+        "grantee": "ICEMAKERS INC ETAL; SUPER COOL MECHL & CC ETAL",
+        "descripcion_indice": "CALLIHAN J Abstract: 200 (NO es EAST HOUSTON Lot 11 Blk 33)",
+        "ultimo_eslabon_por_descripcion": "L928778 11/10/1988 W/D Kennerly Thomas H TRE -> Adams Donald Joseph Jr (EAST HO Lot 11 Block 33)",
+        "hcad_owner_since": "10/07/1993"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "Eslabon 1988->1993 probable por apellido/fecha pero la descripcion indexada no coincide: leer imagen de P494999 para ver si incluye Lot 11 Blk 33 East Houston. Si no, el dueno de registro seria ADAMS (no ICEMAKERS) => problema de titulo/demandado."
+    },
+    "mortgages": {
+      "value": [
+        "P495000 | 10/08/1993 | D/T | Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL MECHL & CC ETAL Grantee: METROBANK NA Trustee: CAZEAULT VIRGINIA K TRE | Desc: CALLIHAN J Abstract: 200",
+        "M792257 | 08/27/1990 | D/T | Grantor: ICEMAKERS INC Grantee: NORTH HO BANK Trustee: BOYD WILLIAM C TRE | Desc: CALLIHAN J Abstract: 200",
+        "W141210 | 10/10/2002 | D/T | Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL MECHL & CC ETAL Grantee: STERLING BANK Trustee: GOOLSBY JAMES W JR TRE | Desc: CALLAHAN J Abstract: 200",
+        "P495002 | 10/08/1993 | FI STM | Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL MECHL & CC ETAL Grantee: METROBANK NA | Desc: CALLIHAN J Abstract: 200",
+        "20140137134 | 04/04/2014 | REL | Grantor: FH PARTNERS LLC ETAL Grantor: WAMCO 30 LTD ETAL Grantor: WAMCO 33 LTD ETAL Grantee: ICEMAKERS INC | Desc: JOSEPH CALLIHAN Abstract: 200 Comment: SEE INSTRUMENT",
+        "20140131405 | 04/01/2014 | REL | Grantor: FH PARTNERS LLC Grantee: ICEMAKERS INC | Desc: CALLIHAN J Abstract: 200"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "D/T de ICEMAKERS a Metrobank (P495000, 10/08/1993), North Ho Bank (M792257, 1990) y Sterling Bank (W141210, 10/10/2002) estan indexados bajo CALLIHAN J Abstract 200, NO bajo el lote; no se atribuyen, pero si P494999 cubre el lote podrian ser blanket. REL 2014 (20140137134/20140131405, FH Partners/WAMCO -> ICEMAKERS, desc CALLIHAN) son probables liberaciones de esos D/T (inferred). Ningun D/T con descripcion EAST HOUSTON Lot 11 Blk 33 despues de 1988."
+    },
+    "liens_federal": {
+      "value": [
+        {
+          "nota": "IRS T/L contra ICEMAKERS INC (sin descripcion legal; identidad por nombre unico pero sin direccion/EIN)",
+          "filas": [
+            "P109338 | 03/01/1993 | T/L | Grantor: ICEMAKERS INC ETAL Grantor: SUPERCOOL A/C ETAL Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "R719811 | 12/27/1995 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "U698394 | 10/26/2000 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "W506732 | 03/17/2003 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "W988677 | 09/04/2003 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "X216044 | 11/25/2003 | T/L | Grantor: ICEMAKERS INC Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "20100554609 | 12/30/2010 | T/L | Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL AIR CONDITIONING ETAL Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT"
+          ],
+          "liberaciones_vistas_en_indice": [
+            "P513790 | 10/21/1993 | REL | Grantor: INTERNAL REVENUE SERV Grantee: ICEMAKERS INC ETAL Grantee: SUPERCOOL A/C ETAL | Comment: SEE INSTRUMENT",
+            "S134859 | 09/26/1996 | REL | Grantor: INTERNAL REVENUE SERV Grantee: ICEMAKERS INC | Comment: SEE INSTRUMENT",
+            "W145674 | 10/11/2002 | REL | Grantor: INTERNAL REVENUE SERV Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL A/C ETAL | Comment: SEE INSTRUMENT"
+          ],
+          "lectura": "RELs del IRS 10/21/1993, 09/26/1996 y 10/11/2002 (probablemente cubren T/L de 1993, 1995 y 2000). Sin liberacion vista: T/L 03/17/2003, 09/04/2003, 11/25/2003 (>23 anos) y 12/30/2010 (~16 anos). Sin refiling visto despues de cada una."
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "Edad: la mas reciente (12/30/2010) tiene ~16 anos; el IRS civil (CSED 10 anos desde la tasacion, 26 USC 6502, prorrogable) probablemente expiro salvo suspension; NO se concluye como verified. Solo atan el lote si ICEMAKERS era dueno al registrarse. Si alguno sigue vigente, riesgo de redencion del IRS (120 dias, 26 USC 7425(d)) si no fue notificado: attorney review."
+    },
+    "liens_city_county": {
+      "value": [
+        {
+          "estado": [
+            "U975068 | 04/09/2001 | LIEN | Grantor: ICEMAKERS INC Grantee: STATE OF TX | Comment: SEE INSTRUMENT",
+            "U639970 | 09/25/2000 | LIEN | Grantor: ICEMAKERS INC Grantee: STATE OF TX ETAL Grantee: TEXAS WORKFORCE COMN ETAL | Comment: SEE INSTRUMENT"
+          ],
+          "liberacion_vista": [
+            "V933854 | 07/15/2002 | REL | Grantor: STATE OF TX Grantee: ICEMAKERS INC | Comment: SEE INSTRUMENT"
+          ],
+          "AJ_impuestos": [
+            "U347949 | 04/24/2000 | A/J | Grantor: CITY OF HO ETAL Grantor: HARRIS CTY EDUCTN DEPT ETAL Grantor: HARRIS CTY ETAL Grantor: HARRIS CTY FLD CD ETAL Grantor: HARRIS CTY HOSP DIST ETAL Grantor: NORTH FST INDEP SD ETAL Grantor: PORT OF HO HARRIS CA ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHL & CC ETAL | Related Docs"
+          ],
+          "AJ_privados": [
+            "T710699 | 05/07/1999 | A/J | Grantor: QUALITY SERV FLR C ETAL Grantor: SOUTHERN EQUITY INC ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHL & CC ETAL | Related Docs",
+            "X630658 | 05/24/2004 | A/J | Grantor: AMWEST SURETY INS CO Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECH &CC ETAL | Related Docs",
+            "Y203537 | 01/19/2005 | A/J | Grantor: HOUSTON NO A/C INC Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHL ETAL | Related Docs",
+            "Y535836 | 06/13/2005 | A/J | Grantor: PPP INSULATION CO Grantee: ADAMS DONALD J JR ETAL Grantee: ICE MAKERS INC ETAL Grantee: SUPER COOL MECHL &CC ETAL | Comment: SEE INSTRUMENT Related Docs",
+            "P768332 | 03/25/1994 | A/J | Grantor: NORTH FST INDEP SD Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL A/C ETAL | Related Docs",
+            "20140205143 | 05/15/2014 | A/J | Grantor: ICEMAKERS INC Grantee: ARBI INVESTMENT LP | Related Docs"
+          ],
+          "liberaciones_AJ": [
+            "20140180224 | 04/30/2014 | REL | Grantor: AMWEST SURETY INSURANCE CO Grantee: ADAMS CLARA ETAL Grantee: ADAMS DONALD J ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHANICAL & CONSTRUCTION CONTRACTORS ETAL | Comment: SEE INSTRUMENT",
+            "20140128461 | 03/31/2014 | REL | Grantor: PPP INSULATION ETAL Grantor: PRICE ISAAC ETAL Grantee: ADAMS DONALD J ETAL Grantee: ICEMAKERS INC ETAL Grantee: SUPER COOL MECHANICAL & CONSTRUCTION CONTRACTORS ETAL | Related Docs",
+            "20150442459 | 09/29/2015 | REL | Grantor: ADKINS PIERCE ETAL Grantor: ICEMAKERS INC ETAL Grantee: ARBI INVESTMENT LP | Related Docs"
+          ],
+          "lien_mecanico_affidavits": [
+            "Y251171 | 02/09/2005 | L AFFT | Grantor: ADAMS DON ETAL Grantor: ICEMAKERS INC ETAL Grantor: SUPER COOL MECH ETAL Grantee: CLEN LYNCH CO INC ETAL Grantee: WALLIPP SR HOUSING HT ETAL Grantee: WILLIAMS A LAWSON IFP&P ET | Comment: SEE INSTRUMENT Related Docs",
+            "20120394368 | 08/28/2012 | L AFFT | Grantor: ICEMAKERS INC ETAL Grantor: SUPERCOOL MECHANICAL CONSTRUCTION ETAL Grantee: ARBI INVESTMENT LP | Desc: HOLDMAN OUTLOT Block: 2 Comment: SEE INSTRUMENT"
+          ]
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "Todo por nombre 'ICEMAKERS INC' (nombre poco comun, pero sin direccion ni descripcion). Los A/J caducan a los 10 anos salvo renovacion (Prop. Code 52.006): T710699 (1999), P768332 (1994), U347949 (2000), X630658 (2004), Y203537 (01/2005), Y535836 (06/2005) estan fuera de 10 anos y sin renovacion vista; 20140205143 (05/15/2014, ARBI Investment) con REL 20150442459 (09/29/2015, visto en indice). Y203537 (Houston No A/C) sin liberacion vista. U347949 es A/J de impuestos (City of Houston, Harris County, etc.) del 2000: confirmar si es por este lote (podria estar ligado a un juicio fiscal previo). L AFFT 2005/2012 son de otras propiedades (Callihan/Holdman)."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin HOA, L/P ni lien de mecanico con descripcion EAST HOUSTON Lot 11 Blk 33."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "Dueno es corporacion; no aplica."
+    },
+    "restrictions": {
+      "value": "No encontradas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15",
+      "note": "East Houston (subdivision antigua): restricciones no localizadas en indice."
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase C1 (baldio), 0 sf construidos",
+      "status": "inferred",
+      "source": "HCAD real_acct (intake) ; TDHCA mhweb no consultado",
+      "retrieved_at": "2026-12-15"
+    },
+    "owner_deceased_heirs": {
+      "value": "Dueno es corporacion (ICEMAKERS INC): no aplica; sin affidavits of heirship con la descripcion. Si la escritura 1993 no fue a ICEMAKERS, revisar herederos de Donald Joseph Adams Jr.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15"
+    },
+    "title_summary": {
+      "value": "ALERTA de titulo: por descripcion la cadena llega a ADAMS DONALD JOSEPH JR (1988); la escritura a ICEMAKERS INC (HCAD 10/07/1993) no aparece indexada con la descripcion del lote (posible P494999, indexada bajo CALLIHAN Abstract 200). Sin D/T con descripcion del lote. ICEMAKERS tiene muchos IRS/estado/A-J por nombre (la mayoria >10 anos, varios sin liberacion vista): no concluir expirados. Todo indice, inferred.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'ICEMAKERS', 'ICE MAKERS', 'ICEMAKERS INC'; descripcion EAST HOUSTON / EAST HO / EAST H Lot 11 Blk 33; FileNo L928778)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {

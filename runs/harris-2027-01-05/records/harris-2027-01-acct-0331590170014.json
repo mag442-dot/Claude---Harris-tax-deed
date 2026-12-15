@@ -362,156 +362,128 @@
       "agent": "reviewer",
       "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
       "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagenes: RP-2025-336095 (lien City of Houston, monto y tipo) y RP-2026-359382 (affidavit of heirship 'RAMOS ANGEL JR EST': confirmar si es el dueno)",
+      "why": "el indice no muestra contenido; imagenes no leidas (cuenta/copia del Clerk)"
     }
   ],
   "title": {
     "rp_hits_grantee": {
       "value": [
-        "RP-2026-95630 | 03/13/2026 | NOTICE | Grantor: RAMOS AMANDA ANN Grantor: RAMOS ANGELO Grantor: RODRIGUEZ SALLY Grantor: ZAPATA ADAM Grantee: RAMOS AMANDA ANN Grantee: RAMOS ANGELO Grantee: RODRIGUEZ SALLY Grantee: ZAPATA ADAM | Desc: MEADOWGREEN Sec: 1 Lot: 14 Block: 1 Related Docs",
-        "RP-2026-93766 | 03/12/2026 | REL | Grantor: LOANDEPOT.COM LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGEL R Grantee: RAMOS MARIA I | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2026-359382 | 09/02/2026 | AFFT | Grantor: HOY ELYSIA Grantor: PLUMMER AMIE Grantor: RAMOS TRISHA STARR Grantee: ARENIVAS JENNIFER CHRISTINE RAMOS EST Grantee: RAMOS ANGEL JR EST Grantee: RODRIGUEZ MELINDA EST | Comment: SEE INSTRUMENT",
-        "RP-2026-331580 | 08/14/2026 | REL | Grantor: LOANCARE LLC Grantor: TEXAS STATE AFFORDABLE HOUSING CORPORATION Grantee: RAMOS ANGELICA MARIA CARDONA Grantee: RAMOS JOSE J | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2026-244401 | 06/22/2026 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELICA Grantee: RAMOS MARIO | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2026-184995 | 05/12/2026 | W/D | Grantor: VASQUEZ GRACIELA D Grantor: VASQUEZ JORGE A Grantee: LEMUS ANGELA M Grantee: RAMOS ANGELA | Desc: LINCOLN GREEN EAST Sec: 1 Lot: 12 Block: 17",
-        "RP-2026-178754 | 05/07/2026 | DEED | Grantor: DEANDA DEAN SR Grantor: RELIABLE COMPANY LLC Grantee: JUAREZ CRISTHYAN ALEXI MATUTE Grantee: RAMOS ANGELICA MARIA RIVERA | Desc: CROSBY WOODS",
-        "RP-2026-138928 | 04/13/2026 | REL | Grantor: CHEVRON FEDERAL CREDIT UNION Grantor: FIRST AMERICAN TITLE INSURANCE COMPANY Grantee: RAMOS ANGELA D Grantee: RAMOS DEREK P | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2026-109558 | 03/24/2026 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: QUICKEN LOANS INC Grantee: RAMOS AMANDA ANN Grantee: RAMOS ANGELO | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2025-51760 | 02/13/2025 | REL | Grantor: CONN APPLIANCES INC Grantor: CONN'S Grantor: GALLIVAN SAMANTHA Grantor: GALLIVAN SAMANTHA MORGAN Grantor: RAUSCH STURM LLP Grantee: RAMOS ANGEL | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2025-336095 | 08/26/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: RAMOS ANGEL | Desc: SMITH & GIBBONS Lot: 14 Block: 17",
-        "RP-2025-336094 | 08/26/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: RAMOS ANGEL | Desc: SMITH & GIBBONS Lot: 13 Block: 17",
-        "RP-2024-46044 | 02/09/2024 | AFFT | Grantor: ELIZONDO KRISTIAN NICOLE Grantor: GRACIA JOSEPHINE Grantor: RAMOS-QUINONES ROSEMARY Grantee: RAMOS ANGELINA GARCIA EST Grantee: RAMOS ANGELITA GARCIA EST | Desc: HARBOR HOMESITE Lot: 10-11 Block: 14",
-        "RP-2024-334933 | 09/11/2024 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: MR COOPER Grantor: NATIONSTAR MORTGAGE LLC Grantee: RAMOS ANGELA DENISE Grantee: SANCHEZ JUAN CARLOS | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2024-328972 | 09/06/2024 | AFFT | Grantor: BERNAL ALICIA F Grantor: PROVIDENCE TITLE COMPANY Grantee: RAMOS ANGELA DENISE | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4",
-        "RP-2024-156851 | 05/01/2024 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: QUICKEN LOANS INC Grantee: RAMOS ANGELA DENISE Grantee: SANCHEZ JUAN CARLOS | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2023-99001 | 03/22/2023 | NOTICE | Grantor: MARADIAGA MARTHA IRIS DISCUA Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: MARADIAGA MARTHA IRIS DISCUA Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4",
-        "RP-2023-99000 | 03/22/2023 | NOTICE | Grantor: MARADIAGA MARTHA IRIS DISCUA Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: MARADIAGA MARTHA IRIS DISCUA Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4 Related Docs",
-        "RP-2023-305222 | 08/11/2023 | DEED | Grantor: RAMOS ANGELICA CANTU Grantee: RAMOS ANGELICA CANTU Grantee: RAMOS HIPOLITO SALAZAR | Desc: CROYDEN GARDENS Lot: 19 Block: 16",
-        "RP-2023-259218 | 07/11/2023 | NOTICE | Grantor: CASTANEDA AARON Grantor: CASTANEDA ELIZABETH Grantor: RAMOS ANGELICA MARIA CARDONA Grantor: RAMOS JOSE J Grantee: CASTANEDA AARON Grantee: CASTANEDA ELIZABETH Grantee: RAMOS ANGELICA MARIA CARDONA Grantee: RAMOS JOSE J | Desc: RETREAT AT CHAMPIONS LANDING Sec: 4 Lot: 9 Block: 2",
-        "RP-2023-259215 | 07/11/2023 | W/D | Grantor: CASTANEDA AARON Grantor: CASTANEDA ELIZABETH Grantee: RAMOS ANGELICA MARIA CARDONA Grantee: RAMOS JOSE J | Desc: RETREAT AT CHAMPIONS LANDING Sec: 4 Lot: 9 Block: 2",
-        "RP-2023-251575 | 07/06/2023 | REL | Grantor: LAKEVIEW LOAN SERVICING LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELICA A Grantee: RAMOS FRANCISCO ANTONIO | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2023-22790 | 01/23/2023 | DEED | Grantor: RAMOS MARICELA Grantee: DIMAS IVETTE Grantee: RAMOS ANGEL CLEMENTE Grantee: RAMOS MARICELA | Desc: BEVERLY HILLS Sec: 4 Lot: 9 Block: 29",
-        "RP-2023-115414 | 04/03/2023 | REL | Grantor: DITECH FINANCIAL LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2022-429028 | 08/23/2022 | NOTICE | Grantor: LOPEZ SALVADOR MUNOZ Grantor: RAMOS ANGELA M Grantor: RAMOS VICTOR M Grantee: LOPEZ SALVADOR MUNOZ Grantee: RAMOS ANGELA M Grantee: RAMOS VICTOR M | Desc: WEST OREM PLACE Sec: 2 Lot: 26 Block: 1 Related Docs",
-        "RP-2022-25376 | 01/14/2022 | REL | Grantor: OVATION SERVICES LLC Grantor: TEJAS TAX LENDING Grantee: RAMOS ANGEL Grantee: RAMOS MELINDA E | Desc: DEEPWATER Lot: 284-285 Related Docs",
-        "RP-2020-640516 | 12/29/2020 | A/J | Grantor: INTEGRAS CAPITAL RECOVERY LLC Grantee: RAMOS ANGEL | Comment: SEE INSTRUMENT",
-        "RP-2020-573182 | 11/23/2020 | A/J | Grantor: CONN APPLIANCES INC Grantor: CONN'S Grantee: RAMOS ANGEL | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2020-528744 | 11/02/2020 | MEMO | Grantor: QUICK HOUSE BUYERS LLC Grantee: RAMOS ANGELINA M Grantee: RAMOS BRENDA Grantee: RAMOS BULL | Desc: WESTFIELD ESTATES Sec: 2B Lot: 826 Block: 25 Related Docs",
-        "RP-2020-497335 | 10/16/2020 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: NATIONS RELIABLE LENDING LLC Grantee: RAMOS ANGELA DENISE | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2020-410610 | 09/02/2020 | NOTICE | Grantor: BANDERA JAVIER SILLERO Grantor: MENCHACA ANGELINA G Grantor: RAMOS ANGELINA MENCHACA Grantor: RAMOS HECTOR Grantee: BANDERA JAVIER SILLERO Grantee: MENCHACA ANGELINA G Grantee: RAMOS ANGELINA MENCHACA Grantee: RAMOS HECTOR | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2",
-        "RP-2020-410609 | 09/02/2020 | NOTICE | Grantor: BANDERA JAVIER SILLERO Grantor: MENCHACA ANGELINA G Grantor: RAMOS ANGELINA MENCHACA Grantor: RAMOS HECTOR Grantee: BANDERA JAVIER SILLERO Grantee: MENCHACA ANGELINA G Grantee: RAMOS ANGELINA MENCHACA Grantee: RAMOS HECTOR | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2 Related Docs",
-        "RP-2020-215283 | 05/21/2020 | W/D | Grantor: B & C HOMES LLC Grantee: RAMOS AMANDA Grantee: RAMOS ANGEL | Desc: PARK VIEW MANOR Sec: 1 Lot: 25 Block: 2",
-        "RP-2019-79889 | 02/28/2019 | NOTICE | Grantor: RAMOS ANGEL ADOLFO SAGASTUME Grantor: TROCHEZ YENY JAQUELIN RAMOS Grantor: VODICKA MARCIA Grantor: VODICKA MARCIA J Grantee: RAMOS ANGEL ADOLFO SAGASTUME Grantee: TROCHEZ YENY JAQUELIN RAMOS Grantee: VODICKA MARCIA Grantee: VODICKA MARCIA J | Desc: SUN VALLEY Sec: 4 Lot: 14 Block: 24",
-        "RP-2019-79888 | 02/28/2019 | W/D | Grantor: VODICKA MARCIA Grantor: VODICKA MARCIA J Grantee: RAMOS ANGEL ADOLFO SAGASTUME Grantee: TROCHEZ YENY JAQUELIN RAMOS | Desc: SUN VALLEY Sec: 4 Lot: 14 Block: 24",
-        "RP-2019-429959 | 09/27/2019 | REL | Grantor: AMERICAN FINANCIAL RESOURCES INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELJCA A Grantee: RAMOS FRANCISCO ANTONIO | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2019-426298 | 09/26/2019 | REL | Grantor: BANK OF AMERICA N A Grantor: COUNTRYWIDE BANK Grantor: COUNTRYWIDE BANK N A Grantor: FIRST AMERICAN MORTGAGE SOLUTIONS LLC Grantor: TREASURY BANK N A Grantee: RAMOS ANGELICA Grantee: RAMOS MARIO | Desc: WOODFOREST ADDITION Sec: 14 Lot: 21 Block: 64 Related Docs",
-        "RP-2019-414014 | 09/18/2019 | REL | Grantor: CARRINGTON MORTGAGE SERVICES LLC Grantor: STANWICH MORTGAGE LOAN TRUST A Grantor: WIFMINGTON SAVINGS FUND SOCIETY FSB Grantee: RAMOS ANGEL JR Grantee: RAMOS MELINDA | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2019-406925 | 09/13/2019 | W/D | Grantor: RAMOS LOUIS Grantee: RAMOS ANGEL | Desc: SMITH AND GIBBONS Lot: 13 Block: 17",
         "RP-2019-406924 | 09/13/2019 | W/D | Grantor: RAMOS LOUIS Grantee: RAMOS ANGEL | Desc: SMITH AND GIBBONS ADDITION Lot: 14 Block: 17",
-        "RP-2019-354485 | 08/13/2019 | REL | Grantor: FIRST COMMUNITY CREDIT UNION Grantee: RAMOS ANGELINA Grantee: RAMOS HECTOR | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2 Related Docs",
-        "RP-2019-21106 | 01/17/2019 | REL | Grantor: IMORTGAGE Grantor: LOANDEPOT.COM LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELA DENISE Grantee: RAMOS JUAN MIGUEL | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2018-527982 | 11/21/2018 | W/D | Grantor: MORALES ADRIANA Grantee: RAMOS ANGELINA Grantee: RAMOS ISRAEL CARLOS | Desc: PINE VALLEY MEADOWS Sec: 1 Lot: 4 Block: 2",
-        "RP-2018-368909 | 08/13/2018 | NOTICE | Grantor: MAYLONE CHESTER Grantor: RAMOS ANGELA DAWN Grantor: RAMOS DEREK PAUL Grantee: MAYLONE CHESTER Grantee: RAMOS ANGELA DAWN Grantee: RAMOS DEREK PAUL | Desc: SABLECHASE Sec: 4 Lot: 35 Block: 3",
-        "RP-2018-368828 | 08/13/2018 | P/A | Grantor: RAMOS-VILLEGAS LUCIANO Grantor: VILLEGAS LUCIANO RAMOS Grantee: ESTRADA VERONICA Grantee: RAMOS ANGELA Grantee: RAMOS LAURA Grantee: RAMOS REBECCA M | Comment: SEE INSTRUMENT",
-        "RP-2018-186932 | 05/01/2018 | W/D | Grantor: FT RESOURCES LLC Grantee: RAMOS ANGELA D Grantee: RAMOS DEREK P | Desc: GRANTWOODS SUBDIVISION Lot: 25",
-        "RP-2018-10900 | 01/08/2018 | LIEN | Grantor: ATTORNEY GENERAL OFFICE Grantor: MESA OVIDIO MATIAS Grantee: RAMOS ANGELA MESA | Comment: SEE INSTRUMENT",
-        "RP-2017-468884 | 10/25/2017 | P/A | Grantor: VILLEGAS LUCIANO RAMOS Grantee: ESTRADA VERONICA Grantee: RAMOS ANGELA Grantee: RAMOS LAURA Grantee: RAMOS REBECCA M | Comment: SEE INSTRUMENT",
-        "RP-2016-556655 | 12/13/2016 | W/D | Grantor: EDWARDS ELAINE A TRE Grantor: LOIS E ANDERSON TRUST Grantee: RAMOS ANGELINA GARCIA | Desc: HARBOR HOMESITE Lot: 10-11 Block: 14",
-        "RP-2016-364970 | 08/17/2016 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: WR STARKEY MORTGAGE L L P Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2016-29717 | 01/25/2016 | P/A | Grantor: CAQUIAS LAURA Grantee: RAMOS ANGEL LUIS CAQUIAS | Desc: ATASCOCITA FOREST Sec: 20 Lot: 4 Block: 1",
-        "RP-2016-235008 | 06/02/2016 | NOTICE | Grantor: BERNAL ALICIA Grantor: RAMOS ANGELA DENISE Grantee: BERNAL ALICIA Grantee: RAMOS ANGELA DENISE | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4 Related Docs",
-        "RP-2016-235007 | 06/02/2016 | NOTICE | Grantor: BERNAL ALICIA Grantor: RAMOS ANGELA DENISE Grantee: BERNAL ALICIA Grantee: RAMOS ANGELA DENISE | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4",
-        "RP-2016-235005 | 06/02/2016 | W/D | Grantor: BERNAL ALICIA F Grantee: RAMOS ANGELA DENISE | Desc: LOUETIA GLEN Sec: 1 Lot: 2 Block: 4",
-        "RP-2016-231245 | 06/01/2016 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: QUICKEN LOANS INC Grantee: RAMOS AMANDA ANN Grantee: RAMOS ANGELO | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2016-213734 | 05/20/2016 | W/D | Grantor: CEDENO YOSELA Grantee: RAMOS ANGELICA SIORDIA Grantee: RAMOS JUAN MANUEL | Desc: SUGARBERRY PLACE Lot: 8 Block: 14",
-        "RP-2016-174323 | 04/27/2016 | REL | Grantor: CRESTMARK MORTGAGE COMPANY LTD Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: RAMOS ANGELA DENISE Grantee: SANCHEZ JUAN CARLOS | Comment: SEE INSTRUMENT Related Docs"
+        "20130532311 | 10/17/2013 | W/D | Grantor: CORTEZ VINCENT Grantee: RAMOS LOUIS | Desc: SMITH AND GIBBONS Block: 17 Comment: SEE INSTRUMENT",
+        "J115394 | 08/30/1983 | W/D | Grantor: WARD HENRY L JR ETAL Grantor: WARD MARY FRANCES ETAL Grantee: CORTEZ CATALINA | Desc: SMITH & GIBBONS Lot: 14 Block: 17"
       ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RAMOS ANGEL')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen. Nota: 20130532311 (Cortez Vincent->Ramos Louis, 10/17/2013) esta indexada solo con 'Block 17' sin lote: se asume que cubre lotes 13-14 pero NO esta confirmado. HCAD fecha 2019 deed 08/30/2019 vs indice 09/13/2019."
     },
     "rp_hits_grantor": {
       "value": [
-        "RP-2026-95630 | 03/13/2026 | NOTICE | Grantor: RAMOS AMANDA ANN Grantor: RAMOS ANGELO Grantor: RODRIGUEZ SALLY Grantor: ZAPATA ADAM Grantee: RAMOS AMANDA ANN Grantee: RAMOS ANGELO Grantee: RODRIGUEZ SALLY Grantee: ZAPATA ADAM | Desc: MEADOWGREEN Sec: 1 Lot: 14 Block: 1 Related Docs",
-        "RP-2026-93218 | 03/12/2026 | W/D | Grantor: RAMOS AMANDA ANN Grantor: RAMOS ANGELO Grantee: RODRIGUEZ SALLY Grantee: ZAPATA ADAM | Desc: MEADOWGREEN Sec: 1 Lot: 14 Block: 1",
-        "RP-2026-359384 | 09/02/2026 | W/D | Grantor: RAMOS ANGEL STARR Grantor: RODRIGUEZ MARISSA EILEEN Grantee: RAMOS TRISHA STARR | Desc: DEEPWATER Lot: 284-285",
-        "RP-2025-53539 | 02/14/2025 | D/T | Grantor: RAMOS ANGELICA Grantor: RAMOS CESAR VASQUEZ Grantee: GUARANTEED RATE AFFINITY LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: HAWTHORNE PLACE Sec: 9 Lot: 1131 Block: 60",
-        "RP-2025-267607 | 07/10/2025 | REL | Grantor: RAMOS ANGELICA Grantee: RODRIGUEZ RODOLFO | Comment: SEE INSTRUMENT",
-        "RP-2025-267606 | 07/10/2025 | REL | Grantor: RAMOS ANGELICA Grantee: RODRIGUEZ RODOLFO | Comment: SEE INSTRUMENT",
-        "RP-2024-400856 | 10/29/2024 | W/D | Grantor: RAMOS ANGELICA CANTU Grantor: RAMOS HIPOLITO SALAZAR Grantee: RAMOS HIPOLITO JR | Desc: CROYDEN GARDENS Lot: 19 Block: 16",
-        "RP-2024-390706 | 10/22/2024 | P/A | Grantor: RAMOS ANGELICA CANTU Grantee: BENAVIDES NELLIE Grantee: RAMOS HIPOLITO JR | Desc: CROYDEN GARDENS Lot: 19 Block: 16",
-        "RP-2024-328526 | 09/06/2024 | W/D | Grantor: RAMOS ANGELA DENISE Grantee: KAMAL MOHAMMAD RASHID | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4",
-        "RP-2024-183935 | 05/21/2024 | W/D | Grantor: RAMOS ANGEL ADOLFO SAGASTUME Grantor: TROCHEZ YENY JAQUELIN RAMOS Grantee: SAGAS INVESTMENT PROPERTIES LLC | Desc: SUN VALLEY Sec: 4 Lot: 14 Block: 24",
-        "RP-2023-99001 | 03/22/2023 | NOTICE | Grantor: MARADIAGA MARTHA IRIS DISCUA Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: MARADIAGA MARTHA IRIS DISCUA Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4",
-        "RP-2023-99000 | 03/22/2023 | NOTICE | Grantor: MARADIAGA MARTHA IRIS DISCUA Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: MARADIAGA MARTHA IRIS DISCUA Grantee: RAMOS ANGELA M Grantee: RAMOS SAUL M | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4 Related Docs",
-        "RP-2023-98998 | 03/22/2023 | W/D | Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: MARADIAGA MARTHA IRIS DISCUA | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4",
-        "RP-2023-82593 | 03/09/2023 | P/A | Grantor: RAMOS ANGELICA REYES Grantee: OCHOA RAYMUNDO CHAVES | Desc: EASTPOINT Sec: 1 Lot: 91",
-        "RP-2023-455201 | 12/04/2023 | W/D | Grantor: RAMOS ANGELINA MARIE Grantor: RAMOS MANUEL JR Grantor: VALDEZ JULIA WALLESCA Grantee: VAID AMANDA | Desc: WESTFIELD ESTATES Sec: 2B Lot: 826 Block: 25",
-        "RP-2023-305222 | 08/11/2023 | DEED | Grantor: RAMOS ANGELICA CANTU Grantee: RAMOS ANGELICA CANTU Grantee: RAMOS HIPOLITO SALAZAR | Desc: CROYDEN GARDENS Lot: 19 Block: 16",
-        "RP-2023-303204 | 08/10/2023 | DEED | Grantor: RAMOS ANGELICA CANTU Grantor: RAMOS HIPOLITO SALAZAR Grantee: RAMOS ROBERTO | Desc: CROYDEN GARDENS Lot: 19 Block: 16",
-        "RP-2023-259218 | 07/11/2023 | NOTICE | Grantor: CASTANEDA AARON Grantor: CASTANEDA ELIZABETH Grantor: RAMOS ANGELICA MARIA CARDONA Grantor: RAMOS JOSE J Grantee: CASTANEDA AARON Grantee: CASTANEDA ELIZABETH Grantee: RAMOS ANGELICA MARIA CARDONA Grantee: RAMOS JOSE J | Desc: RETREAT AT CHAMPIONS LANDING Sec: 4 Lot: 9 Block: 2",
-        "RP-2023-259217 | 07/11/2023 | D/T | Grantor: RAMOS ANGELICA MARIA CARDONA Grantor: RAMOS JOSE J Grantee: ENVOY MORTGAGE LTD Grantee: TEXAS STATE AFFORDABLE HOUSING CORPORATION Trustee: LONG DAVID | Desc: RETREAT AT CHAMPIONS LANDING Sec: 4 Lot: 9 Block: 2 Related Docs",
-        "RP-2023-259216 | 07/11/2023 | D/T | Grantor: RAMOS ANGELICA MARIA CARDONA Grantor: RAMOS JOSE J Grantee: ENVOY MORTGAGE LTD Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: MAURITZEN BRAD | Desc: RETREAT AT CHAMPIONS LANDING Sec: 4 Lot: 9 Block: 2",
-        "RP-2023-221597 | 06/15/2023 | W/D | Grantor: RAMOS ANGELICA A Grantor: RAMOS FRANCISCO ANTONIO Grantee: DE LEON MIRNA BERENICE | Desc: RANCHO VERDE Sec: 3 Lot: 23 Block: 2",
-        "RP-2022-523120 | 10/25/2022 | FI STM | Grantor: RAMOS ANGELA Grantee: SOLAR MOSAIC LLC | Desc: BAUER LANDING Sec: 2 Lot: 5 Block: 6",
-        "RP-2022-447239 | 09/02/2022 | FI STM | Grantor: RAMOS ANGELICA Grantee: SOLAR MOSAIC LLC | Desc: WESTVIEW LANDING Sec: 4 Lot: 22 Block: 3",
-        "RP-2022-429028 | 08/23/2022 | NOTICE | Grantor: LOPEZ SALVADOR MUNOZ Grantor: RAMOS ANGELA M Grantor: RAMOS VICTOR M Grantee: LOPEZ SALVADOR MUNOZ Grantee: RAMOS ANGELA M Grantee: RAMOS VICTOR M | Desc: WEST OREM PLACE Sec: 2 Lot: 26 Block: 1 Related Docs",
-        "RP-2022-429027 | 08/23/2022 | W/D | Grantor: RAMOS ANGELA M Grantor: RAMOS VICTOR M Grantee: LOPEZ SALVADOR MUNOZ | Desc: WEST OREM PLACE Sec: 2 Lot: 26 Block: 1",
-        "RP-2022-396172 | 08/02/2022 | MODIF | Grantor: RAMOS ANGELICA SIORDIA Grantor: RAMOS JUAN MANUEL Grantee: FIRST COMMUNITY CREDIT UNION Grantee: FIRST COMMUNITY CREDIT UNION OF HOUSTON | Desc: SUGARBERRY PLACE PHASE 2 Lot: 8 Block: 14 Related Docs",
-        "RP-2022-232545 | 05/03/2022 | W/D | Grantor: RAMOS AMANDA Grantor: RAMOS ANGEL Grantee: GOLD COAST EQUITY LLC | Desc: PARK VIEW MANOR Lot: 25 Block: 2",
-        "RP-2022-222523 | 04/28/2022 | LIEN | Grantor: ATTORNEY GENERAL OF TEXAS Grantor: RAMOS ANGELICA Grantee: RODRIGUEZ RODOLFO | Comment: SEE INSTRUMENT",
-        "RP-2022-214947 | 04/25/2022 | MODIF | Grantor: RAMOS ANGELA D Grantor: RAMOS DEREK P Grantee: CHEVRON FEDERAL CREDIT UNION | Desc: GRANTWOODS SUBDIVISION Lot: 25 Related Docs",
-        "RP-2021-721701 | 12/17/2021 | D/T | Grantor: RAMOS ANGELICA Grantor: RAMOS SAMAEL Grantor: RAMOS-ZALDANA SAMAEL A Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: QUICKEN LOANS LLC Grantee: ROCKET MORTGAGE LLC Trustee: KENDALL GERRI L | Desc: COLLEGE PARK Sec: 4 Lot: 21 Block: 6 Related Docs",
-        "RP-2020-590053 | 12/02/2020 | MODIF | Grantor: RAMOS ANGELA DENISE Grantor: SANCHEZ JUAN CARLOS Grantee: FIRST AMERICAN TITLE INSURANCE COMPANY Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: QUICKEN LOANS INC Grantee: QUICKEN LOANS LLC | Desc: CAMP MIRROR LAKE SUBDIVISION Sec: 1 Lot: 55 Block: 1",
-        "RP-2020-466341 | 10/01/2020 | D/T | Grantor: RAMOS ANGELA DENISE Grantor: SANCHEZ JUAN CARLOS Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: MR COOPER Grantee: NATIONSTAR MORTGAGE LLC Trustee: BAXTER & SCHWARTZ P C | Desc: LOUETIA GLEN Sec: 1 Lot: 2 Block: 4 Related Docs",
-        "RP-2020-410610 | 09/02/2020 | NOTICE | Grantor: BANDERA JAVIER SILLERO Grantor: MENCHACA ANGELINA G Grantor: RAMOS ANGELINA MENCHACA Grantor: RAMOS HECTOR Grantee: BANDERA JAVIER SILLERO Grantee: MENCHACA ANGELINA G Grantee: RAMOS ANGELINA MENCHACA Grantee: RAMOS HECTOR | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2",
-        "RP-2020-410609 | 09/02/2020 | NOTICE | Grantor: BANDERA JAVIER SILLERO Grantor: MENCHACA ANGELINA G Grantor: RAMOS ANGELINA MENCHACA Grantor: RAMOS HECTOR Grantee: BANDERA JAVIER SILLERO Grantee: MENCHACA ANGELINA G Grantee: RAMOS ANGELINA MENCHACA Grantee: RAMOS HECTOR | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2 Related Docs",
-        "RP-2020-410607 | 09/02/2020 | W/D | Grantor: MENCHACA ANGELA G Grantor: RAMOS ANGELINA MENCHACA Grantor: RAMOS HECTOR Grantee: BANDERA JAVIER SILLERO | Desc: WESTMINSTER VILLAGE Sec: 1 Lot: 28 Block: 2",
-        "RP-2019-79889 | 02/28/2019 | NOTICE | Grantor: RAMOS ANGEL ADOLFO SAGASTUME Grantor: TROCHEZ YENY JAQUELIN RAMOS Grantor: VODICKA MARCIA Grantor: VODICKA MARCIA J Grantee: RAMOS ANGEL ADOLFO SAGASTUME Grantee: TROCHEZ YENY JAQUELIN RAMOS Grantee: VODICKA MARCIA Grantee: VODICKA MARCIA J | Desc: SUN VALLEY Sec: 4 Lot: 14 Block: 24",
-        "RP-2019-381944 | 08/29/2019 | D/T | Grantor: RAMOS ANGELICA A Grantor: RAMOS FRANCISCO ANTONIO Grantee: LAKEVIEW LOAN SERVICING LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK THOMAS E JR | Desc: RANCHO VERDE Sec: 3 Lot: 23 Block: 2 Related Docs",
-        "RP-2019-170882 | 04/26/2019 | AFFT | Grantor: RAMOS ANGELITA M Grantor: RAMOS JOSE Grantee: ACOSTA MARTIN R EST | Desc: ENGLEWOOD ACRES Lot: 16-17 Block: 3",
-        "RP-2018-368910 | 08/13/2018 | AFFT | Grantor: RAMOS ANGELA DAWN Grantee: SEE INSTRUMENT | Desc: SABLECHASE Sec: 4 Lot: 35 Block: 3",
-        "RP-2018-368909 | 08/13/2018 | NOTICE | Grantor: MAYLONE CHESTER Grantor: RAMOS ANGELA DAWN Grantor: RAMOS DEREK PAUL Grantee: MAYLONE CHESTER Grantee: RAMOS ANGELA DAWN Grantee: RAMOS DEREK PAUL | Desc: SABLECHASE Sec: 4 Lot: 35 Block: 3",
-        "RP-2018-368907 | 08/13/2018 | W/D | Grantor: RAMOS ANGELA DAWN Grantor: RAMOS DEREK PAUL Grantee: MAYLONE CHESTER | Desc: SABLECHASE Sec: 4 Lot: 35 Block: 3",
-        "RP-2018-186933 | 05/01/2018 | D/T | Grantor: RAMOS ANGELA D Grantor: RAMOS DEREK P Grantee: CHEVRON FEDERAL CREDIT UNION Trustee: RANEY STEVE | Desc: GRANTWOODS SUBDIVISION Lot: 25 Related Docs",
-        "RP-2016-365805 | 08/17/2016 | D/T | Grantor: RAMOS ANGELA M Grantor: RAMOS SAUL M Grantee: DITECH FINANCIAL LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK THOMAS E JR | Desc: EAGLE LANDING Sec: 1 Lot: 3 Block: 4 Related Docs",
-        "RP-2016-235008 | 06/02/2016 | NOTICE | Grantor: BERNAL ALICIA Grantor: RAMOS ANGELA DENISE Grantee: BERNAL ALICIA Grantee: RAMOS ANGELA DENISE | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4 Related Docs",
-        "RP-2016-235007 | 06/02/2016 | NOTICE | Grantor: BERNAL ALICIA Grantor: RAMOS ANGELA DENISE Grantee: BERNAL ALICIA Grantee: RAMOS ANGELA DENISE | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4",
-        "RP-2016-235006 | 06/02/2016 | D/T | Grantor: RAMOS ANGELA DENISE Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: NATIONS RELIABLE LENDING LLC Trustee: GHEBREMICHAEL MEWAEL | Desc: LOUETTA GLEN Sec: 1 Lot: 2 Block: 4 Related Docs",
-        "RP-2016-213735 | 05/20/2016 | D/T | Grantor: RAMOS ANGELICA SIORDIA Grantor: RAMOS JUAN MANUEL Grantee: FIRST COMMUNITY CREDIT UNION OF HOUSTON Trustee: MANN CALVIN C JR | Desc: SUGARBERRY PLACE PHASE 2 Lot: 8 Block: 14",
-        "RP-2016-188359 | 05/04/2016 | D/T | Grantor: RAMOS AMANDA ANN Grantor: RAMOS ANGELO Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: QUICKEN LOANS INC Trustee: TITLE SOURCE INC | Desc: MEADOW GREEN Sec: 1 Lot: 14 Block: 1 Related Docs",
-        "RP-2016-161230 | 04/19/2016 | D/T | Grantor: RAMOS ANGELA DENISE Grantor: SANCHEZ JUAN CARLOS Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: QUICKEN LOANS INC Trustee: TITLE SOURCE INC | Desc: CAMP MIRROW LAKE SUBDIVISION Sec: 1 Lot: 55 Block: 1 Related Docs"
+        "RP-2025-336095 | 08/26/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: RAMOS ANGEL | Desc: SMITH & GIBBONS Lot: 14 Block: 17"
       ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RAMOS ANGEL')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {
-        "NOTICE": 22,
-        "REL": 22,
-        "AFFT": 5,
-        "W/D": 23,
-        "DEED": 5,
-        "LIEN": 4,
-        "A/J": 2,
-        "MEMO": 1,
-        "P/A": 5,
-        "D/T": 12,
-        "FI STM": 2,
-        "MODIF": 3
-      },
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RAMOS ANGEL')",
-      "retrieved_at": "2026-12-15"
+      "note": "LIEN de la Ciudad con descripcion exacta Lot 14 Block 17 y deudor RAMOS ANGEL (coincide nombre+descripcion). RP-2025-336094 es el mismo lien sobre el Lote 13 (otro predio, tambien de Angel Ramos)."
     },
     "rp_summary": {
-      "value": "57 instruments as grantee, 49 as grantor (index, name 'RAMOS ANGEL')",
+      "value": "Cadena: 08/30/1983 W/D Ward->CORTEZ CATALINA (J115394); 10/17/2013 W/D Cortez Vincent->RAMOS LOUIS (20130532311, indexada solo Block 17); 09/13/2019 W/D RP-2019-406924 RAMOS LOUIS->RAMOS ANGEL (Lot 14 Blk 17; el mismo dia RP-2019-406925 por Lote 13). 08/26/2025 LIEN City of Houston RP-2025-336095 contra RAMOS ANGEL sobre Lot 14 (sin liberacion vista). Eslabon 1983 Catalina Cortez -> Vincent Cortez no visto. Sin D/T ni HOA.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RAMOS ANGEL')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "RP-2019-406924",
+        "fecha_indice": "09/13/2019",
+        "tipo": "W/D",
+        "grantor": "RAMOS LOUIS",
+        "grantee": "RAMOS ANGEL",
+        "descripcion": "SMITH AND GIBBONS ADDITION Lot 14 Block 17",
+        "hcad_deed": "2019-RP-2019-406924 (HCAD 08/30/2019)",
+        "cadena_previa": "20130532311 10/17/2013 Cortez Vincent -> Ramos Louis (sin lote en indice); J115394 08/30/1983 Ward -> Cortez Catalina"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15",
+      "note": "Coincide con HCAD (RAMOS ANGEL). Hueco 1983->2013 (Catalina Cortez a Vincent Cortez: posible herencia/sin escritura en indice)."
+    },
+    "mortgages": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15",
+      "note": "Ningun D/T/MTG con descripcion del lote 14 (0 filas). Las REL de MERS/LoanDepot a 'RAMOS ANGEL R/RAMOS MARIA I' (RP-2026-93766) son otra persona/predio: no atribuidas."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor 'RAMOS ANGEL', 200 filas truncadas)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin lien federal con descripcion del lote. Por nombre aparece T/L IRS N691179 (05/29/1992, RAMOS ANGEL ETAL / RAMOS D DOLORES ANN): anterior a la adquisicion del dueno (2019) y a la de Louis (2013), >34 anos, identidad no confirmada: no atribuido. Busqueda de nombre comun truncada a 200 => inferred."
+    },
+    "liens_city_county": {
+      "value": [
+        {
+          "lien": "RP-2025-336095 | 08/26/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: RAMOS ANGEL | Desc: SMITH & GIBBONS Lot: 14 Block: 17",
+          "fecha": "08/26/2025",
+          "acreedor": "CITY OF HOUSTON",
+          "deudor_como_escrito": "RAMOS ANGEL",
+          "liberacion_vista": "no",
+          "edad": "~16 meses al 2026-12-15",
+          "monto": "no visible en indice (imagen)"
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15",
+      "note": "Probable lien de limpieza/demolicion/mantenimiento de la Ciudad (tipo de lien visible, causa no leida). Si fue adjudicado/ejecutado la Ciudad puede cobrar; si la Ciudad NO fue parte del juicio fiscal, el lien puede sobrevivir a la venta (attorney review). Leer imagen para monto y base legal."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin HOA, L/P ni lien de mecanico con descripcion del lote. A/J 2009-2010 contra 'RAMOS ANGEL ETAL / RAMOS PAINTING CONTRACTOR(S)' (20090199618, 20100061540, 20100431163): identidad no confirmada; caducan a los 10 anos (2019-2020) salvo renovacion."
+    },
+    "child_support_liens": {
+      "value": "Sin hallazgos en indice con descripcion del lote",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15"
+    },
+    "restrictions": {
+      "value": "No encontradas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15"
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase C1 (baldio), 0 sf construidos",
+      "status": "inferred",
+      "source": "HCAD real_acct (intake) ; TDHCA mhweb no consultado",
+      "retrieved_at": "2026-12-15"
+    },
+    "owner_deceased_heirs": {
+      "value": {
+        "alerta": "RP-2026-359382 | 09/02/2026 | AFFT | Grantee: RAMOS ANGEL JR EST ...",
+        "nota": "Affidavit of heirship indexado el 09/02/2026 a nombre de 'RAMOS ANGEL JR EST' (sin descripcion legal). El dueno es 'RAMOS ANGEL' (posible Sr./Jr.). Puede ser homonimo; NO atribuido, pero si es el dueno, hay propietario fallecido y herederos no demandados."
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee 'RAMOS ANGEL')",
+      "retrieved_at": "2026-12-15",
+      "note": "Requiere lectura de imagen para ver si el affidavit se refiere a este lote/persona."
+    },
+    "title_summary": {
+      "value": "Titulo de registro: RAMOS ANGEL por W/D RP-2019-406924 (2019, de Ramos Louis); coincide con HCAD. Sin hipotecas/HOA/L-P. Gravamen que puede sobrevivir: LIEN de City of Houston RP-2025-336095 (08/26/2025) sobre el lote. Posible dueno fallecido (affidavit heirship RP-2026-359382 'RAMOS ANGEL JR EST', identidad sin confirmar). Todo indice, inferred.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RAMOS ANGEL', 'RAMOS LOUIS'; descripcion SMITH & GIBBONS / SMITH AND GIBBONS / SMITH / SMITH & G Lot 14 Blk 17; FileNo 20130532311)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {

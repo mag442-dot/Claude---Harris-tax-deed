@@ -356,35 +356,152 @@
       "agent": "legal",
       "item": "Buscar bancarrota de JONES CHRIS (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de REL 20140191890 (liberacion D/T Knowles) y confirmar identidad JONES CHRIS = JONES CHRISTOPHER A y de los T/L del IRS",
+      "why": "el indice no trae direccion; imagenes no leidas"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "20120023882 | 01/18/2012 | W/D | Grantor: KNOWLES LANGSTON G Grantee: JONES CHRIS | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+        "Y964204 | 12/14/2005 | W/D | Grantor: MILES JAMES E ETAL Grantor: WILLIAMS HAROLD R ETAL Grantee: KNOWLES LANGSTON G | Desc: HIGHLAND HEIGHTS A Sec: 6 Lot: 29 Block: 43",
+        "Y964205 | 12/14/2005 | NOTICE | Grantor: KNOWLES LANGSTON ETAL Grantor: MILES JAMES E ETAL Grantor: WILLIAMS HAROLD R ETAL Grantee: KNOWLES LANGSTON ETAL Grantee: MILES JAMES E ETAL Grantee: WILLIAMS HAROLD R ETAL | Desc: HIGHLAND HEIGHTS A Sec: 6 Lot: 29 Block: 43",
+        "D015758 | 11/12/1969 | W/D 7819 155 | Grantor: JETSON TESSIE B W EST Grantee: WILLIAMS HAROLD R | Desc: HIGHLAND HTS ANX 6 Lot: 29 Block: 43 Misc: PT/LT",
+        "D015755 | 11/12/1969 | DEED 7819 151 | Grantor: BALL MELVIN ETAL Grantor: WILLIAMS HAROLD R TRE ETAL Grantee: JETSON TESSIE B W EST | Desc: HIGHLAND HTS ANX 6 Lot: 29 Block: 43",
+        "B987081 | 11/06/1964 | W/D 5718 194 | Grantor: JETSON TESSIE B Grantee: BALL MELVIN | Desc: HIGHLAND HTS ANX Sec: 6 Lot: 29 Block: 43",
+        "B523161 | 06/22/1962 | QCD 4774 465 | Grantor: WRIGHT LAND CO Grantee: JETSON TASSIE B | Desc: HIGHLAND HTS ANX Sec: 6 Lot: 29 Block: 43"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JONES CHRIS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen. Busqueda por 'Lot 29' (el indice usa Lot aunque HCAD diga TR 29); con Tract/Sec dio 0."
     },
     "rp_hits_grantor": {
-      "value": [],
+      "value": [
+        "20120023883 | 01/18/2012 | D/T | Grantor: JONES CHRIS Grantee: KNOWLES LANGSTON G Trustee: HILL JEREL J | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+        "20140191890 | 05/07/2014 | REL | Grantor: KNOWLES LANGSTON G Grantee: JONES CHRIS | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+        "K559478 | 05/30/1986 | LIEN | Grantor: CITY OF HO Grantee: NO NAME SHOWN | Desc: HIGHLAND HTS ANX 6 Lot: 29 Block: 43",
+        "Z214770 | 04/07/2006 | REL | Grantor: CITY OF HO Grantee: NO NAME SHOWN | Desc: HIGHLAND HEIGHTS A Lot: 29 Block: 43 Comment: SEE INSTRUMENT"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JONES CHRIS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {},
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JONES CHRIS')",
-      "retrieved_at": "2026-12-15"
+      "note": "D/T del dueno a Knowles (seller-finance) y su REL; liens City of Houston K559478 (1986) y REL Z214770 (2006) con 'NO NAME SHOWN'."
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'JONES CHRIS')",
+      "value": "Cadena: 1962 Wright Land Co->Jetson; 1964->Ball; 1969->Williams Harold R; 12/14/2005 Y964204 Miles/Williams->KNOWLES LANGSTON G; 01/18/2012 W/D 20120023882 Knowles->JONES CHRIS. D/T 20120023883 (01/18/2012, Jones->Knowles) con REL 20140191890 (05/07/2014, visto solo en indice).",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JONES CHRIS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "20120023882",
+        "fecha_indice": "01/18/2012",
+        "tipo": "W/D",
+        "grantor": "KNOWLES LANGSTON G",
+        "grantee": "JONES CHRIS",
+        "descripcion": "HIGHLAND HEIGHTS ANNEX NO 6 Lot 29 Block 43",
+        "hcad_deed": "2012-0023882 (HCAD 01/13/2012; indice 01/18/2012); previa 2005-Y964204 (HCAD 12/05/2005; indice 12/14/2005)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15",
+      "note": "Titulo de registro 'JONES CHRIS' coincide con HCAD; nombre abreviado: confirmar que es el mismo que 'JONES CHRISTOPHER A' (misma direccion postal en HCAD de lotes 28 y 29)."
+    },
+    "mortgages": {
+      "value": [
+        {
+          "dt": "20120023883 | 01/18/2012 | D/T | Grantor: JONES CHRIS Grantee: KNOWLES LANGSTON G Trustee: HILL JEREL J | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+          "release": "20140191890 | 05/07/2014 | REL | Grantor: KNOWLES LANGSTON G Grantee: JONES CHRIS | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+          "nota": "D/T seller-finance de JONES CHRIS a KNOWLES LANGSTON G (fiduciario HILL JEREL J); REL el 05/07/2014 (KNOWLES -> JONES CHRIS) visible en indice => liberacion inferida, sin imagen."
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin otros D/T con descripcion del lote 29."
+    },
+    "liens_federal": {
+      "value": [
+        {
+          "filas": [
+            "W238683 | 11/21/2002 | T/L | Grantor: JONES CHRISTOPHER A ETAL Grantor: JONES LUCIA P ETAL Grantee: INTERNAL REVENUE SERV | Comment: SEE INSTRUMENT",
+            "Z378088 | 06/15/2006 | T/L | Grantor: JONES CHRIS A Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+            "20070230642 | 04/17/2007 | T/L | Grantor: JONES CHRISTOPHER A ETAL Grantor: JONES LUCIA P ETAL Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+            "20130053543 | 02/05/2013 | T/L | Grantor: JONES CHRISTOPHER A Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+            "20150468984 | 10/14/2015 | T/L | Grantor: JONES CHRISTOPHER A Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT"
+          ],
+          "estado": [
+            "V099896 | 06/07/2001 | LIEN | Grantor: JONES CHRISTOPHER ALLEN Grantee: STATE OF TX | Comment: SEE INSTRUMENT",
+            "U326799 | 04/11/2000 | LIEN | Grantor: JONES CHRISTOPHER ALLEN Grantee: STATE OF TX | Comment: SEE INSTRUMENT"
+          ],
+          "estado_liberaciones": [
+            "U806458 | 01/02/2001 | REL | Grantor: STATE OF TX Grantee: JONES CHRISTOPHER ALLEN | Comment: SEE INSTRUMENT",
+            "V317658 | 09/24/2001 | REL | Grantor: STATE OF TX Grantee: JONES CHRISTOPHER ALLEN | Comment: SEE INSTRUMENT",
+            "Y831072 | 10/17/2005 | REL | Grantor: STATE OF TX Grantee: JONES CHRISTOPHER ALLEN | Comment: SEE INSTRUMENT"
+          ],
+          "AJ": [
+            "N757411 | 07/09/1992 | A/J | Grantor: TEXAS GUARANTEED STUDENT LC Grantee: JONES CHRISTOPHER A | Comment: SEE INSTRUMENT"
+          ]
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRISTOPHER A', 'JONES CHRIS')",
+      "retrieved_at": "2026-12-15",
+      "note": "IDENTIDAD NO CONFIRMADA: el indice no trae direccion ni descripcion. Hay al menos un homonimo (JONES CHRISTOPHER A con QUINTA T JONES, INWOOD NORTH Sec 6 Lot 47 Blk 7) y co-deudora LUCIA P JONES en 2002/2007. Busquedas por nombre comun se truncan a 200 filas. Edad: T/L 2015-10-14 (~11 anos), 2013-02-05 (~13.8), 2007-04-17 (~19.7), 2006-06-15 (~20.5), 2002-11-21 (~24); ninguna REL del IRS vista; sin refiling visto. Un NFTL civil normalmente prescribe a los 10 anos de la tasacion (prorrogable): no se concluye 'expirado'. Si el deudor es el dueno (y era dueno del lote al registrarse: lote 28 desde 2005, lote 29 desde 2012) el IRS tendria lien y derecho de redencion de 120 dias si no fue notificado/demandado."
+    },
+    "liens_city_county": {
+      "value": [
+        "K559478 | 05/30/1986 | LIEN | Grantor: CITY OF HO Grantee: NO NAME SHOWN | Desc: HIGHLAND HTS ANX 6 Lot: 29 Block: 43",
+        "Z214770 | 04/07/2006 | REL | Grantor: CITY OF HO Grantee: NO NAME SHOWN | Desc: HIGHLAND HEIGHTS A Lot: 29 Block: 43 Comment: SEE INSTRUMENT",
+        "Y964205 | 12/14/2005 | NOTICE | Grantor: KNOWLES LANGSTON ETAL Grantor: MILES JAMES E ETAL Grantor: WILLIAMS HAROLD R ETAL Grantee: KNOWLES LANGSTON ETAL Grantee: MILES JAMES E ETAL Grantee: WILLIAMS HAROLD R ETAL | Desc: HIGHLAND HEIGHTS A Sec: 6 Lot: 29 Block: 43"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15",
+      "note": "LIEN City of Houston 05/30/1986 (K559478) y REL City 04/07/2006 (Z214770, 'NO NAME SHOWN', mismo lote): probable liberacion pero sin imagen. NOTICE Y964205 (12/14/2005, Knowles/Miles/Williams) es aviso de la venta 2005. Sin liens de Ciudad/Condado posteriores a 2012 con descripcion."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin HOA/L-P con descripcion del lote 29."
+    },
+    "child_support_liens": {
+      "value": "Sin hallazgos en indice con descripcion del lote",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15"
+    },
+    "restrictions": {
+      "value": "No encontradas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15"
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase C1 (baldio), 0 sf construidos",
+      "status": "inferred",
+      "source": "HCAD real_acct (intake) ; TDHCA mhweb no consultado",
+      "retrieved_at": "2026-12-15"
+    },
+    "owner_deceased_heirs": {
+      "value": "Sin affidavit of heirship con la descripcion del lote; no confirmado que siga vivo",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15"
+    },
+    "title_summary": {
+      "value": "Titulo de registro: JONES CHRIS por W/D 20120023882 (2012), coincide con HCAD. D/T seller-finance 2012 a Knowles con REL 2014 (indice, inferred). Liens de la Ciudad 1986 con REL 2006 (indice). Riesgo: T/L del IRS contra 'JONES CHRISTOPHER A/CHRIS A' (2002-2015) sin liberacion vista, identidad no confirmada. Todo indice, inferred.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'JONES CHRIS', 'JONES CHRISTOPHER A'; descripcion HIGHLAND HEIGHTS ANNEX NO 6 / HIGHLAND HTS ANX / HIGHLAND H Lot 29 Blk 43; FileNo Y964204, 20120023882)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {

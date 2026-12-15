@@ -378,35 +378,129 @@
       "agent": "reviewer",
       "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
       "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de RP-2021-515581 y RP-2016-539048 (descripcion exacta 'Tr 33C'?, nombre completo del dueno) y confirmar Lot 33 PT = Tr 33C",
+      "why": "el indice no muestra descripcion completa; imagenes no leidas (cuenta/copia del Clerk)"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "RP-2021-515581 | 09/08/2021 | DEED | Grantor: HARRIS COUNTY Grantor: JUAREZ LAURA Grantor: ROSEN ALAN CONST Grantee: RODRIGUEZ JORGE | Desc: ARCHER ACRES Lot: 33",
+        "RP-2016-539048 | 12/01/2016 | DEED | Grantor: CITY OF HOUSTON Grantor: HARRIS COUNTY Grantor: HARRIS COUNTY TRE Grantor: HOUSTON COMMUNITY COLLEGE SYSTEM Grantor: HOUSTON INDEPENDENT SCHOOL DISTRICT Grantor: ROSEN ALAN CONST Grantor: TRISTAN AGAPITO III Grantor: TRISTAN AGAPITO M JR Grantee: JUAREZ LAURA | Desc: ARCHER ACRES Lot: 33 Related Docs",
+        "RP-2016-289715 | 07/05/2016 | DEED | Grantor: BANCTEXAS RICHARDSON NATIONAL ASSOCIATION Grantor: BANK ONE TEXAS NATIONAL ASSOCIATION Grantor: CITY OF HOUSTON Grantor: COMERICA BANK Grantor: HARRIS COUNTY Grantor: HARRIS COUNTY TRE Grantor: HOUSTON COMMUNITY COLLEGE SYSTEM Grantor: HOUSTON INDEPENDENT SCHOOL DISTRICT Grantor: JPMORGAN CHASE BANK Grantor: ROSEN ALAN CONST Grantor: STATE OF TEXAS Grantor: TRISTAN AGAPITO III Grantor: TRISTAN AGAPITO M JR Grantee: CITY OF HOUSTON Grantee: HARRIS COUNTY Grantee: HARRIS COUNTY TRE Grantee: HOUSTON COMMUNITY COLLEGE SYSTEM Grantee: HOUSTON INDEPENDENT SCHOOL DISTRICT | Desc: ARCHER ACRES Lot: 33 Related Docs",
+        "20110484091 | 11/17/2011 | W/D | Grantor: TRISTAN AGAPITO JR Grantee: FLORES ODILIA ETAL Grantee: TRISTAN AGAPITO JR ETAL | Desc: ARCHER ACRES Lot: 33 Comment: SEE INSTRUMENT",
+        "20070509973 | 08/20/2007 | W/D | Grantor: FUENTES BLANCA ETAL Grantor: FUENTES CIRILO ETAL Grantee: TRISTAN AGAPITO | Desc: ARCHER ACRES Lot: 33 Comment: SEE INSTRUMENT",
+        "G219421 | 08/30/1979 | W/D | Grantor: CRABB CLARA F Grantee: FUENTES SERGIO ETAL Grantee: FUENTES TERESA ETAL | Desc: ARCHER ACS Sec: 1 Lot: 33 Misc: PT/LT",
+        "B943642 | 08/21/1964 | W/D 5632 312 | Grantor: RAINS RUTH L ETAL Grantor: RAINS W W ETAL Grantee: CRABB IRA | Desc: ARCHER ACS Sec: 1 Lot: 33 Misc: PT/LT"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RODRIGUEZ JORGE')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen. HCAD describe 'TR 33C ARCHER ACRES SEC 1'; el indice no usa tract 33C: las filas son 'ARCHER ACRES Lot: 33' (con Sec 1 en las antiguas 'ARCHER ACS Sec 1 Lot 33 PT/LT'). No se puede confirmar que Lot 33 PT = Tr 33C (el lote puede estar subdividido en tractos A/B/C). Filas de ARCHER ACRES SECOND SUBDIVISION (20140301767/68, RP-2018-512429), EXTENSION (Lot 33-34 Blk 4) y Sec 3 Lot 133 son otros predios: NO atribuidas."
     },
     "rp_hits_grantor": {
-      "value": [],
+      "value": [
+        "U436312 | 06/08/2000 | D/T | Grantor: SEPULVEDA MARIA G ETAL Grantor: SEPULVEDA TIBURCIO ETAL Grantee: IRWIN MTG CORP Trustee: HERRINGTON MARY K TRE | Desc: ARCHER ACRES Sec: 1 Lot: 33 Comment: SEE INSTRUMENT Related Docs",
+        "U436311 | 06/08/2000 | ASSGN | Grantor: RAINS RUTH L Grantee: IRWIN MTG CORP | Desc: ARCHER ACRES Sec: 1 Lot: 33 Comment: SEE INSTRUMENT",
+        "G219393 | 08/30/1979 | D/T | Grantor: FUENTES SERGIO ETAL Grantor: FUENTES TERESA ETAL Grantee: LOMAS & NETTLETON CO Trustee: HAY JESS TRE | Desc: ARCHER ACS Sec: 1 Lot: 33 Misc: PT/LT Related Docs",
+        "B489511 | 04/18/1962 | D/T 4057 296 | Grantor: MANUEL EDWARD G ETAL Grantor: MANUEL THELMA ETAL Grantee: Grantee: CRABB H A & CO INC Grantee: H A CRABB & CO INC Trustee: CRABB H A TRE | Desc: ARCHER ACRES Lot: 33 Misc: PT/LT"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RODRIGUEZ JORGE')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {},
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RODRIGUEZ JORGE')",
-      "retrieved_at": "2026-12-15"
+      "note": "D/T antiguos sobre 'Sec 1 Lot 33' sin liberacion vista; atribucion a Tr 33C incierta (ver nota)."
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'RODRIGUEZ JORGE')",
+      "value": "Cadena (descripcion ARCHER ACRES Sec 1 Lot 33): 1964 Rains->Crabb Ira (B943642); 1979 Crabb Clara->Fuentes Sergio (G219421) + D/T Lomas & Nettleton (G219393); 2000 Rains Ruth->Sepulveda (U436311) + D/T Irwin Mtg (U436312); 08/20/2007 Fuentes->TRISTAN AGAPITO (20070509973); 2011 Tristan->Flores/Tristan (20110484091); 07/05/2016 DEED de ejecucion fiscal RP-2016-289715 (grantors Tristan, Banctexas/Bank One/Comerica/JPMorgan Chase, Constable Rosen -> taxing units); 12/01/2016 RP-2016-539048 (taxing units/Constable Rosen -> JUAREZ LAURA); 09/08/2021 RP-2021-515581 (Harris County, Juarez Laura, Constable Rosen -> RODRIGUEZ JORGE). Sin D/T ni lien con descripcion despues de 2021.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'RODRIGUEZ JORGE')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "RP-2021-515581",
+        "fecha_indice": "09/08/2021",
+        "tipo": "DEED (escritura de ejecucion fiscal; grantors HARRIS COUNTY, JUAREZ LAURA, ROSEN ALAN CONST)",
+        "grantee": "RODRIGUEZ JORGE",
+        "descripcion": "ARCHER ACRES Lot 33",
+        "hcad_deed": "2021-RP-2021-515581 (HCAD 08/03/2021; indice 09/08/2021)",
+        "previas_HCAD": "2016-00289715 (indice RP-2016-289715, 07/05/2016); 2016-0539048 (indice RP-2016-539048, 12/01/2016)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15",
+      "note": "El dueno adquirio por segunda venta fiscal (2021): el titulo depende de la validez de esos juicios fiscales (citacion a Juarez, etc.). Fechas HCAD difieren del indice (posible fecha de venta vs registro). Nombre completo del dueno no visible ('RODRIGUEZ JORGE')."
+    },
+    "mortgages": {
+      "value": [
+        {
+          "abiertos_sin_liberacion_vista": [
+            "U436312 | 06/08/2000 | D/T | Grantor: SEPULVEDA MARIA G ETAL Grantor: SEPULVEDA TIBURCIO ETAL Grantee: IRWIN MTG CORP Trustee: HERRINGTON MARY K TRE | Desc: ARCHER ACRES Sec: 1 Lot: 33 Comment: SEE INSTRUMENT Related Docs",
+            "G219393 | 08/30/1979 | D/T | Grantor: FUENTES SERGIO ETAL Grantor: FUENTES TERESA ETAL Grantee: LOMAS & NETTLETON CO Trustee: HAY JESS TRE | Desc: ARCHER ACS Sec: 1 Lot: 33 Misc: PT/LT Related Docs",
+            "B489511 | 04/18/1962 | D/T 4057 296 | Grantor: MANUEL EDWARD G ETAL Grantor: MANUEL THELMA ETAL Grantee: Grantee: CRABB H A & CO INC Grantee: H A CRABB & CO INC Trustee: CRABB H A TRE | Desc: ARCHER ACRES Lot: 33 Misc: PT/LT"
+          ],
+          "nota": "D/T 1962 (Manuel->H A Crabb & Co), 1979 (Fuentes->Lomas & Nettleton) y 2000 (Sepulveda->Irwin) sin liberacion vista; las ejecuciones fiscales de 2016 y 2021 nombran como partes a Banctexas/Bank One/Comerica/JPMorgan Chase (acreedores/abstract) => probable extincion, pero sin imagen. Ningun D/T del dueno actual."
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15",
+      "note": "Los D/T antiguos (>26 anos) estan prescritos en la practica pero eso es conclusion legal: attorney review. Ningun D/T de RODRIGUEZ JORGE sobre esta descripcion."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE', 200 filas truncadas)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin lien federal con descripcion del lote. IDENTIDAD NO CONFIRMADA para filas por nombre: T/L IRS Y268374/Y268375 (02/18/2005, 'RODRIGUEZ JORGE A'), Z138627 (03/08/2006, 'JORGE PEREIRA'), LIEN DOJ X984667 (10/12/2004, 'JORGE OTONIEL', multa/restitucion): son nombres con segundo nombre distinto, no atribuidos. Un lien de restitucion penal (18 USC 3613) puede seguir activo 20 anos: si el dueno fuera Jorge Otoniel Rodriguez habria que revisarlo. Busqueda truncada a 200 => inferred."
+    },
+    "liens_city_county": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin liens de Ciudad/Condado con descripcion del lote (los LIEN de City of Baytown y HOA Birnam Woods son de otras personas/predios). Impuestos 2021+ no cubiertos aqui."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin HOA/L-P con descripcion de Lot 33 Sec 1. (L/P RP-2025-203134 y RESCND RP-2025-355808 son de Sec 3 Lot 133 Blk J, otro predio con actividad fiscal similar: no atribuido.)"
+    },
+    "child_support_liens": {
+      "value": "Sin hallazgos en indice con descripcion del lote",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15"
+    },
+    "restrictions": {
+      "value": "No encontradas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15"
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase C1 (baldio), 0 sf construidos",
+      "status": "inferred",
+      "source": "HCAD real_acct (intake) ; TDHCA mhweb no consultado",
+      "retrieved_at": "2026-12-15"
+    },
+    "owner_deceased_heirs": {
+      "value": "Sin affidavit of heirship con la descripcion del lote; no confirmado que siga vivo",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15"
+    },
+    "title_summary": {
+      "value": "Titulo de registro: RODRIGUEZ JORGE por escritura fiscal RP-2021-515581 (2021), tras otra venta fiscal en 2016 (Juarez Laura). Cadena antes de 2016: Tristan Agapito (2007/2011). Atribucion de 'Lot 33' del indice a 'Tr 33C' de HCAD no confirmada (posible subdivision del lote). D/T antiguos sin liberacion vista (1962, 1979, 2000). Sin liens atribuibles ni HOA. Riesgo: validez de los juicios fiscales encadenados (revisar con legal). Todo indice, inferred.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'RODRIGUEZ JORGE' con filtro ARCHER y sin filtro; descripcion ARCHER ACRES / ARCHER ACS / ARCHER Lot 33, Sec 1, Tract 33, 33C; FileNo RP-2021-515581)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {

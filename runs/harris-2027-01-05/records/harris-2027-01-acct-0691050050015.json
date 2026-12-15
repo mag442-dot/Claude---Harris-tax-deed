@@ -341,43 +341,145 @@
       "agent": "legal",
       "item": "Buscar bancarrota de WONDERLAND INC LLC (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagenes en cclerk: RP-2024-84217 (co-adquirente WONDERLAND PRIVATE SCHOOL LLC), RP-2022-590224/590231 (RELs IRS) y V831907/V744309 (orden/aviso Ciudad 2002)",
+      "why": "el indice no muestra el contenido; imagenes no leidas (cuenta/copia del Clerk)"
     }
   ],
   "title": {
     "rp_hits_grantee": {
       "value": [
         "RP-2024-84217 | 03/11/2024 | CORREC | Grantor: WONDERFAND EDUCATIONAL ESTATE ASSOCIATION Grantee: WONDERLAND INC LLC Grantee: WONDERLAND PRIVATE SCHOOL LLC | Desc: SOUTHERN VILLAGE Sec: 1 Lot: 15 Block: 5 Related Docs",
-        "RP-2024-84216 | 03/11/2024 | CORREC | Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: WONDERLAND INC LLC Grantee: WONDERLAND PRIVATE SCHOOL LLC | Desc: MOORE L Abstract: 51 Tract: 2J Related Docs",
-        "RP-2022-475680 | 09/22/2022 | W/D | Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: WONDERLAND INC LLC | Desc: MOORE L Abstract: 51 Tract: 2J Related Docs",
-        "RP-2022-475679 | 09/22/2022 | W/D | Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: WONDERLAND INC LLC | Desc: SOUTHERN VILLAGE Sec: 1 Lot: 15 Block: 5 Related Docs"
+        "RP-2022-475679 | 09/22/2022 | W/D | Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: WONDERLAND INC LLC | Desc: SOUTHERN VILLAGE Sec: 1 Lot: 15 Block: 5 Related Docs",
+        "M117841 | 04/12/1989 | W/D | Grantor: MAYES BEATRICE G ETAL Grantor: MAYES THOMAS ETAL Grantee: WONDERLAND EEA | Desc: SOUTHERN VIL Lot: 15 Block: 5",
+        "C584990 | 10/06/1967 | W/D 6943 583 | Grantor: RILEY JOHN C ETAL Grantor: RILEY PAULINE W ETAL Grantee: MAYES BEATRICE ETAL Grantee: MAYES THOMAS ETAL | Desc: SOUTHERN VIL Lot: 15 Block: 5"
       ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WONDERLAND INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen. Solo filas con descripcion legal Lote 15 Bloque 5 Southern Village Sec 1 (incluye abreviatura antigua 'SOUTHERN VIL'). Las filas 2022-475680 y 2024-84216 son otro predio (MOORE L Abstract 51 Tract 2J) y NO se atribuyen."
     },
     "rp_hits_grantor": {
-      "value": [],
+      "value": [
+        "V744309 | 04/22/2002 | NOTICE | Grantor: CITY OF HO Grantee: WONDERLAND EDUCATIONAL EA | Desc: SOUTHERN VIL Sec: 1 Lot: 15 Block: 5",
+        "V831907 | 05/30/2002 | ORDER | Grantor: CITY OF HO TX Grantee: WONDERLAND EDUCATNL EST A | Desc: SOUTHERN VIL Sec: 1 Lot: 15 Block: 5",
+        "RP-2022-405996 | 08/08/2022 | T/L | Grantor: BEATRICE MAYES INSTITUTE Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "RP-2021-657331 | 11/15/2021 | T/L | Grantor: BEATRICE MAYES INSTITUTE Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-590224 | 12/16/2022 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: BEATRICE MAYES INSTITUTE Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-590231 | 12/16/2022 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION BEATRICE MAYES INSTITUTE | Comment: SEE INSTRUMENT",
+        "RP-2021-644252 | 11/08/2021 | A/J | Grantor: GREATER SOUTHEAST MANAGEMENT DISTRICT Grantor: HARRIS COUNTY Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-456156 | 09/09/2022 | REL | Grantor: EAST R GREGORY Grantor: GREATER SOUTHEAST MANAGEMENT DISTRICT Grantor: PERDUE BRANDON FIELDER COLLINS & MOTT LLP Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION | Comment: SEE INSTRUMENT Related Docs",
+        "Z522090 | 08/11/2006 | T/L | Grantor: WONDERLAND EDUCATNL ESTATE Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "20140272710 | 06/24/2014 | T/L | Grantor: BEATRICE MAYES INSTITUTE ETAL Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION ETAL Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "20140354365 | 08/11/2014 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: BEATRICE MAYES INSTITUTE ETAL Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION ETAL | Comment: SEE INSTRUMENT"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WONDERLAND INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-    },
-    "rp_type_counts": {
-      "value": {
-        "CORREC": 2,
-        "W/D": 2
-      },
-      "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WONDERLAND INC')",
-      "retrieved_at": "2026-12-15"
+      "note": "Contexto de gravamenes: V744309/V831907 llevan la descripcion del lote (deudor WONDERLAND EDUCATIONAL ESTATE ASSOCIATION, dueno anterior); los demas (IRS/A-J/liberaciones) son por NOMBRE del dueno anterior sin descripcion legal: no confirmado que atan este lote. Contra 'WONDERLAND INC LLC' (dueno actual) como deudor: 0 filas."
     },
     "rp_summary": {
-      "value": "4 instruments as grantee, 0 as grantor (index, name 'WONDERLAND INC')",
+      "value": "Cadena por descripcion: 1967 Riley->Mayes (C584990); 1989 Mayes->WONDERLAND EEA (M117841); 09/22/2022 W/D RP-2022-475679 -> WONDERLAND INC LLC; 03/11/2024 CORREC RP-2024-84217 agrega WONDERLAND PRIVATE SCHOOL LLC como co-adquirente. 0 hipotecas/D-T del dueno actual. Avisos/orden de la Ciudad de Houston 2002 sobre el lote sin liberacion vista.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WONDERLAND INC')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk (sin imagenes); nada leido en imagen."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "RP-2022-475679",
+        "fecha_indice": "09/22/2022",
+        "tipo": "W/D",
+        "grantor": "WONDERLAND EDUCATIONAL ESTATE ASSOCIATION",
+        "grantee": "WONDERLAND INC LLC",
+        "descripcion": "SOUTHERN VILLAGE Sec 1 Lot 15 Block 5",
+        "correccion": "RP-2024-84217 (03/11/2024, CORREC; grantor escrito 'WONDERFAND EDUCATIONAL ESTATE ASSOCIATION'; grantees WONDERLAND INC LLC y WONDERLAND PRIVATE SCHOOL LLC)",
+        "hcad_deed": "2022-RP-2022-475679 (HCAD 09/19/2022; indice 09/22/2022)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "Titulo de registro coincide con el dueno gravado (WONDERLAND INC LLC) pero la correccion de 2024 anade a WONDERLAND PRIVATE SCHOOL LLC como co-adquirente: posible co-dueno no listado por HCAD/condado. Leer imagenes."
+    },
+    "mortgages": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "No aparece ningun D/T, MTG ni cesion con descripcion del lote desde 1988. Historicos: D/T 1968 (C696417) y 1975 (E521394) a Small Business Admn sobre el lote; REL L771656 (07/26/1988, SBA a Mayes) visible en indice = probable liberacion (inferred, sin imagen). El D/T RP-2022-477745 (09/23/2022, Regions Bank) es de Reserve A Block 1 'Wonderland Educational Estate Association', otra descripcion: NO atribuido (leer imagen para confirmar que no es blanket)."
+    },
+    "liens_federal": {
+      "value": [
+        {
+          "nota": "Gravamenes IRS contra el dueno ANTERIOR (WONDERLAND EDUCATIONAL ESTATE ASSOCIATION / BEATRICE MAYES INSTITUTE), sin descripcion legal",
+          "filas": [
+            "RP-2021-657331 | 11/15/2021 | T/L | Grantor: BEATRICE MAYES INSTITUTE Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT Related Docs",
+            "RP-2022-405996 | 08/08/2022 | T/L | Grantor: BEATRICE MAYES INSTITUTE Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+            "RP-2022-590224 | 12/16/2022 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: BEATRICE MAYES INSTITUTE Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION | Comment: SEE INSTRUMENT Related Docs",
+            "RP-2022-590231 | 12/16/2022 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION BEATRICE MAYES INSTITUTE | Comment: SEE INSTRUMENT",
+            "20140272710 | 06/24/2014 | T/L | Grantor: BEATRICE MAYES INSTITUTE ETAL Grantor: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION ETAL Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+            "20140354365 | 08/11/2014 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: BEATRICE MAYES INSTITUTE ETAL Grantee: WONDERLAND EDUCATIONAL ESTATE ASSOCIATION ETAL | Comment: SEE INSTRUMENT",
+            "Z522090 | 08/11/2006 | T/L | Grantor: WONDERLAND EDUCATNL ESTATE Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT"
+          ],
+          "lectura": "T/L 11/15/2021 y 08/08/2022 antes de la venta del 09/22/2022; dos RELs del IRS 12/16/2022 (probable liberacion, solo indice => inferred). T/L 2014 con REL 08/11/2014. T/L 08/11/2006 (Z522090) sin liberacion vista: 20 anos, probablemente prescrito (no concluido). Ningun T/L contra WONDERLAND INC LLC."
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "Un NFTL archivado contra el vendedor antes de la transferencia sigue pegado al lote en manos del comprador hasta liberacion/prescripcion: confirmar con imagenes de las RELs 2022-590224/590231 que cubren las dos T/L. Si el IRS tiene gravamen vigente, riesgo de derecho de redencion del IRS (26 USC 7425) si no fue notificado: attorney review."
+    },
+    "liens_city_county": {
+      "value": [
+        "V744309 | 04/22/2002 | NOTICE | Grantor: CITY OF HO Grantee: WONDERLAND EDUCATIONAL EA | Desc: SOUTHERN VIL Sec: 1 Lot: 15 Block: 5",
+        "V831907 | 05/30/2002 | ORDER | Grantor: CITY OF HO TX Grantee: WONDERLAND EDUCATNL EST A | Desc: SOUTHERN VIL Sec: 1 Lot: 15 Block: 5"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "City of Houston NOTICE 04/22/2002 (V744309) y ORDER 05/30/2002 (V831907) contra WONDERLAND EDUCATIONAL ESTATE ASSOCIATION sobre el lote: tipo probable de codigo/edificio peligroso; sin liberacion vista. HCAD: ano de mejora 1941 con 0 sf construidos (posible demolicion: revisar si hay lien de demolicion de la Ciudad). A/J RP-2021-644252 (11/08/2021, Greater Southeast Mgmt District/Harris County vs dueno anterior) con probable REL RP-2022-456156 (09/09/2022); sin descripcion del lote."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "Ningun HOA lien, L/P ni lien de mecanico con descripcion del lote. L AFFT 2023-2025 (Karsten, Apex, Betco) son del Reserve A Block 1 de la asociacion, otro predio: no atribuidos."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "Dueno es entidad (LLC); sin liens de manutencion de menores (no aplica)."
+    },
+    "restrictions": {
+      "value": "No encontradas por busqueda de comentario 'RESTRICT' ni por descripcion",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15",
+      "note": "Restricciones/plat de Southern Village Sec 1 no localizadas; revisar plat y restricciones (puede archivarse bajo otra descripcion)."
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase C1 (baldio), 0 sf construidos; no hay casa movil registrada en HCAD",
+      "status": "inferred",
+      "source": "HCAD real_acct (intake) ; TDHCA mhweb no consultado",
+      "retrieved_at": "2026-12-15",
+      "note": "Sin mejora en HCAD => sin eleccion de propiedad real que verificar."
+    },
+    "owner_deceased_heirs": {
+      "value": "Dueno es LLC: no aplica fallecimiento. Sin affidavits of heirship con la descripcion del lote.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15"
+    },
+    "title_summary": {
+      "value": "Titulo de registro: WONDERLAND INC LLC por W/D RP-2022-475679 (2022) + correccion 2024 que agrega WONDERLAND PRIVATE SCHOOL LLC (co-dueno posible, no listado por el condado). Sin hipotecas ni HOA. Riesgos: T/L del IRS contra el vendedor (2021/2022) con RELs vistas solo en indice; aviso/orden de la Ciudad de 2002 sin liberacion. Todo es lectura de indice (inferred).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantor/grantee 'WONDERLAND INC', 'WONDERLAND PRIVATE SCHOOL', 'WONDERLAND EDUCATIONAL', 'WONDERLAND'; descripcion SOUTHERN VILLAGE / SOUTHERN VIL / SOUTHERN V Sec 1 Lot 15 Blk 5)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {
