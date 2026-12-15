@@ -349,6 +349,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de LONG GLADYS SMITH (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -465,16 +470,20 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $47,559 >= cierre esperado $34,496. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote de 10,800 sf (X 100%, sin homestead) de buen tamano para duplex, techo teorico $47,559 vs cierre esperado $34,496. El hecho decisivo es que la unica fuente de titulo es una busqueda por nombre con 0 filas y que la duena figura desde 1988 (fecha por defecto de HCAD para propiedad antigua), perfil de persona mayor posiblemente fallecida o con herederos, sin que legal (bloqueado) pueda confirmarlo. La apertura $10,381 supera por 59% el total adeudado $6,512. Attorney review recommended.",
     "bid_ceiling": 47559.22,
     "all_in_cost_estimate": 40977.17,
-    "contradictions": [],
+    "contradictions": [
+      "Indice del Clerk con 0 filas para dueña desde 1988: busqueda por nombre insuficiente, no equivale a titulo limpio",
+      "HCAD year_improved 1940 con building_sqft 0 (vacante): ¿estructura demolida o restos?; apertura $10,381.08 es 59% mayor que el total adeudado $6,512.05 sin explicar"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 1274 BLK 1 TRINITY GARDENS SEC 3), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento",
+      "Verificar si Gladys Smith Long sigue viva (probate/obituario); si hay herederos, confirmar citacion",
+      "Explicar apertura $10,381.08 vs deuda $6,512.05 (desglose de costas)",
+      "Visita al sitio por estructura/ocupacion; verificar zonificacion/restricciones para duplex",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

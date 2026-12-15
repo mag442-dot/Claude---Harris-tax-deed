@@ -365,6 +365,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de DOMINGUEZ LUIS A (0.5000%); MOLINA GRISE en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -550,16 +555,22 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $71,009 >= cierre esperado $52,221. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote de 5,150 sf (X 100%, sin homestead) con valor HCAD $103,000 y techo teorico $71,009 vs cierre esperado $52,221, pero el indice del Clerk por nombre muestra dos NOTICE/T-L del IRS (RP-2019-340626 y RP-2020-110812) contra 'DOMINGUEZ LUIS A' que el modelo no cuantifica. Un lien federal puede sobrevivir una venta de impuestos si no se notifico al IRS (attorney review recommended), aunque la identidad del deudor no esta confirmada y no es descarte automatico. El dueño vive en el lote contiguo (6732 England) y la cola de impuestos ($5,260) ya es alta.",
     "bid_ceiling": 71009.14,
     "all_in_cost_estimate": 63048.22,
-    "contradictions": [],
+    "contradictions": [
+      "Posibles liens federales IRS (T/L 2019 y 2020) contra Luis A Dominguez vs liens_que_sobreviven = NO CUANTIFICADO y techo $71,009 que los asume en cero; identidad y saldos sin confirmar",
+      "taxes_in_judgment incluye 2020 pero delinquent_by_year empieza en 2021: la cola/total puede estar incompleta o 2020 pagada; total adeudado $13,149.75 incluye $3,071.60 post-judgment",
+      "HCAD $103,000 para 5,150 sf (~$20/sf, 1.7x otros lotes de la venta) con year_improved 1942 y building_sqft 0; el dueno tiene su direccion postal en el predio contiguo (posible uso/ocupacion del lote)"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 11 BLK 19 FOSTER PLACE), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento; leer los T/L del IRS (RP-2019-340626, RP-2020-110812) para confirmar si es el mismo Luis A Dominguez y si se notifico al IRS (26 USC 7425)",
+      "Confirmar que el IRS no tiene lien activo contra el predio o que se extingue con la venta; sin esto no avanzar",
+      "Visita al sitio: ocupacion, cercas, estructura o uso por el vecino-dueno",
+      "Explicar apertura $10,918.70 vs deuda judgment-years (~$10,078) y la cola heredada $5,260.59 (2025 ya vencido)",
+      "Recalcular techo con comparables de lotes; HCAD parece alto",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

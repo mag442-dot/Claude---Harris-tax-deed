@@ -349,6 +349,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de E & F CONSTRUCTION ENTERPRISES LLC (1.00 en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -465,16 +470,21 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $46,890 >= cierre esperado $34,048. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote de 7,800 sf (X 100%, sin homestead) de una LLC dueña desde 2023, techo teorico $46,890 vs cierre esperado $34,048. El hecho decisivo es que la busqueda del Clerk uso el nombre 'E' (0 filas), por lo que el titulo no tiene evidencia alguna, y HCAD muestra year improved 1950 con 0 sf de construccion (posibles restos o estructura). Una entidad puede estar inactiva o citada por publicacion con legal bloqueado. Attorney review recommended.",
     "bid_ceiling": 46890.12,
     "all_in_cost_estimate": 40496.19,
-    "contradictions": [],
+    "contradictions": [
+      "Busqueda del Clerk hecha con el nombre truncado 'E': 0 filas invalidas, no demuestran ausencia de gravamenes (liens_que_sobreviven sin cuantificar)",
+      "HCAD year_improved 1950 con building_sqft 0 y clase C1 (vacante): ¿hay estructura, restos o demolicion? Afecta estado fisico, costo y uso para duplex; apertura $9,429.50 vs deuda $7,107.01 sin explicar"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 209 BLK 14 PARKHURST ESTATES), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento y por 'E & F CONSTRUCTION ENTERPRISES LLC' completo",
+      "Consultar estatus de la LLC en Texas SOS/Comptroller (activa/inactiva, agente registrado) para evaluar citacion y redencion",
+      "Visita al sitio: confirmar si hay estructura/escombros u ocupantes",
+      "Explicar apertura $9,429.50 vs deuda $7,107.01",
+      "Verificar zonificacion/restricciones para duplex",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

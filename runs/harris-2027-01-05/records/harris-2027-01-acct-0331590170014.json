@@ -357,6 +357,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de RAMOS ANGEL (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -594,16 +599,20 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $41,573 >= cierre esperado $30,420. Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote baldio de 5,000 sf, X 100%, sin floodway ni homestead en el roll, con techo teorico $41,573 por encima del cierre esperado $30,420. El hecho decisivo en contra es que el indice del Clerk (solo por nombre, inferred) muestra un LIEN de CITY OF HOUSTON del 08/26/2025 con descripcion Lot 14 Blk 17 Smith & Gibbons, que coincide con el predio y el modelo de costos no lo cuantifica. Legal esta bloqueado, asi que COMPRA FUERTE no esta permitido. Attorney review recommended.",
     "bid_ceiling": 41573.31,
     "all_in_cost_estimate": 36512.09,
-    "contradictions": [],
+    "contradictions": [
+      "LIEN CITY OF HOUSTON RP-2025-336095 (08/26/2025) coincide con la descripcion legal del predio, pero valuation.all_in_costs.liens_que_sobreviven = NO CUANTIFICADO y el techo $41,573 lo asume en cero; tambien hay RP-2025-336094 sobre Lot 13 del mismo dueno",
+      "Apertura $7,664.71 es mayor que el total adeudado en el estado de cuenta ($5,794.67): falta explicar que incluye (costas/honorarios de la demanda); ademas filas del indice del Clerk de otras personas (Ramos Angela, Angelica, Angelo) son de identidad no confirmada"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer RP-2025-336095 y -336094 (City of Houston): tipo (abatimiento/demolicion/limpieza), monto, y si la Ciudad fue parte demandada en la sentencia (de lo contrario puede sobrevivir); pedir payoff a la Ciudad",
+      "Explicar apertura $7,664.71 vs deuda $5,794.67 (pedir desglose de costas al abogado del condado / Linebarger)",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar; cola heredada estimada $1,179.49 es inferred",
+      "Verificar acceso, linderos y restricciones (zonificacion/dúplex) del lote; el techo es teorico, sin comparables y la apertura no es tope de puja",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

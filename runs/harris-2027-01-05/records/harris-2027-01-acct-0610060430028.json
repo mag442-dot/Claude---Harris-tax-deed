@@ -512,16 +512,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $80,348 >= cierre esperado $58,411. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote baldío de 9,250 sf en 6013 W Montgomery Rd, FEMA zona X sin floodway, sin homestead, contiguo a la cuenta 0610060430029 (misma causa 202514007). Apertura $7,394 (6.4% del valor HCAD de $115,209), cola de impuestos del comprador ~$5,408 y techo teórico $80,348 sin comparables. El índice del Clerk por nombre 'JONES CHRISTOPHER' trae 30 filas de otras personas y ninguna con la descripción del lote; incluye un A/J (Midland Credit, 2026) y un REL del IRS (2025) que solo son banderas si el deudor es el mismo, lo cual no está confirmado. Attorney review recommended.",
     "bid_ceiling": 80348.37,
     "all_in_cost_estimate": 69571.67,
-    "contradictions": [],
+    "contradictions": [
+      "Título: 30 filas por nombre 'JONES CHRISTOPHER' y 0 con Desc HIGHLAND HEIGHTS ANNEX: el índice por nombre no identifica el predio; el modelo supone liens que sobreviven = 0 pese a un A/J (RP-2026-14709) y un LIEN/REL del IRS sin atribuir",
+      "Dos cuentas de la misma causa con nombres distintos (JONES CHRISTOPHER A desde 2005 aquí; JONES CHRIS desde 2012 en la 0029): no confirmado que ambos fueron demandados/citados",
+      "Cierre esperado $58,411 (0.507 x valor) vs $8,045 (apertura x 1.088): 7x; el techo de $80,348 es teórico",
+      "Total adeudado y cola idénticos a la cuenta 0029 ($9,737.68 / $5,408.38): verificar que no se doble cuenten al evaluar ambas",
+      "Apertura ($7,394) es menor que el total adeudado ($9,738) por los impuestos post-sentencia ($3,158) que el comprador hereda; confirmar que el modelo los incluye una sola vez (cola $5,408 sí los incluye)"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el índice del Clerk (RP) por DESCRIPCIÓN LEGAL con imágenes, no solo por nombre: buscar por TR 28 BLK 43 HIGHLAND HEIGHTS ANNEX SEC 6; confirmar si el A/J de Midland Credit y el REL del IRS son del mismo Christopher A. Jones y si afectan el predio; attorney review recommended",
+      "Confirmar demandados y tipo de citación en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; si hubo citación por publicación, la ventana TRCP 329 sigue abierta hasta 2 años después de la sentencia",
+      "Confirmar plazo y prima de redención para predio sin homestead con abogado (el dueño puede redimir tras la venta)",
+      "Explicar la apertura ($7,394) frente al valor ($115,209); obtener comparables o criterio propio antes de pasar de la apertura",
+      "Confirmar zonificación/restricciones (W Montgomery Rd) y decidir si se compra junto con 0610060430029",
+      "Confirmar el día de la venta que no esté cancelada (las cancelaciones solo se ven en la lista física de la sala; el sitio web del condado no las muestra)",
+      "Confirmar apertura final el día de la venta y pedir estado de cuenta de impuestos actualizado (la cola crece con penalidades; el impuesto 2026 vence el 31-ene-2027)"
     ]
   }
 }

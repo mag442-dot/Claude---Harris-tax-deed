@@ -356,6 +356,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de ICEMAKERS INC (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Reintentar consulta FEMA NFHL/MAAPnext (falló por conexión) para 0122060000011",
+      "why": "fisico incompleto: floodway sin verificar"
     }
   ],
   "title": {
@@ -472,16 +477,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $21,107 >= cierre esperado $16,683. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote baldío de 6,750 sf (~51x136 ft) en East Houston, dueño ICEMAKERS INC desde 1993, sin homestead, con deuda de 8 años (2018-2025) de $5,076 y apertura de $7,046. El techo teórico de $21,107 cubre el cierre esperado por razón de valor ($16,683) pero la prima típica daría solo ~$7,666, así que el precio real es incierto. La consulta FEMA falló (conexión), por lo que inundación y floodway están sin verificar y un floodway sería descarte automático; legal bloqueado y título sin leer por descripción. Attorney review recommended.",
     "bid_ceiling": 21107.02,
     "all_in_cost_estimate": 21768.41,
-    "contradictions": [],
+    "contradictions": [
+      "physical: FEMA efectivo, % SFHA, floodway y ciudad están en 'unknown' (fallo de consulta) pero el registro llega a valuation y a una decisión; el descarte por floodway no se puede descartar todavía",
+      "Cierre esperado $16,683 (0.507 x valor) vs $7,666 (apertura x 1.088): rango de 2x que mueve el techo $21,107 vs apertura $7,046",
+      "Apertura $7,046 es 39% mayor que el total adeudado ($5,076) sin explicación",
+      "Índice del Clerk por nombre 'ICEMAKERS INC' devolvió 0 filas pese a que el dueño figura desde 1993 y hay 8 años de deuda; el cero refleja el límite del índice, no ausencia de gravámenes, y el modelo asume liens = 0"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Reintentar FEMA NFHL (y MAAPnext) para este predio: si floodway o SFHA alto, descartar",
+      "Leer el índice del Clerk (RP) por DESCRIPCIÓN LEGAL con imágenes, no solo por nombre: el índice por nombre dio 0 filas; buscar por LT 11 BLK 33 EAST HOUSTON; attorney review recommended",
+      "Confirmar demandados y tipo de citación en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; si hubo citación por publicación, la ventana TRCP 329 sigue abierta hasta 2 años después de la sentencia",
+      "Confirmar plazo y prima de redención para predio sin homestead con abogado (el dueño puede redimir tras la venta)",
+      "Explicar la apertura ($7,046) frente a la deuda ($5,076) y verificar estado de ICEMAKERS INC en el Secretario de Estado",
+      "Confirmar zonificación/restricciones para dúplex (valuation lo marca NO evaluado)",
+      "Confirmar el día de la venta que no esté cancelada (las cancelaciones solo se ven en la lista física de la sala; el sitio web del condado no las muestra)",
+      "Confirmar apertura final el día de la venta y pedir estado de cuenta de impuestos actualizado (la cola crece con penalidades; el impuesto 2026 vence el 31-ene-2027)"
     ]
   }
 }

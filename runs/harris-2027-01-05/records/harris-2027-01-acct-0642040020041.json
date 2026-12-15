@@ -364,6 +364,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de MOORE PHILLIP III (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -532,17 +537,24 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $52,604 >= cierre esperado $38,342. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 40,500 sf (X 100%, sin homestead) con techo teorico $52,604, pero el indice del Clerk por nombre muestra tres lis pendens de abril 2024 donde el otorgante es 'MOORE PHILLIP III EST' (sucesion), mientras HCAD y el condado siguen listando a Moore Phillip III como dueno desde 1988. Un dueno posiblemente fallecido implica herederos no citados y riesgo de nuevo juicio (TRCP 329 abierta hasta 2027-06-02), con legal bloqueado. Ademas el valor HCAD subio 67% (45,375 a 75,625) y el techo depende de ese salto. Attorney review recommended.",
     "bid_ceiling": 52604.42,
     "all_in_cost_estimate": 45809.59,
-    "contradictions": [],
+    "contradictions": [
+      "HCAD/condado listan al dueno como vivo (MOORE PHILLIP III) pero filas del Clerk (RP-2021-201556, RP-2024-131380/81/82) lo registran como 'EST': posible dueno fallecido o sucesion, no considerado en legal ni en costos",
+      "Lis pendens de 04/12/2024 sobre Timber Acres (descripcion generica, sin lote) no resueltos: pueden afectar el predio y no estan en el modelo de costos (liens_que_sobreviven = NO CUANTIFICADO)",
+      "Valor HCAD $75,625 vs anterior $45,375 (+67%): el techo $52,604 se infla; con el valor previo seria mucho menor",
+      "Otras filas del Clerk (Yaupon Ranch, Mission Bend, Discover Bank, Moore Phillip J/C) son de identidad no confirmada y otras subdivisiones"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 41 BLK 2 TIMBER ACRES SEC 1), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento; leer los L/P RP-2024-131380/81/82",
+      "Confirmar si Phillip Moore III fallecio (obituario, probate en Harris County Clerk) y si los herederos fueron demandados/citados",
+      "Explicar apertura $8,012.51 vs deuda $6,972.42 (desglose de costas) y confirmar cola de impuestos (2025 post-judgment $1,353.13 ya vencido)",
+      "Recalcular el techo con el valor HCAD anterior ($45,375) para ver si sigue conviniendo",
+      "Subir a CONDICIONAL solo si los L/P no afectan el lote y la sucesion fue citada",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

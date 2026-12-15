@@ -465,16 +465,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $75,202 >= cierre esperado $53,033. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote baldío de 7,306 sf sin homestead, FEMA zona X 100% y sin floodway, con saldo de solo $3,457 (2024-2025) y apertura $4,932, que es apenas 4.7% del valor HCAD de $104,601. Esa brecha y el techo teórico de $75,202 salen del valor HCAD sin comparables (~$14.3/sf, contra ~$3.5/sf del lote vendido el 1-dic) y son optimistas; la prima típica daría cierre cerca de $5,400 y el modelo por razón de valor $53,033, una diferencia de 10x. Legal está bloqueado y el índice del Clerk solo se buscó por nombre, así que no hay nada que subir a COMPRA FUERTE. Attorney review recommended.",
     "bid_ceiling": 75201.75,
     "all_in_cost_estimate": 60846.69,
-    "contradictions": [],
+    "contradictions": [
+      "Cierre esperado: $53,033 (0.507 x valor HCAD) vs $5,366 (apertura x 1.088); el techo de $75,202 y el costo total de $60,847 dependen del valor HCAD sin comparables y probablemente están inflados",
+      "Apertura $4,932 = 4.7% del valor HCAD (<5%) y 43% mayor que el total adeudado ($3,457): sin explicar qué incluye (costas/honorarios) ni por qué el valor es tan alto",
+      "Las correcciones RP-2024-84216/84217 (CORREC) nombran como co-adquirente a WONDERLAND PRIVATE SCHOOL LLC además de WONDERLAND INC LLC; HCAD y el condado solo listan a la segunda: posible codueño no demandado/citado (inferred, solo índice)",
+      "Año de mejora 1941 con superficie construida 0 y valor de terreno 'Res Improved': posible estructura demolida o dato obsoleto; el valor puede reflejar una mejora que ya no existe",
+      "Costo total supone liens que sobreviven = 0, pero el título es solo índice por nombre (inferred) y 'liens_que_sobreviven' dice NO CUANTIFICADO"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el índice del Clerk (RP) por DESCRIPCIÓN LEGAL con imágenes, no solo por nombre: verificar que las filas RP-2022-475679/475680 y 2024-84216/84217 corresponden al lote 15 bloque 5 Southern Village y que no hay gravámenes posteriores; ver si WONDERLAND PRIVATE SCHOOL LLC tiene interés; attorney review recommended",
+      "Confirmar demandados y tipo de citación en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; si hubo citación por publicación, la ventana TRCP 329 sigue abierta hasta 2 años después de la sentencia",
+      "Confirmar plazo y prima de redención para predio sin homestead con abogado (el dueño puede redimir tras la venta)",
+      "Explicar la apertura ($4,932) frente al valor ($104,601): obtener comparables/avalúo propio y revisar si existe estructura o exención de entidad educativa no reflejada en el roll",
+      "Verificar estado de las entidades (WONDERLAND INC LLC / PRIVATE SCHOOL LLC) en el Secretario de Estado y zonificación/restricciones para dúplex (no evaluado)",
+      "Confirmar el día de la venta que no esté cancelada (las cancelaciones solo se ven en la lista física de la sala; el sitio web del condado no las muestra)",
+      "Confirmar apertura final el día de la venta y pedir estado de cuenta de impuestos actualizado (la cola crece con penalidades; el impuesto 2026 vence el 31-ene-2027)"
     ]
   }
 }

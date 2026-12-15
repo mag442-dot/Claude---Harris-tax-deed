@@ -509,6 +509,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de CEREDA SLENTZ ESTATE OF (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -624,17 +629,22 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $21,107 >= cierre esperado $16,683. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 6,750 sf (X 100%, sin homestead) con valor HCAD $32,906 y techo teorico $21,107, pero el dueno es 'CEREDA SLENTZ ESTATE OF' con direccion desconocida y 23 anos de impuestos en sentencia (2003-2025). Una sucesion sin direccion implica herederos desconocidos y citacion por publicacion probable, con la ventana TRCP 329 abierta hasta 2028-08-03 y legal bloqueado; ademas el quiet title de $4,000 pesa mucho sobre un lote de $33k. La apertura $10,627 supera 52% el total adeudado. Attorney review recommended.",
     "bid_ceiling": 21107.02,
     "all_in_cost_estimate": 21768.41,
-    "contradictions": [],
+    "contradictions": [
+      "Dueno 'ESTATE OF' con direccion desconocida y 23 anos de deuda: el modelo de costos usa quiet title fijo $4,000 y no contempla herederos/curador ad litem ni nuevo juicio",
+      "Apertura $10,627.03 vs total adeudado $6,997.78 (+52%) sin explicar; indice del Clerk por nombre 'CEREDA SLENTZ' con 0 filas (no confirma titulo limpio)"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (LT 14 BLK 37 EAST HOUSTON), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento",
+      "Confirmar en probate de Harris County si hay sucesion abierta/herederos y si fueron citados (o por publicacion)",
+      "Explicar apertura $10,627.03 vs deuda $6,997.78 (desglose de costas)",
+      "Presupuestar quiet title superior a $4,000 si hay herederos; reevaluar si el margen sobrevive",
+      "Subir a CONDICIONAL solo con citacion de herederos verificada",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

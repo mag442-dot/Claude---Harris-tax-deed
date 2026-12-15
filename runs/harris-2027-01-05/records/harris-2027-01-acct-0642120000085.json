@@ -373,6 +373,11 @@
       "agent": "legal",
       "item": "Buscar bancarrota de RODRIGUEZ JORGE (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
+      "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
     }
   ],
   "title": {
@@ -489,16 +494,20 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $43,772 >= cierre esperado $31,688. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "Lote de 5,100 sf (X 100%, sin homestead, dueno desde 2021 por escritura) con techo teorico $43,772 frente a cierre esperado $31,688. El hecho decisivo es que el indice del Clerk devolvio 0 instrumentos para 'RODRIGUEZ JORGE', lo cual no es creible para un nombre tan comun y para un predio con escritura 2021-RP-2021-515581: es una busqueda fallida, no un titulo limpio. Legal bloqueado impide COMPRA FUERTE. Attorney review recommended.",
     "bid_ceiling": 43771.84,
     "all_in_cost_estimate": 37554.45,
-    "contradictions": [],
+    "contradictions": [
+      "Indice del Clerk con 0 filas para un nombre comun y un dueno con escrituras 2016 y 2021 en HCAD: el vacio contradice la historia de escrituras; es 'sin evidencia', no 'sin gravamenes'",
+      "Valor HCAD $62,501 vs anterior $43,092 (+45%) infla el techo $43,772; apertura $8,103.62 vs deuda $6,553.67 sin explicar"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (TR 33C ARCHER ACRES SEC 1), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento y por las escrituras 2021-RP-2021-515581 / 2016-0539048",
+      "Explicar apertura $8,103.62 vs deuda $6,553.67 (desglose de costas)",
+      "Verificar acceso legal, linderos del tract 33C y restricciones; techo teorico, sin comparables",
+      "Confirmar cola de impuestos heredada ($915.80 estimada) con estado de cuenta nuevo",
+      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
+      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
     ]
   }
 }

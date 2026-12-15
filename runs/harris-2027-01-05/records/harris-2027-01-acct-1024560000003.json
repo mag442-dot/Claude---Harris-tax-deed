@@ -577,16 +577,24 @@
   },
   "review": {
     "decision": "SOLO CERCA DE LA APERTURA",
-    "rationale": "Techo $7,269 cubre la apertura ($6,865) pero no la prima tipica (1.088x). Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "rationale": "El lote 3 de Sims Bayou Vista mide solo 1,639 sf (~30x55 ft) y vale $14,751 en HCAD: no sirve para un dúplex solo, únicamente ensamblado con los lotes 2-4 del mismo dueño y causa (zonificación y tamaño mínimo sin verificar). El techo teórico de $7,269 apenas supera la apertura de $6,865 y queda por debajo del cierre esperado (~$7,479); al cierre esperado el costo total ($12,017) deja menos del 25% de margen sobre el valor HCAD. Dueño ELK INTERNATIONAL CORP con 17 años de impuestos (2009-2025), sin escritura en HCAD y sin filas en el índice del Clerk por nombre. Solo conviene pujar cerca de la apertura; attorney review recommended.",
     "bid_ceiling": 7269.22,
     "all_in_cost_estimate": 12016.62,
-    "contradictions": [],
+    "contradictions": [
+      "Apertura $6,865 es mayor que el total adeudado en la cuenta ($5,079) y ~47-46% del valor: no se explica qué más incluye",
+      "Índice del Clerk por nombre devolvió 0 filas aunque HCAD muestra al dueño desde 2009 (sin escritura registrada); el índice por nombre subestima, por lo que 'liens que sobreviven = 0' del modelo no es confiable",
+      "Estrategia dúplex vs lote de ~1,600-1,700 sf: valuation usa reventa y declara dúplex NO evaluado; el modelo no refleja que el lote solo no es edificable como dúplex (requiere ensamblar 2-4 lotes)",
+      "Techo ($7,269) < cierre esperado por ambos métodos (~$7,479); consistente con SOLO CERCA DE LA APERTURA, pero all_in a cierre esperado ($12,017) supera el costo con margen 25% sobre valor, es decir no cumple el margen objetivo"
+    ],
     "conditions_to_buy": [
-      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
-      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
-      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
-      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+      "Leer el índice del Clerk (RP) por DESCRIPCIÓN LEGAL con imágenes, no solo por nombre: el índice por nombre dio 0 filas; buscar por LT 3 BLK 3 SIMS BAYOU VISTA y por posibles variantes de ELK INTERNATIONAL; attorney review recommended",
+      "Confirmar demandados y tipo de citación en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; si hubo citación por publicación, la ventana TRCP 329 sigue abierta hasta 2 años después de la sentencia",
+      "Confirmar plazo y prima de redención para predio sin homestead con abogado (el dueño puede redimir tras la venta)",
+      "Explicar la apertura frente a la deuda y al valor (costas, honorarios) antes de pujar; no pasar del techo teórico ($7,269)",
+      "Verificar con la Ciudad de Houston si el lote de ~1,600 sf es edificable y si los lotes 2, 3 y 4 (cuentas 1024560000002/3/4) pueden ensamblarse; evaluar comprar los tres o ninguno",
+      "Verificar estado de ELK INTERNATIONAL CORP en el Secretario de Estado (posible entidad inactiva/disuelta) y fondo de las causas",
+      "Confirmar el día de la venta que no esté cancelada (las cancelaciones solo se ven en la lista física de la sala; el sitio web del condado no las muestra)",
+      "Confirmar apertura final el día de la venta y pedir estado de cuenta de impuestos actualizado (la cola crece con penalidades; el impuesto 2026 vence el 31-ene-2027)"
     ]
   }
 }
