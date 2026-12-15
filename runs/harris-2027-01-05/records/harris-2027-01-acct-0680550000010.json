@@ -375,6 +375,11 @@
       "agent": "title",
       "item": "Busqueda manual por nombre 'M & G SALES INC' (grantee/grantor) en cclerk y SOS; confirmar que el deed S503476 (L9-10) cubre Lt 10 leyendo la imagen",
       "why": "El buscador devuelve 0 filas con ampersand; imagenes requieren pago/login"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Busqueda manual de liens contra 'M & G SALES INC' y lectura del deed S503476 (L9-10 vs Lt 10)",
+      "why": "el buscador no soporta '&'"
     }
   ],
   "title": {
@@ -569,23 +574,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Lote baldio de 9,170 sf (HCAD) de una corporacion, M & G SALES INC, dueno desde 1997, FEMA X, techo teorico $87,181 vs valor HCAD $120,445. Hechos decisivos: la busqueda del Clerk se hizo con el nombre truncado 'M' (resultado vacio sin valor) y legal esta bloqueado. Se mantiene CONDICIONAL porque no hay banderas fuertes, pero el estatus de la corporacion y el titulo son desconocidos. Duplex no evaluado. Attorney review recommended.",
-    "contradictions": [
-      "title busco por el nombre 'M' (truncado de 'M & G SALES INC'): las 0 filas no significan nada; el titulo esta efectivamente sin revisar.",
-      "Area de lote HCAD 9,170 sf vs GIS 8,516 sf (~7% menos); el valor HCAD esta en dos lineas de tabla (5,000 sf + 4,170 sf), posible predio compuesto o forma irregular.",
-      "Apertura $22,514 es mayor que el total adeudado $18,367 (~$4,147 sin explicar).",
-      "Cierre esperado por razon $61,066 vs por prima $24,495; el all-in usa el primero sin comparables. Techo y all-in copiados sin cambio."
-    ],
+    "rationale": "Lote baldio de ~64 x 133 ft (8,516 sf GIS; HCAD 9,170), zona X, valor HCAD $120,445, techo teorico $87,181 y cierre esperado $61,066 (apertura $22,514). Hecho decisivo 1: la busqueda profunda por descripcion encontro el vesting deed S503476 (1997) a M & G Sales Inc, cadena corta y sin deeds of trust ni liens por descripcion, pero el buscador no soporta el nombre con '&', asi que liens contra la entidad (federal, estatal, ciudad) no estan descartados. Hecho decisivo 2: el deed cubre L9-10 y HCAD solo Lt 10, y legal esta bloqueado (citacion, bancarrota, estado de la corporacion). No hay lien sobreviviente identificado ni hueco de cadena, por eso CONDICIONAL. Attorney review recommended.",
     "bid_ceiling": 87180.84,
     "all_in_cost_estimate": 69457.31,
+    "contradictions": [
+      "Deed S503476 describe GRAYSON CT L9-10, HCAD y la sentencia cubren solo LT 10: no esta claro si el lote 9 es otra cuenta o si el predio vendido es mas grande/chico; sin leer la imagen.",
+      "Area de lote: HCAD 9,170 sf (dos lineas de tabla 5,000 + 4,170) vs GIS 8,516 sf (~7% menos).",
+      "Nombre 'M & G SALES INC' no es buscable en el Clerk (0 filas): liens federales/estatales/de la Ciudad contra la entidad no estan descartados, pero el modelo de costos los supone cero.",
+      "No hay instrumentos posteriores a 1997 por descripcion para un predio con dueno desde hace 29 anos: poco habitual, coherente con un indice por descripcion incompleto.",
+      "Cierre esperado por razon $61,066 vs por prima $24,495 (2.5x); apertura $22,514 mayor que lo adeudado $18,367 (~$4,147 sin explicar). Techo y all-in copiados sin cambio; son teoricos."
+    ],
     "conditions_to_buy": [
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended) (Lt 10 Grayson Court)",
-      "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Verificar estatus de M & G Sales Inc. en SOS Texas / Comptroller (activa o forfeited) y buscar bancarrota de la corporacion; direccion de correo PO Box Richards TX",
-      "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
-      "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
-      "Confirmar el tamano real del lote (8,516 vs 9,170 sf) y acceso por Theron Ave en visita o plano",
-      "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+      "Leer la imagen del deed S503476 y de S503475/S503474/S503477 y confirmar que cubren Lt 10 y si el Lt 9 tiene cuenta aparte (attorney review recommended).",
+      "Busqueda manual en el Clerk de 'M & G SALES INC' (grantee/grantor, otras ortografias) o via title company para detectar liens federales/estatales/ciudad.",
+      "Confirmar en SOS/Comptroller que M & G Sales Inc existe o su estado (activa/forfeited) y quien fue citado; Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Confirmar el tamano real del lote (8,516 vs 9,170 sf) y el acceso por Theron Ave.",
+      "Pedir al Constable/abogado del condado el desglose de por que la apertura ($22,514) supera el total adeudado ($18,367): costas, honorarios u otros anos. La apertura no es tope de puja.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta y presupuestar el recibo 2026 (vence 31-ene-2027); la cola de $2,560 es solo un proxy.",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala."
     ]
   }
 }

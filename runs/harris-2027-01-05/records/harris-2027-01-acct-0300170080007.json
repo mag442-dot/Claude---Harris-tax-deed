@@ -418,6 +418,11 @@
       "agent": "title",
       "item": "Confirmar fallecimiento/herederos y casa movil (TDHCA mhweb) si se requiere",
       "why": "No verificable en indice"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Pedir payoff del lien CITY OF HOUSTON 20140029554 y confirmar si la Ciudad es parte en la sentencia",
+      "why": "monto sin cuantificar; el modelo lo supone cero"
     }
   ],
   "title": {
@@ -620,23 +625,25 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $44,696 contra apertura $14,172 (22% del valor de $64,000) y cierre esperado $32,448; zona X en Houston, sin homestead. Frena que el lote mide ~41 x 104 ft (4,000 sf), muy angosto para un duplex, y que el indice del Clerk dio 0 filas por nombre pese a dos escrituras recientes (2010 y 2011), lo que muestra que la busqueda por nombre no es confiable. Legal bloqueado; attorney review recommended.",
+    "rationale": "Lote baldio de ~41 x 104 ft (4,000 sf), zona X, sin homestead, con techo teorico $44,696 frente a cierre esperado $32,448 y apertura $14,172. Hecho decisivo 1: la busqueda profunda hallo un lien de la Ciudad de Houston (20140029554, 2014) sin liberacion visible, atribuido al dueno por nombre completo y descripcion legal, que el modelo de costos supone en cero; puede sobrevivir y su monto es desconocido. Hecho decisivo 2: legal sigue bloqueado (demandados, citacion, bancarrota) y el frente de ~41 ft limita el duplex. La cadena de titulo es consistente (deed 2011 a Garcia, sin deed of trust), por eso no baja a VIGILAR; se mantiene CONDICIONAL hasta cuantificar el lien. Attorney review recommended.",
     "bid_ceiling": 44696.19,
     "all_in_cost_estimate": 38584.36,
     "contradictions": [
-      "Hay dos escrituras en HCAD (2010-0187736 y 2011-0297717) pero la busqueda del Clerk por nombre devolvio 0 instrumentos: el indice por nombre fallo (variantes del nombre/truncado) y no demuestra ausencia de gravamenes; el modelo asume liens = 0.",
-      "La apertura ($14,172) es 51% mayor que el total adeudado ($9,406).",
-      "Lote de 4,000 sf / ~41 ft de frente vs estrategia de duplex: la factibilidad no fue evaluada (exit 'resale')."
+      "Lien CITY OF HOUSTON 20140029554 (2014), sin release visible y atribuido por nombre completo + descripcion legal, vs. valuation.all_in_costs.liens_que_sobreviven = 'NO CUANTIFICADO' (cero en el techo $44,696 y el all-in $38,584): si sobrevive, el techo esta sobrestimado en el monto del lien.",
+      "Fechas de escritura: HCAD lista 2011-0297717 el 04/05/2011 y 2010-0187736 el 04/06/2010, pero el indice del Clerk las muestra el 07/20/2011 y 05/07/2010; no coinciden (posible fecha del documento vs fecha de registro, sin confirmar).",
+      "Apertura $14,172 es 51% mayor que el total adeudado $9,406 (~$4,766 sin explicar).",
+      "Lote de ~41 ft de frente / 4,000 sf vs estrategia de duplex: valuation uso 'resale' y no evaluo factibilidad.",
+      "El vesting deed 2011 tiene como grantors a Harris County y otros (patron de tax resale deed) pero el tipo es inferred sin imagen; el titulo completo se apoya solo en el indice."
     ],
     "conditions_to_buy": [
-      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
+      "Obtener la imagen del lien 20140029554 (film RP090301738) y carta de saldo/payoff de la Ciudad de Houston; sumar el monto al costo y bajar el techo en igual cantidad.",
+      "Confirmar si la Ciudad de Houston es parte en la sentencia 202257619 (si no, el lien probablemente sobrevive; attorney review recommended).",
+      "Leer la imagen del deed 2011-0297717 (y 2010-0187736), confirmar que es tax resale deed y reconciliar las fechas HCAD vs Clerk.",
       "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
-      "Leer las dos escrituras (2010-0187736, 2011-0297717) y confirmar cadena de titulo y que el dueno demandado es el dueno actual.",
-      "Verificar con la Ciudad de Houston si un duplex cabe en ~41 ft de frente (setbacks, ancho minimo).",
-      "Explicar por que la apertura ($14,172) es mayor que el total adeudado en el estado de cuenta ($9,406): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
-      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy).",
-      "Verificar en sitio ocupacion/mejoras, acceso, linderos y restricciones del lote."
+      "Verificar con la Ciudad de Houston (ancho minimo, setbacks) si un duplex cabe en ~41 ft de frente.",
+      "Pedir al Constable/abogado del condado el desglose de por que la apertura ($14,172) supera el total adeudado ($9,406): costas, honorarios u otros anos. La apertura no es tope de puja.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta y presupuestar el recibo 2026 (vence 31-ene-2027); la cola de $1,163 es solo un proxy.",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala."
     ]
   }
 }

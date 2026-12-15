@@ -367,6 +367,11 @@
       "agent": "title",
       "item": "Leer imagenes: RP-2025-336095 (lien City of Houston, monto y tipo) y RP-2026-359382 (affidavit of heirship 'RAMOS ANGEL JR EST': confirmar si es el dueno)",
       "why": "el indice no muestra contenido; imagenes no leidas (cuenta/copia del Clerk)"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer RP-2025-336095 (lien Ciudad) y RP-2026-359382 (heirship Ramos Angel Jr EST) en cclerk",
+      "why": "lien sin cuantificar y posible dueño fallecido; decisión VIGILAR"
     }
   ],
   "title": {
@@ -570,21 +575,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Lote baldio de 5,000 sf, X 100%, sin floodway ni homestead en el roll, con techo teorico $41,573 por encima del cierre esperado $30,420. El hecho decisivo en contra es que el indice del Clerk (solo por nombre, inferred) muestra un LIEN de CITY OF HOUSTON del 08/26/2025 con descripcion Lot 14 Blk 17 Smith & Gibbons, que coincide con el predio y el modelo de costos no lo cuantifica. Legal esta bloqueado, asi que COMPRA FUERTE no esta permitido. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote baldío de 5,000 sf (FEMA X, sin floodway, sin homestead), apertura $7,665 mayor que lo adeudado ($5,795). Los dos hechos decisivos: (1) el LIEN de la Ciudad RP-2025-336095 (08/26/2025) coincide con la descripción exacta Lote 14 Blk 17 y con el nombre del dueño, no tiene liberación vista, monto desconocido, y el modelo lo supone en cero; si la Ciudad no fue parte del juicio puede sobrevivir; (2) el affidavit of heirship RP-2026-359382 (09/02/2026, posterior a la sentencia del 31/07/2026) a nombre de 'RAMOS ANGEL JR EST' podría indicar dueño fallecido y herederos no demandados, aunque la identidad no está confirmada. Además hay un hueco de cadena 1983-2013 (Catalina Cortez a Vincent Cortez). Legal sigue bloqueado; attorney review recommended.",
     "bid_ceiling": 41573.31,
     "all_in_cost_estimate": 36512.09,
     "contradictions": [
-      "LIEN CITY OF HOUSTON RP-2025-336095 (08/26/2025) coincide con la descripcion legal del predio, pero valuation.all_in_costs.liens_que_sobreviven = NO CUANTIFICADO y el techo $41,573 lo asume en cero; tambien hay RP-2025-336094 sobre Lot 13 del mismo dueno",
-      "Apertura $7,664.71 es mayor que el total adeudado en el estado de cuenta ($5,794.67): falta explicar que incluye (costas/honorarios de la demanda); ademas filas del indice del Clerk de otras personas (Ramos Angela, Angelica, Angelo) son de identidad no confirmada"
+      "LIEN CITY OF HOUSTON RP-2025-336095 con descripción y deudor coincidentes, sin liberación, vs valuation.all_in_costs.liens_que_sobreviven = 'NO CUANTIFICADO' y techo $41,573 con liens = 0 (hay un lien gemelo RP-2025-336094 sobre el Lote 13)",
+      "Affidavit of heirship 'RAMOS ANGEL JR EST' del 09/02/2026 (después de la sentencia 07/31/2026) vs dueño vivo 'RAMOS ANGEL' demandado: posible fallecimiento y herederos no citados (inferred, identidad sin confirmar)",
+      "Hueco de cadena: 1983 Ward -> Catalina Cortez y 2013 Vincent Cortez -> Louis Ramos (20130532311 indexada solo con 'Block 17', sin lote): eslabón Catalina a Vincent no visto",
+      "Cierre esperado $30,420 (0.507 x valor) vs $8,339 (apertura x 1.088): 3.6x; el techo $41,573 depende del valor HCAD $60,000 (~$12/sf) sin comparables",
+      "Apertura $7,665 mayor que el total adeudado $5,795 sin desglose de costas"
     ],
     "conditions_to_buy": [
-      "Leer RP-2025-336095 y -336094 (City of Houston): tipo (abatimiento/demolicion/limpieza), monto, y si la Ciudad fue parte demandada en la sentencia (de lo contrario puede sobrevivir); pedir payoff a la Ciudad",
-      "Explicar apertura $7,664.71 vs deuda $5,794.67 (pedir desglose de costas al abogado del condado / Linebarger)",
-      "Pedir estado de cuenta actualizado de impuestos antes de pujar; cola heredada estimada $1,179.49 es inferred",
-      "Verificar acceso, linderos y restricciones (zonificacion/dúplex) del lote; el techo es teorico, sin comparables y la apertura no es tope de puja",
-      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
-      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
+      "Leer RP-2025-336095 y RP-2025-336094 (Ciudad): tipo, monto, base legal; confirmar si la Ciudad fue parte del juicio fiscal; pedir payoff a la Ciudad y sumarlo al costo si sobrevive",
+      "Leer RP-2026-359382 (affidavit of heirship): confirmar si 'Ramos Angel Jr' es el dueño y la fecha de muerte; si el dueño murió antes de la demanda, attorney review recommended sobre citación de herederos",
+      "Confirmar demandados y citación del cause 202568564 en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; ventana TRCP 329 abierta hasta 2028-07-28 si hubo publicación",
+      "Leer 20130532311 y escrituras 1983-2013 para cerrar el hueco de cadena",
+      "Pedir desglose de la apertura al abogado del condado y estado de cuenta actualizado (el impuesto 2026 vence el 31-ene-2027); la apertura no es tope de puja",
+      "Verificar zonificación/restricciones y acceso para dúplex (lote de ~49x100 ft)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

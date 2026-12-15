@@ -383,6 +383,11 @@
       "agent": "title",
       "item": "Leer imagen de RP-2021-515581 y RP-2016-539048 (descripcion exacta 'Tr 33C'?, nombre completo del dueno) y confirmar Lot 33 PT = Tr 33C",
       "why": "el indice no muestra descripcion completa; imagenes no leidas (cuenta/copia del Clerk)"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer RP-2021-515581 / RP-2016-539048 y confirmar que 'Lot 33' cubre 'TR 33C' en cclerk",
+      "why": "atribución de descripción no confirmada"
     }
   ],
   "title": {
@@ -588,20 +593,25 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Lote de 5,100 sf (X 100%, sin homestead, dueno desde 2021 por escritura) con techo teorico $43,772 frente a cierre esperado $31,688. El hecho decisivo es que el indice del Clerk devolvio 0 instrumentos para 'RODRIGUEZ JORGE', lo cual no es creible para un nombre tan comun y para un predio con escritura 2021-RP-2021-515581: es una busqueda fallida, no un titulo limpio. Legal bloqueado impide COMPRA FUERTE. Attorney review recommended.",
+    "rationale": "Lote baldío de 5,100 sf en Firnat St (FEMA X, sin floodway, sin homestead), con títulos y gravámenes por descripción relativamente limpios: sin liens de Ciudad, IRS ni HOA atribuibles y cola de impuestos pequeña (~$916). Los dos hechos decisivos: (1) el dueño adquirió por escritura de ejecución fiscal en 2021 sobre una cadena que ya había pasado por otra venta fiscal en 2016, y el índice dice 'ARCHER ACRES Lot 33' mientras HCAD es 'TR 33C', así que no se confirma que el instrumento cubra exactamente este tracto; (2) el valor HCAD saltó 45% ($43,092 a $62,501, ~$12.3/sf) y sostiene un techo teórico de $43,772 sin comparables, 5x sobre el cierre por prima. Legal sigue bloqueado: COMPRA FUERTE no permitido; attorney review recommended.",
     "bid_ceiling": 43771.84,
     "all_in_cost_estimate": 37554.45,
     "contradictions": [
-      "Indice del Clerk con 0 filas para un nombre comun y un dueno con escrituras 2016 y 2021 en HCAD: el vacio contradice la historia de escrituras; es 'sin evidencia', no 'sin gravamenes'",
-      "Valor HCAD $62,501 vs anterior $43,092 (+45%) infla el techo $43,772; apertura $8,103.62 vs deuda $6,553.67 sin explicar"
+      "Descripción del índice 'ARCHER ACRES Lot 33 (Sec 1)' vs HCAD 'TR 33C': no se confirma que el lote esté subdividido ni que RP-2021-515581 cubra solo el tracto 33C (inferred)",
+      "D/T antiguos sobre Lot 33 (1962, 1979, 2000) sin liberación vista vs modelo con liens que sobreviven = 0; probablemente extinguidos por las ejecuciones fiscales de 2016/2021 pero sin imagen: bandera, no hecho",
+      "Título del dueño depende de dos ventas fiscales encadenadas (2016 y 2021) cuyos juicios no se han leído; posible defecto de citación en alguna",
+      "Valor HCAD $62,501 vs anterior $43,092 (+45%, ~$12.3/sf vs ~$3.5/sf de la calibración del 1-dic) infla el techo $43,772; cierre esperado $31,688 (0.507) vs $8,817 (prima)",
+      "Apertura $8,104 mayor que el total adeudado $6,554 sin desglose",
+      "Review previa decía que el índice por 'RODRIGUEZ JORGE' devolvió 0 filas; la sección title vigente ya trae 7 instrumentos por descripción, así que esa observación está superada"
     ],
     "conditions_to_buy": [
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (TR 33C ARCHER ACRES SEC 1), no solo por nombre (el indice por nombre subestima), con imagenes de cada instrumento y por las escrituras 2021-RP-2021-515581 / 2016-0539048",
-      "Explicar apertura $8,103.62 vs deuda $6,553.67 (desglose de costas)",
-      "Verificar acceso legal, linderos del tract 33C y restricciones; techo teorico, sin comparables",
-      "Confirmar cola de impuestos heredada ($915.80 estimada) con estado de cuenta nuevo",
-      "Confirmar el dia de la venta (en la sala/Constable) que la propiedad no este CANCELADA: el sitio web del condado no muestra cancelaciones",
-      "Attorney review recommended: leer demandados y citacion del cause en hcdistrictclerk.com (login) y bancarrota en PACER (legal esta bloqueado)"
+      "Leer imagen de RP-2021-515581 y RP-2016-539048: confirmar la descripción exacta (¿Tr 33C?), que cubren este predio y la validez de la cadena fiscal; attorney review recommended",
+      "Confirmar con el Clerk si Lot 33 está subdividido en tractos A/B/C y que el tracto 33C corresponde al polígono de ~5,122 sf",
+      "Confirmar liberación o extinción de los D/T 1962 (B489511), 1979 (G219393) y 2000 (U436312) mediante las escrituras fiscales de 2016/2021",
+      "Confirmar demandados y citación del cause 202596802 en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; ventana TRCP 329 abierta hasta 2028-08-07 si hubo publicación",
+      "Comparables propios (el salto de valor HCAD +45% no es un precio); la apertura no es tope de puja; pedir desglose de apertura vs deuda",
+      "Verificar acceso, linderos y zonificación/restricciones para dúplex (lote ~52x100 ft) y estado de cuenta actualizado de impuestos (2026 vence el 31-ene-2027)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

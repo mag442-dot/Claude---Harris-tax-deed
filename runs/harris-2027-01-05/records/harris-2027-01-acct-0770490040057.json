@@ -426,6 +426,11 @@
       "agent": "title",
       "item": "Leer imagen del lien CITY OF HOUSTON RP-2025-356866 (cclerk) y confirmar estado corporativo de WORTHLESS LOT INC (SOS)",
       "why": "Imagenes requieren pago/login; determinar monto/tipo y si sobrevive"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Pedir payoff del lien CITY OF HOUSTON RP-2025-356866 y resolver el eslabon 1961 de la cadena (abstract)",
+      "why": "lien sin cuantificar y hueco de cadena"
     }
   ],
   "title": {
@@ -626,24 +631,25 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Techo teorico $42,386 contra apertura $16,616 (27% del valor de $61,013) y cierre esperado $30,934; lote 62 x 130 ft en zona X, Houston, sin homestead. Frena un LIEN de la Ciudad (RP-2025-356866, 09/09/2025) cuya Desc coincide con Lot 57 Block 4 FONTAINE PLACE y que el modelo trata como cero, y que el dueno es una empresa (Worthless Lot Inc) con legal bloqueado. Attorney review recommended.",
+    "decision": "VIGILAR",
+    "rationale": "Lote de 62 x 130 ft (8,041 sf GIS), zona X, sin homestead, valor HCAD $61,013 y techo teorico $42,386. Hecho decisivo 1: hay un lien de la Ciudad de Houston RP-2025-356866 (09/2025), sin release visible, atribuido por nombre y descripcion legal, que el modelo supone en cero y que probablemente sobrevive. Hecho decisivo 2: la cadena de titulo tiene un eslabon faltante en el indice (1961 Jones J S -> Ludtke) y el dueno es una corporacion (Worthless Lot Inc) cuyo estado en SOS y la citacion estan sin verificar (legal bloqueado). Hueco en cadena mas lien sin cuantificar justifican VIGILAR hasta resolver ambos. Attorney review recommended.",
     "bid_ceiling": 42385.56,
     "all_in_cost_estimate": 37014.87,
     "contradictions": [
-      "LIEN de la Ciudad RP-2025-356866 coincide con la descripcion legal y fue registrado antes de la sentencia (09/03/2026); el modelo de costos tiene 'liens NO CUANTIFICADO' (cero): si sobrevive, el techo esta sobrestimado.",
-      "La busqueda por nombre 'WORTHLESS LOT' solo devolvio el LIEN; la escritura de 2013 (2013-0443465) no aparece: el indice por nombre es incompleto.",
-      "La apertura ($16,616) es 27% mayor que el total adeudado ($13,036)."
+      "Lien CITY OF HOUSTON RP-2025-356866 (09/09/2025), atribuido por nombre + descripcion legal y anterior a la sentencia (09/03/2026), vs. all_in_costs.liens_que_sobreviven = 'NO CUANTIFICADO' (cero): el techo $42,386 y el all-in $37,015 estan sobrestimados por el monto del lien si sobrevive. Fue registrado despues de iniciarse la demanda (cause 2023), lo que no aclara si la Ciudad es parte.",
+      "Hueco en la cadena: el indice no muestra el eslabon 1961 JONES J S -> LUDTKE (B432077 -> B432151); el vesting completo es inferred.",
+      "Fechas de escritura: HCAD 08/23/2013 vs indice del Clerk 08/29/2013 para 2013-0443465.",
+      "El release 1966 (C245536) de la D/T 1962 se vincula solo por indice sin imagen y sin confirmar volumen/pagina: la liberacion es inferred, no verified.",
+      "Apertura $16,616 es 27% mayor que el total adeudado $13,036 (~$3,580 sin explicar)."
     ],
     "conditions_to_buy": [
-      "Confirmar el dia de la venta (2027-01-05) que la venta no este cancelada: el sitio web del condado no muestra cancelaciones; revisar la lista fisica del Constable en la sala.",
-      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (lote/bloque), no por nombre: la busqueda por nombre subestima, y abrir las imagenes de cada instrumento (attorney review recommended).",
-      "Leer RP-2025-356866 (imagen), obtener saldo y confirmar si el lien se extingue con la venta o hay que pagarlo (sumar al costo).",
-      "Explicar por que la apertura ($16,616) es mayor que el total adeudado en el estado de cuenta ($13,036): costas/honorarios de la demanda u otros anos; pedir el desglose al Constable/abogado del condado.",
-      "Confirmar estado activo de Worthless Lot Inc (SOS Texas) y como fue citada.",
-      "Pedir estado de cuenta de impuestos actualizado el dia de la venta (las penalidades crecen y la cola 2026 es solo un proxy).",
-      "Verificar en sitio ocupacion/mejoras, acceso, linderos y restricciones del lote."
+      "Leer la imagen de RP-2025-356866 y obtener payoff de la Ciudad de Houston; restar del techo.",
+      "Resolver el eslabon 1961 JONES J S -> LUDTKE (title company/abstract) y leer la imagen del deed 20130443465 y del release C245536 (attorney review recommended).",
+      "Confirmar estado activo de Worthless Lot Inc en SOS/Comptroller y como fue citada; Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Confirmar si la Ciudad es parte en la sentencia 202331817 (si no, el lien sobrevive).",
+      "Pedir al Constable/abogado del condado el desglose de por que la apertura ($16,616) supera el total adeudado ($13,036): costas, honorarios u otros anos. La apertura no es tope de puja.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta y presupuestar el recibo 2026 (vence 31-ene-2027); la cola de $1,153 es solo un proxy.",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala."
     ]
   }
 }

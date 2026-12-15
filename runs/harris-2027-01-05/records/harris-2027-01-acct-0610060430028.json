@@ -361,6 +361,11 @@
       "agent": "title",
       "item": "Confirmar identidad de los T/L del IRS (RP 20150468984, 20130053543, 20070230642, Z378088, W238683) leyendo imagenes: nombre completo/direccion vs 8822 PARKCREST FOREST DR; y leer Y750573",
       "why": "el indice no trae direccion; imagenes no leidas"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Confirmar identidad del deudor de los T/L del IRS (Jones Christopher A) y leer Y750573 y sucesiones Word en cclerk",
+      "why": "bandera material no atribuible con el índice"
     }
   ],
   "title": {
@@ -569,24 +574,26 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Lote baldío de 9,250 sf en 6013 W Montgomery Rd, FEMA zona X sin floodway, sin homestead, contiguo a la cuenta 0610060430029 (misma causa 202514007). Apertura $7,394 (6.4% del valor HCAD de $115,209), cola de impuestos del comprador ~$5,408 y techo teórico $80,348 sin comparables. El índice del Clerk por nombre 'JONES CHRISTOPHER' trae 30 filas de otras personas y ninguna con la descripción del lote; incluye un A/J (Midland Credit, 2026) y un REL del IRS (2025) que solo son banderas si el deudor es el mismo, lo cual no está confirmado. Attorney review recommended.",
+    "rationale": "Lote baldío de 9,250 sf en 6013 W Montgomery Rd, FEMA X 100%, sin floodway, sin homestead, contiguo a la 0610060430029 (misma causa 202514007). Los dos hechos decisivos: título de registro limpio por descripción (único instrumento W/D Y750573 de 2005 a JONES CHRISTOPHER A, sin D/T, HOA ni L/P) y cinco T/L del IRS (2002-2015) más dos liens del Estado con el nombre exacto del dueño, sin liberación del IRS vista; como la identidad no está confirmada son banderas y no hechos, pero son materiales y el modelo los supone en cero. El techo de $80,348 sale de un valor HCAD (~$12.5/sf) sin comparables, 7x por encima del cierre por prima. Legal sigue bloqueado: COMPRA FUERTE no permitido; attorney review recommended.",
     "bid_ceiling": 80348.37,
     "all_in_cost_estimate": 69571.67,
     "contradictions": [
-      "Título: 30 filas por nombre 'JONES CHRISTOPHER' y 0 con Desc HIGHLAND HEIGHTS ANNEX: el índice por nombre no identifica el predio; el modelo supone liens que sobreviven = 0 pese a un A/J (RP-2026-14709) y un LIEN/REL del IRS sin atribuir",
-      "Dos cuentas de la misma causa con nombres distintos (JONES CHRISTOPHER A desde 2005 aquí; JONES CHRIS desde 2012 en la 0029): no confirmado que ambos fueron demandados/citados",
-      "Cierre esperado $58,411 (0.507 x valor) vs $8,045 (apertura x 1.088): 7x; el techo de $80,348 es teórico",
-      "Total adeudado y cola idénticos a la cuenta 0029 ($9,737.68 / $5,408.38): verificar que no se doble cuenten al evaluar ambas",
-      "Apertura ($7,394) es menor que el total adeudado ($9,738) por los impuestos post-sentencia ($3,158) que el comprador hereda; confirmar que el modelo los incluye una sola vez (cola $5,408 sí los incluye)"
+      "Modelo con liens que sobreviven = 0 ('NO CUANTIFICADO') vs 5 T/L del IRS (2002-2015) y liens del Estado con el nombre exacto del dueño 'JONES CHRISTOPHER A' (dueño del lote desde 2005, así que los T/L posteriores a 2005 atarían el lote si es el mismo deudor); identidad no confirmada (homónimo en Inwood North, co-deudora Lucia P Jones)",
+      "Vendedores de Y750573 incluyen sucesiones (WORD DAVID L SR EST, WORD VIVIAN M EST): cadena de herencia previa a 2005 no leída",
+      "Dos cuentas de la misma causa con nombres distintos (JONES CHRISTOPHER A aquí, JONES CHRIS en la 0029): no confirmado que ambos fueron citados",
+      "Cierre esperado $58,411 (0.507 x valor) vs $8,045 (apertura x 1.088): 7x; valor ~$12.5/sf vs ~$3.5/sf del lote vendido el 1-dic",
+      "Cola y total idénticos a la 0029 ($9,737.68 / $5,408.38): evitar doble conteo si se compran ambas; apertura $7,394 menor que el total adeudado $9,738 por los impuestos 2025 post-sentencia",
+      "Review previa citaba 30 filas por nombre, un A/J Midland Credit 2026 y un REL del IRS 2025; la sección title vigente no los contiene (son de otro predio o de la búsqueda cruda): esas referencias quedan descartadas por no atribuibles"
     ],
     "conditions_to_buy": [
-      "Leer el índice del Clerk (RP) por DESCRIPCIÓN LEGAL con imágenes, no solo por nombre: buscar por TR 28 BLK 43 HIGHLAND HEIGHTS ANNEX SEC 6; confirmar si el A/J de Midland Credit y el REL del IRS son del mismo Christopher A. Jones y si afectan el predio; attorney review recommended",
-      "Confirmar demandados y tipo de citación en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; si hubo citación por publicación, la ventana TRCP 329 sigue abierta hasta 2 años después de la sentencia",
-      "Confirmar plazo y prima de redención para predio sin homestead con abogado (el dueño puede redimir tras la venta)",
-      "Explicar la apertura ($7,394) frente al valor ($115,209); obtener comparables o criterio propio antes de pasar de la apertura",
-      "Confirmar zonificación/restricciones (W Montgomery Rd) y decidir si se compra junto con 0610060430029",
-      "Confirmar el día de la venta que no esté cancelada (las cancelaciones solo se ven en la lista física de la sala; el sitio web del condado no las muestra)",
-      "Confirmar apertura final el día de la venta y pedir estado de cuenta de impuestos actualizado (la cola crece con penalidades; el impuesto 2026 vence el 31-ene-2027)"
+      "Leer imágenes de los T/L del IRS (W238683, Z378088, 20070230642, 20130053543, 20150468984) y de los liens del Estado: confirmar si el deudor es el dueño; si es el mismo y no hay liberación, pedir payoff/certificado y sumar al costo; attorney review recommended por posible redención del IRS (120 días)",
+      "Leer Y750573 y la cadena de las sucesiones Word (affidavits of heirship) para confirmar que el vendedor tenía título",
+      "Confirmar demandados y citación del cause 202514007 en hcdistrictclerk.com (login de Miguel) y bancarrota en PACER; ventana TRCP 329 abierta hasta 2027-12-15 si hubo publicación",
+      "Confirmar plazo y prima de redención para predio sin homestead con abogado",
+      "Obtener comparables propios; la apertura no es tope de puja y el techo teórico $80,348 no es una meta",
+      "Verificar zonificación/restricciones y decidir si se compra junto con la 0610060430029",
+      "Pedir estado de cuenta de impuestos actualizado (el impuesto 2026 vence el 31-ene-2027)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

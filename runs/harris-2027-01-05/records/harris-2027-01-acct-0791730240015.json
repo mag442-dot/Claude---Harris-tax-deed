@@ -407,6 +407,11 @@
       "agent": "title",
       "item": "Leer imagen del lien CITY OF HOUSTON V748516 (film 551192102) y localizar el deed de vesting de SOUTH MAIN PLAZA Lt 15 Blk 24 (title company/abstract)",
       "why": "El deed no aparece en el indice; imagenes requieren pago/login"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Conseguir abstract para el deed de vesting de Lt 15 Blk 24 South Main Plaza y payoff del lien V748516",
+      "why": "deed no aparece en el indice"
     }
   ],
   "title": {
@@ -606,23 +611,26 @@
     }
   },
   "review": {
-    "decision": "CONDICIONAL",
-    "rationale": "Lote baldio sin homestead, con dueno individual desde 1988, FEMA X (0% SFHA) y techo teorico $78,874 sobre un valor HCAD de $108,750. Los dos hechos decisivos: legal esta bloqueado (demandados, citacion y bancarrota sin leer) y el indice del Clerk por nombre devolvio 0 filas, que no prueba ausencia de gravamenes. Es la propiedad mas limpia de este grupo pero solo CONDICIONAL hasta leer por descripcion legal y verificar citacion. Duplex no evaluado (faltan costo de construccion, restricciones y topografia). Attorney review recommended.",
-    "contradictions": [
-      "Indice del Clerk por nombre 'GUZMAN AUGUSTINE' = 0 filas como grantee y grantor pese a dueno desde 1988: el indice por nombre subestima; no se puede decir que no hay gravamenes.",
-      "Apertura $20,604 es mayor que el total adeudado $17,059 (diferencia ~$3,545 sin explicar: costas/honorarios?).",
-      "Cierre esperado por razon (0.507 x valor) = $55,136 vs por prima = $22,417 (2.5x de diferencia); el all-in usa $55,136, sin comparables ni respaldo de mercado. bid_ceiling y all_in_cost_estimate se copian tal cual; son teoricos."
-    ],
+    "decision": "VIGILAR",
+    "rationale": "Lote baldio de ~60 x 125 ft (7,478 sf), zona X, sin homestead, valor HCAD $108,750 y techo teorico $78,874 (cierre esperado por razon $55,136 vs $22,417 por prima, 2.5x de diferencia). Hecho decisivo 1: el deed de vesting NO aparece en el indice (unknown); solo se ve un lien de la Ciudad V748516 de 2002 contra el dueno, lo que deja un hueco de titulo (HCAD dice dueno desde 1988). Hecho decisivo 2: ese lien de 24 anos sin liberacion visible no esta en el costo (cero) y su efecto es desconocido; legal sigue bloqueado. Hueco de cadena y lien sin cuantificar llevan a VIGILAR. Attorney review recommended.",
     "bid_ceiling": 78874.1,
     "all_in_cost_estimate": 62550.02,
+    "contradictions": [
+      "Lien CITY OF HOUSTON V748516 (2002), sin release visible y atribuido por nombre + descripcion, vs. all_in_costs.liens_que_sobreviven = 'NO CUANTIFICADO' (cero): techo $78,874 y all-in $62,550 no lo incluyen.",
+      "HCAD marca dueno desde 01/02/1988 y deeds_recorded vacio, pero el indice del Clerk no muestra ningun deed de vesting: record title vs dueno demandado no confirmado (hueco).",
+      "Cierre esperado por razon $55,136 vs por prima $22,417 (2.5x): el all-in descansa en un ratio sin comps; el techo $78,874 es teorico y no es una puja recomendada.",
+      "Busqueda por Block 24 llego al tope de 200 filas: cobertura incompleta, por lo que 'sin federal/HOA' es inferred.",
+      "Apertura $20,604 es 21% mayor que el total adeudado $17,059 (~$3,545 sin explicar)."
+    ],
     "conditions_to_buy": [
-      "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended)",
-      "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
-      "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
-      "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
-      "Confirmar por visita al sitio que el lote esta vacio, con acceso legal, y leer restricciones de South Main Plaza (dupleks permitido?)",
-      "Verificar identidad del dueno (Augustine Guzman, dueno desde 1988): edad/fallecimiento/herederos y direccion de correo distinta (8518 Kempwood) posible residencia",
-      "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+      "Localizar el deed de vesting de Lt 15 Blk 24 South Main Plaza (title company/abstract) y confirmar que el dueno demandado es el dueno de record.",
+      "Leer la imagen del lien V748516 (film 551192102), pedir payoff a la Ciudad y confirmar si sobrevive; restar del techo (attorney review recommended).",
+      "Leer demandados, metodo de citacion y bancarrota (hcdistrictclerk.com y PACER requieren login de Miguel); si hubo citacion por publicacion, la ventana TRCP 329 sigue abierta (attorney review recommended).",
+      "Verificar vivo/fallecido del dueno (Augustine Guzman, dueno desde 1988; correo en 8518 Kempwood): affidavit of heirship y herederos.",
+      "Leer restricciones de South Main Plaza y verificar en sitio vacante, acceso y linderos.",
+      "Pedir al Constable/abogado del condado el desglose de por que la apertura ($20,604) supera el total adeudado ($17,059): costas, honorarios u otros anos. La apertura no es tope de puja.",
+      "Pedir estado de cuenta de impuestos actualizado el dia de la venta y presupuestar el recibo 2026 (vence 31-ene-2027); la cola de $1,760 es solo un proxy.",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala."
     ]
   }
 }
