@@ -408,35 +408,131 @@
       "agent": "legal",
       "item": "Buscar bancarrota de GARCIA JUAN GALEANA (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen del lien CITY OF HOUSTON 20140029554 (film RP090301738) y del deed 20110297717 en cclerk (imagenes requieren pago/login)",
+      "why": "Indice sin imagenes; determinar tipo de lien (nuisance/demolicion), monto y si sobrevive; confirmar si el deed 2011 es tax deed"
+    },
+    {
+      "agent": "title",
+      "item": "Confirmar fallecimiento/herederos y casa movil (TDHCA mhweb) si se requiere",
+      "why": "No verificable en indice"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "20140029554 | 01/23/2014 | LIEN | Grantor: CITY OF HOUSTON Grantee: GARCIA JUAN GALEANA | Desc: LIBERTY ROAD MANOR Sec: 3 Lot: 7 Block: 7 | film RP090301738",
+        "20110297717 | 07/20/2011 | DEED | Grantor: GRAYS CASSIE MAE ETAL; HARRIS COUNTY ETAL; JONES KEN CONST ETAL; WEATHERBY CASSIE ETAL; WEATHERSBY CASSIE M ETAL Grantee: GARCIA JUAN GALEANA | Desc: LIBERTY ROAD MANOR Sec: 3 Lot: 7 Block: 7 | film RP078200127"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GARCIA JUAN')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Corrige la busqueda previa 'GARCIA JUAN' (0 filas, truncada/orden de nombre); con nombre completo si hay filas. Solo indice del County Clerk, sin leer imagen"
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GARCIA JUAN')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "'GARCIA JUAN GALEANA' como grantor: 0 filas; Solo indice del County Clerk, sin leer imagen"
     },
     "rp_type_counts": {
-      "value": {},
+      "value": {
+        "LIEN": 1,
+        "DEED": 1
+      },
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GARCIA JUAN')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'GARCIA JUAN')",
+      "value": "2 instrumentos como grantee (deed 2011 + lien municipal 2014), 0 como grantor. Busquedas 'GARCIA JUAN G' (105/106 filas, homonimos) no atribuidas.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GARCIA JUAN')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "vesting_deed": {
+      "value": "20110297717 | 07/20/2011 | DEED (grantors: GRAYS CASSIE MAE, WEATHERBY/WEATHERSBY CASSIE M, HARRIS COUNTY, JONES KEN CONST) -> GARCIA JUAN GALEANA | LIBERTY ROAD MANOR Sec 3 Lt 7 Blk 7 | film RP078200127. Patron consistente con tax resale deed (el condado/taxing units como grantors); precedido por 20100187736 (05/07/2010, DEED con CITY OF HOUSTON/HARRIS COUNTY TRE/NORTH FOREST ISD como grantors y grantees, probable tax-sale deed a los taxing units). Record title coincide con el dueno gravado (GARCIA JUAN GALEANA).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Tipo exacto (tax resale deed) NO confirmado sin imagen"
+    },
+    "mortgages": {
+      "value": "Ninguna deed of trust / mortgage ni release hallada por descripcion (Sec 3 Lot 7 Blk 7) ni por nombre completo del dueno desde 2011. Busquedas anteriores a 2008 y variantes de ortografia: sin filas adicionales para este lote.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Ausencia en indice no es prueba; confirmar leyendo imagen/title commitment"
+    },
+    "liens_federal": {
+      "value": "Ninguno hallado (IRS/DOJ/US) en nombre completo 'GARCIA JUAN GALEANA' ni por descripcion. Homonimos 'GARCIA JUAN G' no atribuidos (sin segundo nombre/direccion).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Identidad no confirmable para homonimos"
+    },
+    "liens_city_county": {
+      "value": [
+        {
+          "instrument": "20140029554",
+          "filed": "01/23/2014",
+          "creditor": "CITY OF HOUSTON",
+          "debtor_as_written": "GARCIA JUAN GALEANA",
+          "legal": "LIBERTY ROAD MANOR Sec 3 Lot 7 Blk 7",
+          "release": "No se ve release en el indice para este lote (otros releases de CITY OF HOUSTON en la subdivision son de otras secciones/lotes y no se atribuyen)",
+          "age_years": 12.9
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Lien municipal (tipo LIEN, tipicamente nuisance/demolicion/pasto). Identidad confirmada por nombre completo + descripcion legal. Sin liberar en indice -> puede sobrevivir a la venta; confirmar si la Ciudad es parte en la sentencia 202257619. No concluir expirado."
+    },
+    "liens_hoa_lispendens": {
+      "value": "Sin HOA lien, lis pendens ni A/J en el indice para este lote/dueno.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "title_summary": {
+      "value": "Vesting: DEED 20110297717 (07/20/2011) a GARCIA JUAN GALEANA; coincide con dueno HCAD. Sin deeds of trust. Un lien CITY OF HOUSTON 20140029554 (2014) sin liberacion visible -> posible gravamen superviviente; sin liens federales. Todo desde indice, sin imagenes.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GARCIA JUAN GALEANA' grantee/grantor + descripcion LIBERTY ROAD MANOR Sec 3 Lot 7 Block 7, variantes LIBERTY RD MANOR / LIBERTY)",
+      "retrieved_at": "2026-12-15",
+      "note": "Verificar imagenes de 20110297717 y 20140029554"
+    },
+    "child_support_liens": {
+      "value": "No se buscaron en el indice RP (los gravamenes de manutencion de menores se registran en AG/Child Support, no en el RP); sin hallazgos en RP por nombre 'GARCIA JUAN GALEANA'",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Verificar en OAG/DR si se requiere"
+    },
+    "restrictions": {
+      "value": "No se leyo ninguna restriccion/CC&R; el indice por descripcion no mostro instrumentos tipo RESTR para la subdivision en las busquedas hechas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "tdhca_status": {
+      "value": "Terreno baldio (HCAD building_sqft 0, sin mejoras): TDHCA mhweb no consultado; no aplica salvo que haya casa movil no registrada",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "HCAD real_acct: building_sqft 0; no se consulto mhweb"
+    },
+    "owner_deceased_heirs": {
+      "value": "Dueno es persona natural: no se vio affidavit of heirship ni muerte en el indice con la busqueda hecha; no concluyente",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
     }
   },
   "valuation": {

@@ -1,539 +1,628 @@
 {
- "property_id": "harris-2027-01-acct-0791730240015",
- "sale_id": "harris-2027-01-05",
- "county": "Harris",
- "address": "6415 OBAN ST HOUSTON 77085",
- "account_no": "0791730240015",
- "cause_no": "202525783",
- "intake": {
-  "opening_bid": {
-   "value": 20603.66,
-   "status": "verified",
-   "source": "candidatos.csv (scout)",
-   "retrieved_at": "2026-12-15"
-  },
-  "scout_notes": {
-   "value": "Precinct 7; tipo SALE; sale# 11; sentencia 07/27/2026; anios_en_sentencia 2017 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
-   "status": "verified",
-   "source": "candidatos.csv (scout)",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_site_address": {
-   "value": "6415 OBAN ST, HOUSTON, 77085",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_owner": {
-   "value": "GUZMAN AUGUSTINE (1.0000%)",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_mailing_address": {
-   "value": "8518 KEMPWOOD DR, HOUSTON, TX, 77080-4316",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_state_class": {
-   "value": "C1",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_sqft": {
-   "value": "7500",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_acres": {
-   "value": "0.1722",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_building_sqft": {
-   "value": "0",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_year_improved": {
-   "value": "",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_value": {
-   "value": "108750",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_building_value": {
-   "value": "0",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_market_value": {
-   "value": "108750",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_prior_market_value": {
-   "value": "90000",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_exemptions": {
-   "value": "none on roll",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_homestead_on_roll": {
-   "value": "no",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_detail": {
-   "value": "Res Vacant Table Value 7500.0000xSF $108750",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_buildings": {
-   "value": "",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_deeds_recorded": {
-   "value": "",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_legal": {
-   "value": "LT 15 BLK 24 SOUTH MAIN PLAZA",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_owner_since": {
-   "value": "01/02/1988",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "tax": {
-  "delinquent_by_year": {
-   "value": [
-    {
-     "year": 2017,
-     "tax": 615.8,
-     "penalties_interest": 732.79,
-     "collection_penalty": 269.72,
-     "total": 1618.31
+  "property_id": "harris-2027-01-acct-0791730240015",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "6415 OBAN ST HOUSTON 77085",
+  "account_no": "0791730240015",
+  "cause_no": "202525783",
+  "intake": {
+    "opening_bid": {
+      "value": 20603.66,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2018,
-     "tax": 262.8,
-     "penalties_interest": 281.19,
-     "collection_penalty": 108.8,
-     "total": 652.79
+    "scout_notes": {
+      "value": "Precinct 7; tipo SALE; sale# 11; sentencia 07/27/2026; anios_en_sentencia 2017 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2019,
-     "tax": 817.28,
-     "penalties_interest": 776.43,
-     "collection_penalty": 298.97,
-     "total": 1892.68
+    "hcad_site_address": {
+      "value": "6415 OBAN ST, HOUSTON, 77085",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2020,
-     "tax": 809.79,
-     "penalties_interest": 672.13,
-     "collection_penalty": 278.19,
-     "total": 1760.11
+    "hcad_owner": {
+      "value": "GUZMAN AUGUSTINE (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2021,
-     "tax": 1005.09,
-     "penalties_interest": 713.61,
-     "collection_penalty": 322.1,
-     "total": 2040.8
+    "hcad_mailing_address": {
+      "value": "8518 KEMPWOOD DR, HOUSTON, TX, 77080-4316",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2022,
-     "tax": 949.55,
-     "penalties_interest": 560.24,
-     "collection_penalty": 283.59,
-     "total": 1793.38
+    "hcad_state_class": {
+      "value": "C1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2023,
-     "tax": 1390.22,
-     "penalties_interest": 653.41,
-     "collection_penalty": 381.57,
-     "total": 2425.2
+    "hcad_land_sqft": {
+      "value": "7500",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2024,
-     "tax": 1443.73,
-     "penalties_interest": 505.31,
-     "collection_penalty": 361.46,
-     "total": 2310.5
+    "hcad_acres": {
+      "value": "0.1722",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2025,
-     "tax": 1759.68,
-     "penalties_interest": 404.72,
-     "collection_penalty": 400.86,
-     "total": 2565.26
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "108750",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "108750",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "90000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Vacant Table Value 7500.0000xSF $108750",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 15 BLK 24 SOUTH MAIN PLAZA",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "01/02/1988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     }
-   ],
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15",
-   "note": "statement as of 12/15/2026"
   },
-  "total_due_all_years": {
-   "value": 17059.03,
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15"
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2017,
+          "tax": 615.8,
+          "penalties_interest": 732.79,
+          "collection_penalty": 269.72,
+          "total": 1618.31
+        },
+        {
+          "year": 2018,
+          "tax": 262.8,
+          "penalties_interest": 281.19,
+          "collection_penalty": 108.8,
+          "total": 652.79
+        },
+        {
+          "year": 2019,
+          "tax": 817.28,
+          "penalties_interest": 776.43,
+          "collection_penalty": 298.97,
+          "total": 1892.68
+        },
+        {
+          "year": 2020,
+          "tax": 809.79,
+          "penalties_interest": 672.13,
+          "collection_penalty": 278.19,
+          "total": 1760.11
+        },
+        {
+          "year": 2021,
+          "tax": 1005.09,
+          "penalties_interest": 713.61,
+          "collection_penalty": 322.1,
+          "total": 2040.8
+        },
+        {
+          "year": 2022,
+          "tax": 949.55,
+          "penalties_interest": 560.24,
+          "collection_penalty": 283.59,
+          "total": 1793.38
+        },
+        {
+          "year": 2023,
+          "tax": 1390.22,
+          "penalties_interest": 653.41,
+          "collection_penalty": 381.57,
+          "total": 2425.2
+        },
+        {
+          "year": 2024,
+          "tax": 1443.73,
+          "penalties_interest": 505.31,
+          "collection_penalty": 361.46,
+          "total": 2310.5
+        },
+        {
+          "year": 2025,
+          "tax": 1759.68,
+          "penalties_interest": 404.72,
+          "collection_penalty": 400.86,
+          "total": 2565.26
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 17059.03,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 1759.68,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 1759.68,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "GUZMAN AUGUSTINE 8518 KEMPWOOD DR HOUSTON TX 77080 6415 OBAN ST LT 15 BLK 24 SOUTH MAIN PLAZA",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
+      "retrieved_at": "2026-12-15"
+    }
   },
-  "taxes_in_judgment": {
-   "value": [
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15",
-   "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.480449,
+        "lat": 29.61507
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 7478,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~60 x 125 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
   },
-  "post_judgment_taxes": {
-   "value": 0,
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15"
+  "legal": {
+    "sale_type": {
+      "value": "SALE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202525783",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "07/27/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-07-27: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
   },
-  "current_year_estimate": {
-   "value": 1759.68,
-   "status": "inferred",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15",
-   "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
-  },
-  "buyer_tax_tail_estimate": {
-   "value": 1759.68,
-   "status": "inferred",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15",
-   "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
-  },
-  "assessed_owner_county": {
-   "value": "GUZMAN AUGUSTINE 8518 KEMPWOOD DR HOUSTON TX 77080 6415 OBAN ST LT 15 BLK 24 SOUTH MAIN PLAZA",
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15"
-  },
-  "appraised_value_county": {
-   "value": null,
-   "status": "unknown",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0791730240015",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "physical": {
-  "parcel_centroid": {
-   "value": {
-    "lon": -95.480449,
-    "lat": 29.61507
-   },
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
-   "retrieved_at": "2026-12-15"
-  },
-  "lot_sqft_gis": {
-   "value": 7478,
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
-   "retrieved_at": "2026-12-15",
-   "note": "area del poligono (aprox.); compara con HCAD land_ar"
-  },
-  "lot_dimensions_est": {
-   "value": "~60 x 125 ft (rectangulo minimo rotado)",
-   "status": "inferred",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0791730240015)",
-   "retrieved_at": "2026-12-15",
-   "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
-  },
-  "fema_effective_zone": {
-   "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15",
-   "note": "zona con mayor area dentro del predio (NFHL efectivo)"
-  },
-  "fema_zone_shares": {
-   "value": {
-    "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
-   },
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15",
-   "note": "% del area del predio por zona"
-  },
-  "fema_sfha_pct": {
-   "value": 0.0,
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "floodway": {
-   "value": "no",
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "floodway_pct": {
-   "value": 0.0,
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "parcel_city": {
-   "value": "CITY OF HOUSTON",
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "legal": {
-  "sale_type": {
-   "value": "SALE",
-   "status": "verified",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "cause_no": {
-   "value": "202525783",
-   "status": "verified",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "judgment_date": {
-   "value": "07/27/2026",
-   "status": "verified",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "redemption_or_new_trial_risk": {
-   "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-07-27: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
-   "status": "inferred",
-   "source": "calculo propio sobre lista oficial",
-   "retrieved_at": "2026-12-15",
-   "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
-  },
-  "redemption_note": {
-   "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
-   "status": "inferred",
-   "source": "inferido de HCAD jur_exempt",
-   "retrieved_at": "2026-12-15",
-   "note": "No es asesoria legal: attorney review recommended"
-  },
-  "tax_suit_defendants": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://www.hcdistrictclerk.com",
-   "retrieved_at": "2026-12-15",
-   "note": "hcdistrictclerk.com requiere login"
-  },
-  "service_method": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://www.hcdistrictclerk.com",
-   "retrieved_at": "2026-12-15",
-   "note": "hcdistrictclerk.com requiere login"
-  },
-  "bankruptcy": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://pacer.uscourts.gov",
-   "retrieved_at": "2026-12-15",
-   "note": "PACER requiere cuenta"
-  },
-  "legal_summary": {
-   "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
-   "status": "inferred",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "human_blockers": [
-  {
-   "agent": "legal",
-   "item": "Leer demandados y citacion del cause 202525783 en hcdistrictclerk.com (login)",
-   "why": "requiere login/cuenta"
-  },
-  {
-   "agent": "legal",
-   "item": "Buscar bancarrota de GUZMAN AUGUSTINE (1.0000%) en PACER",
-   "why": "requiere login/cuenta"
-  },
-  {
-   "agent": "reviewer",
-   "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
-   "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
-  }
- ],
- "title": {
-  "rp_hits_grantee": {
-   "value": [],
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GUZMAN AUGUSTINE')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  },
-  "rp_hits_grantor": {
-   "value": [],
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GUZMAN AUGUSTINE')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  },
-  "rp_type_counts": {
-   "value": {},
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GUZMAN AUGUSTINE')",
-   "retrieved_at": "2026-12-15"
-  },
-  "rp_summary": {
-   "value": "0 instruments as grantee, 0 as grantor (index, name 'GUZMAN AUGUSTINE')",
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'GUZMAN AUGUSTINE')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  }
- },
- "valuation": {
-  "value_base": {
-   "value": 108750.0,
-   "status": "inferred",
-   "source": "HCAD real_acct.txt tot_mkt_val",
-   "retrieved_at": "2026-12-15",
-   "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
-  },
-  "value_low": {
-   "value": null,
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "sin comparables no se inventa rango"
-  },
-  "value_high": {
-   "value": null,
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "sin comparables no se inventa rango"
-  },
-  "comps": {
-   "value": [],
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "no accesibles desde este entorno"
-  },
-  "expected_close_from_ratio": {
-   "value": 55136.25,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
-  },
-  "expected_close_from_premium": {
-   "value": 22416.78,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "apertura x 1.088 (benchmark del playbook)"
-  },
-  "all_in_costs": {
-   "value": {
-    "puja_esperada": 55136.25,
-    "impuestos_que_hereda": 1759.68,
-    "quiet_title_supuesto": 4000,
-    "cierre_supuesto": 1654.09,
-    "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
-   },
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
-  },
-  "all_in_cost_at_expected_close": {
-   "value": 62550.02,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15"
-  },
-  "bid_ceiling": {
-   "value": 78874.1,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
-  },
-  "margin_at_expected_close": {
-   "value": 0.739,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
-  },
-  "exit_strategy_used": {
-   "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "review": {
-  "decision": "CONDICIONAL",
-  "rationale": "Lote baldio sin homestead, con dueno individual desde 1988, FEMA X (0% SFHA) y techo teorico $78,874 sobre un valor HCAD de $108,750. Los dos hechos decisivos: legal esta bloqueado (demandados, citacion y bancarrota sin leer) y el indice del Clerk por nombre devolvio 0 filas, que no prueba ausencia de gravamenes. Es la propiedad mas limpia de este grupo pero solo CONDICIONAL hasta leer por descripcion legal y verificar citacion. Duplex no evaluado (faltan costo de construccion, restricciones y topografia). Attorney review recommended.",
-  "contradictions": [
-   "Indice del Clerk por nombre 'GUZMAN AUGUSTINE' = 0 filas como grantee y grantor pese a dueno desde 1988: el indice por nombre subestima; no se puede decir que no hay gravamenes.",
-   "Apertura $20,604 es mayor que el total adeudado $17,059 (diferencia ~$3,545 sin explicar: costas/honorarios?).",
-   "Cierre esperado por razon (0.507 x valor) = $55,136 vs por prima = $22,417 (2.5x de diferencia); el all-in usa $55,136, sin comparables ni respaldo de mercado. bid_ceiling y all_in_cost_estimate se copian tal cual; son teoricos."
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202525783 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de GUZMAN AUGUSTINE (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
+      "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen del lien CITY OF HOUSTON V748516 (film 551192102) y localizar el deed de vesting de SOUTH MAIN PLAZA Lt 15 Blk 24 (title company/abstract)",
+      "why": "El deed no aparece en el indice; imagenes requieren pago/login"
+    }
   ],
-  "bid_ceiling": 78874.1,
-  "all_in_cost_estimate": 62550.02,
-  "conditions_to_buy": [
-   "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended)",
-   "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
-   "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
-   "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
-   "Confirmar por visita al sitio que el lote esta vacio, con acceso legal, y leer restricciones de South Main Plaza (dupleks permitido?)",
-   "Verificar identidad del dueno (Augustine Guzman, dueno desde 1988): edad/fallecimiento/herederos y direccion de correo distinta (8518 Kempwood) posible residencia",
-   "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
-  ]
- }
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "V748516 | 04/23/2002 | LIEN | Grantor: CITY OF HO Grantee: GUZMAN AUGUSTINE | Desc: SOUTH MAIN PLAZA Lot: 15 Block: 24 | film 551192102"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen; filas de 'GUZMAN AUGUSTIN' (Greenwood Village, Preston Villa, Archers/Wright Acres) son OTRA descripcion legal y NO se atribuyen"
+    },
+    "rp_hits_grantor": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "'GUZMAN AUGUSTINE' como grantor: 0 filas"
+    },
+    "rp_type_counts": {
+      "value": {
+        "LIEN": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "1 instrumento atribuible (lien municipal 2002). No se hallo deed de vesting. Busqueda por Lot 15 sola (100 filas) y Block 24 (200 filas, tope) sin otro instrumento del predio.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Block 24 alcanzo tope de 200 -> inferred"
+    },
+    "vesting_deed": {
+      "value": "NO ENCONTRADO en el indice. Unica fila del predio: lien CITY OF HOUSTON V748516 (04/23/2002) contra GUZMAN AUGUSTINE en SOUTH MAIN PLAZA Lot 15 Blk 24, lo que indica que ya era dueno en 2002. El deed de adquisicion no aparece (probable anterior a la indexacion por descripcion o indexado con otra ortografia/descripcion).",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Record title vs dueno gravado no confirmado; posible gap"
+    },
+    "mortgages": {
+      "value": "Ninguna deed of trust atribuible al predio. Hay D/T 2008 (20080175725, WASHINGTON MUTUAL BANK, GUZMAN AUGUSTIN & SUSANA) pero sobre WRIGHT ACRES Lot 361 Blk 6 -> otra legal, no atribuida.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Homonimo/otra descripcion; sin confirmar identidad"
+    },
+    "liens_federal": {
+      "value": "Ninguno hallado por nombre ni descripcion.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Nombre comun: busquedas con hispanos pueden omitir variantes"
+    },
+    "liens_city_county": {
+      "value": [
+        {
+          "instrument": "V748516",
+          "filed": "04/23/2002",
+          "creditor": "CITY OF HO(USTON)",
+          "debtor_as_written": "GUZMAN AUGUSTINE",
+          "legal": "SOUTH MAIN PLAZA Lot 15 Blk 24",
+          "release": "No se ve release en el indice",
+          "age_years": 24.6
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Identidad confirmada por nombre + descripcion legal. Lien de 24 anos sin liberar visible; podria subsistir si es lien de la Ciudad (nuisance/demolicion); NO concluir extinguido. Leer imagen."
+    },
+    "liens_hoa_lispendens": {
+      "value": "Sin HOA lien, lis pendens ni A/J para el predio en el indice.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "title_summary": {
+      "value": "Deed de vesting NO hallado en indice (unknown). Un lien CITY OF HOUSTON V748516 (2002) sin liberacion visible. D/T y filas de otros 'GUZMAN AUGUSTIN' pertenecen a otras descripciones y no se atribuyen. Indice solamente.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'GUZMAN AUGUSTINE' y 'GUZMAN AUGUSTIN' grantee/grantor + descripcion SOUTH MAIN PLAZA Lot 15 Blk 24, variantes S MAIN PLAZA)",
+      "retrieved_at": "2026-12-15",
+      "note": "Alto riesgo de gap de titulo; revisar abstract"
+    },
+    "child_support_liens": {
+      "value": "No se buscaron en el indice RP (los gravamenes de manutencion de menores se registran en AG/Child Support, no en el RP); sin hallazgos en RP por nombre 'GUZMAN AUGUSTINE'",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Verificar en OAG/DR si se requiere"
+    },
+    "restrictions": {
+      "value": "No se leyo ninguna restriccion/CC&R; el indice por descripcion no mostro instrumentos tipo RESTR para la subdivision en las busquedas hechas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "tdhca_status": {
+      "value": "Terreno baldio (HCAD building_sqft 0, sin mejoras): TDHCA mhweb no consultado; no aplica salvo que haya casa movil no registrada",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "HCAD real_acct: building_sqft 0; no se consulto mhweb"
+    },
+    "owner_deceased_heirs": {
+      "value": "Dueno es persona natural: no se vio affidavit of heirship ni muerte en el indice con la busqueda hecha; no concluyente",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 108750.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 55136.25,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 22416.78,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 55136.25,
+        "impuestos_que_hereda": 1759.68,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 1654.09,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 62550.02,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 78874.1,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.739,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "CONDICIONAL",
+    "rationale": "Lote baldio sin homestead, con dueno individual desde 1988, FEMA X (0% SFHA) y techo teorico $78,874 sobre un valor HCAD de $108,750. Los dos hechos decisivos: legal esta bloqueado (demandados, citacion y bancarrota sin leer) y el indice del Clerk por nombre devolvio 0 filas, que no prueba ausencia de gravamenes. Es la propiedad mas limpia de este grupo pero solo CONDICIONAL hasta leer por descripcion legal y verificar citacion. Duplex no evaluado (faltan costo de construccion, restricciones y topografia). Attorney review recommended.",
+    "contradictions": [
+      "Indice del Clerk por nombre 'GUZMAN AUGUSTINE' = 0 filas como grantee y grantor pese a dueno desde 1988: el indice por nombre subestima; no se puede decir que no hay gravamenes.",
+      "Apertura $20,604 es mayor que el total adeudado $17,059 (diferencia ~$3,545 sin explicar: costas/honorarios?).",
+      "Cierre esperado por razon (0.507 x valor) = $55,136 vs por prima = $22,417 (2.5x de diferencia); el all-in usa $55,136, sin comparables ni respaldo de mercado. bid_ceiling y all_in_cost_estimate se copian tal cual; son teoricos."
+    ],
+    "bid_ceiling": 78874.1,
+    "all_in_cost_estimate": 62550.02,
+    "conditions_to_buy": [
+      "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended)",
+      "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado",
+      "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
+      "Confirmar por visita al sitio que el lote esta vacio, con acceso legal, y leer restricciones de South Main Plaza (dupleks permitido?)",
+      "Verificar identidad del dueno (Augustine Guzman, dueno desde 1988): edad/fallecimiento/herederos y direccion de correo distinta (8518 Kempwood) posible residencia",
+      "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
+    ]
+  }
 }

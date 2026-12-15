@@ -421,39 +421,125 @@
       "agent": "legal",
       "item": "Buscar bancarrota de WORTHLESS LOT INC (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen del lien CITY OF HOUSTON RP-2025-356866 (cclerk) y confirmar estado corporativo de WORTHLESS LOT INC (SOS)",
+      "why": "Imagenes requieren pago/login; determinar monto/tipo y si sobrevive"
     }
   ],
   "title": {
     "rp_hits_grantee": {
       "value": [
-        "RP-2025-356866 | 09/09/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: WORTHLESS LOT INC | Desc: FONTAINE PLACE Sec: 1 Lot: 57 Block: 4"
+        "RP-2025-356866 | 09/09/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: WORTHLESS LOT INC | Desc: FONTAINE PLACE Sec: 1 Lot: 57 Block: 4",
+        "20130443465 | 08/29/2013 | W/D | Grantor: LONG GEORGIA Grantee: WORTHLESS LOT INC | Desc: FONTAINE PLACE Sec: 1 Lot: 57 Block: 4 | film RP088530220"
       ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WORTHLESS LOT')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk, sin leer imagen"
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WORTHLESS LOT')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "0 filas como grantor (WORTHLESS LOT / WORTHLESS)"
     },
     "rp_type_counts": {
       "value": {
-        "LIEN": 1
+        "LIEN": 1,
+        "W/D": 1
       },
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WORTHLESS LOT')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "1 instruments as grantee, 0 as grantor (index, name 'WORTHLESS LOT')",
+      "value": "2 instrumentos como grantee (warranty deed 2013 + lien municipal 2025), 0 como grantor.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'WORTHLESS LOT')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "vesting_deed": {
+      "value": "20130443465 | 08/29/2013 | W/D (warranty deed) | LONG GEORGIA -> WORTHLESS LOT INC | FONTAINE PLACE Sec 1 Lot 57 Blk 4 | film RP088530220. Cadena en indice: B432077 12/14/1961 FONTAINE PLACE INC -> JONES J S (W/D 4577 481); B432151 12/14/1961 LUDTKE -> MARTIN CLIFTON A (W/D 4577 579); B460325 02/19/1962 MARTIN -> LONG JAMES R ETAL (W/D 4639 233); D184856 09/23/1970 LONG JAMES ROBERT -> LONG GEORGIA ANN (QCD 8153 537); 20130443465 -> WORTHLESS LOT INC. Record title coincide con el dueno HCAD.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Eslabon 1961 JONES J S -> LUDTKE no visible en indice (posible hueco); sin leer imagenes"
+    },
+    "mortgages": {
+      "value": "Deed of trust 1962: B460319 02/19/1962 D/T 4004 456 LONG GEORGIA A ETAL -> BEUTNAGEL H O TR / MARRS JAMES H TR; B460325 ASSGN 4639 233 a MARRS. Release probable: C245536 02/07/1966 REL 6236 468 (Grantor HENCK HARVEY TR -> LONG GEORGIA ANN ETAL, Lot 57 Blk 4). Sin deeds of trust posteriores a 1966 por descripcion ni por nombre del dueno.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Release visto solo en indice (sin imagen) y la vinculacion DT-REL por volumen/pagina no confirmada"
+    },
+    "liens_federal": {
+      "value": "Ninguno hallado por nombre 'WORTHLESS LOT'/'WORTHLESS' (grantee ni grantor) ni por descripcion.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "liens_city_county": {
+      "value": [
+        {
+          "instrument": "RP-2025-356866",
+          "filed": "09/09/2025",
+          "creditor": "CITY OF HOUSTON",
+          "debtor_as_written": "WORTHLESS LOT INC",
+          "legal": "FONTAINE PLACE Sec 1 Lot 57 Blk 4",
+          "release": "No se ve release en el indice",
+          "age_years": 1.3
+        }
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Lien municipal reciente (tipo LIEN); identidad confirmada por nombre + descripcion. Sin liberar -> probable gravamen superviviente a la venta; leer imagen para monto/tipo."
+    },
+    "liens_hoa_lispendens": {
+      "value": "Sin HOA lien, lis pendens ni A/J para el lote/dueno en el indice. Nota: LANGLEY RD MISS BAPT CH tuvo D/T y RES en 1962 sobre lotes 47/48 Blk 4 (lotes distintos, no atribuidos a Lot 57).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "title_summary": {
+      "value": "Vesting: W/D 20130443465 (08/29/2013) LONG GEORGIA -> WORTHLESS LOT INC; coincide con HCAD. D/T 1962 con REL 1966 (inferido, solo indice). Lien CITY OF HOUSTON RP-2025-356866 (09/09/2025) sin liberacion -> probable superviviente. Sin liens federales. Indice solamente.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15",
+      "note": "Leer imagen del lien 2025"
+    },
+    "child_support_liens": {
+      "value": "No se buscaron en el indice RP (los gravamenes de manutencion de menores se registran en AG/Child Support, no en el RP); sin hallazgos en RP por nombre 'WORTHLESS LOT INC'",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Verificar en OAG/DR si se requiere"
+    },
+    "restrictions": {
+      "value": "No se leyo ninguna restriccion/CC&R; el indice por descripcion no mostro instrumentos tipo RESTR para la subdivision en las busquedas hechas",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "Solo indice del County Clerk, sin leer imagen"
+    },
+    "tdhca_status": {
+      "value": "Terreno baldio (HCAD building_sqft 0, sin mejoras): TDHCA mhweb no consultado; no aplica salvo que haya casa movil no registrada",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15, solo indice)",
+      "retrieved_at": "2026-12-15",
+      "note": "HCAD real_acct: building_sqft 0; no se consulto mhweb"
+    },
+    "owner_deceased_heirs": {
+      "value": "Dueno es persona juridica (INC): fallecimiento no aplica; no se verifico estado corporativo (SOS) ni si sigue activa",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda profunda 2026-12-15: nombre 'WORTHLESS LOT'/'WORTHLESS' grantee/grantor + descripcion FONTAINE PLACE/FONTAINE Sec 1 Lot 57 Blk 4)",
+      "retrieved_at": "2026-12-15"
     }
   },
   "valuation": {
