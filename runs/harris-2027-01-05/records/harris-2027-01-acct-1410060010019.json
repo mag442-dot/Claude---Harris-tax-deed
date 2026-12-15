@@ -1,0 +1,130 @@
+{
+  "property_id": "harris-2027-01-acct-1410060010019",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "12513 NEWPORT ARCH LN HOUSTON 77047",
+  "account_no": "1410060010019",
+  "cause_no": "202489335",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 7; tipo EOS; sale# 4; sentencia 04/01/2025; anios_en_sentencia null - null; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "12513 NEWPORT ARCH LN, HOUSTON, 77047",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "EDWARDS RUDOLPH (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "12513 NEWPORT ARCH LN, HOUSTON, TX, 77047-2040",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "5475",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1257",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "1634",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "53543",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "251663",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "305206",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "300373",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "RES (Residential Homestead)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "yes",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 4800.0000xSF $52800 | Res Improved Table Value 675.0000xSF $743",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 2151sf built 2021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "11/30/2021 2021-RP-2021-693637",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 19 BLK 1 CITY GATE SEC 2",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "11/30/2021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "property_id": "harris-2027-01-acct-1069760110076",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "11875 ALGONQUIN DRIVE HOUSTON 77089",
+  "account_no": "1069760110076",
+  "cause_no": "202412063",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 2; tipo EOS; sale# 2; sentencia 06/17/2025; anios_en_sentencia null - null; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "11875 ALGONQUIN DR, HOUSTON, 77089",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "CHEN XUEPING (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "8309 SEAGULL LN, PEARLAND, TX, 77584-7135",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A3",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "1628",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.0373",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1975",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "25360",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "27943",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "27943",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 1400.0000xSF $23450 | Res Improved Table Value 228.0000xSF $1910",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "08/29/2014 2014-0390895 | 11/03/2009 2009-0509372 | 11/12/2009 2009-0560989",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "TH 46 WINDSWEPT T/H R/P",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "08/29/2014",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2022,
+          "tax": 296.29,
+          "penalties_interest": 171.85,
+          "collection_penalty": 52.69,
+          "total": 520.83
+        },
+        {
+          "year": 2023,
+          "tax": 335.45,
+          "penalties_interest": 157.67,
+          "collection_penalty": 54.66,
+          "total": 547.78
+        },
+        {
+          "year": 2024,
+          "tax": 358.43,
+          "penalties_interest": 125.45,
+          "collection_penalty": 50.85,
+          "total": 534.73
+        },
+        {
+          "year": 2025,
+          "tax": 364.02,
+          "penalties_interest": 83.73,
+          "collection_penalty": 46.32,
+          "total": 494.07
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 2097.41,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15",
+      "note": "el condado no lista los anios incluidos en la sentencia"
+    },
+    "post_judgment_taxes": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15",
+      "note": "sin anios de sentencia no se puede separar"
+    },
+    "current_year_estimate": {
+      "value": 364.02,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "CHEN XUEPING 8309 SEAGULL LN PEARLAND TX 77584 11875 ALGONQUIN DR TH 46 WINDSWEPT T/H R/P",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 27943.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1069760110076",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.196565,
+        "lat": 29.595499
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1069760110076)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 1668,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1069760110076)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~21 x 81 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1069760110076)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "AE",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "AE": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 100.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EOS",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202412063",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "06/17/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-06-17: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202412063 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de CHEN XUEPING (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2025-331792 | 08/22/2025 | A/J | Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantee: CHEN XUEPING | Comment: SEE INSTRUMENT",
+        "RP-2024-19982 | 01/19/2024 | LIEN | Grantor: CITY OF HOUSTON Grantee: CHEN XUEPING | Desc: WINDSWEPT T/H R/P",
+        "RP-2022-584566 | 12/13/2022 | NOTICE | Grantor: CITY OF HOUSTON Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Unit: 46",
+        "RP-2022-146114 | 03/18/2022 | ORDER | Grantor: CITY OF HOUSTON Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Unit: 46",
+        "RP-2022-117703 | 03/04/2022 | NOTICE | Grantor: CITY OF HOUSTON Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Unit: 46",
+        "RP-2021-397114 | 07/14/2021 | W/D | Grantor: LONG LAKE LTD Grantee: CHEN XUEPING Grantee: CHEN YANHUA | Desc: VILLAGES OF CYPRESS LAKES Sec: 35 Lot: 19 Block: 2",
+        "RP-2021-15901 | 01/11/2021 | LIEN | Grantor: HOUSTON COMMUNITY MANAGEMENT SERVICES INC Grantor: LAW OFFICE OF BRADY T WYATT III Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantor: WYATT BRADY T III Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Lot: 46 Related Docs",
+        "RP-2019-477677 | 10/29/2019 | LIEN | Grantor: HOUSTON COMMUNITY MANAGEMENT SERVICES INC Grantor: LAW OFFICE OF BRADY T WYATT III Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantor: WYATT BRADY T III Grantee: CHEN XUEPING | Lot: WINDSWEPT TOWNHOMES Block: 46 Related Docs",
+        "RP-2018-543272 | 12/04/2018 | LIEN | Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Lot: 46 Related Docs",
+        "RP-2018-543220 | 12/04/2018 | REL | Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Lot: 46 Related Docs",
+        "RP-2017-470727 | 10/26/2017 | LIEN | Grantor: WINDSWEPT TOWNHOMES ASSOCIATION INC Grantee: CHEN XUEPING | Desc: WINDSWEPT TOWNHOMES Lot: 46 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHEN XUEPING')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2022-98263 | 02/23/2022 | W/D | Grantor: CHEN XUEPING Grantor: CHEN XUESONG Grantor: YANG LIU Grantee: MARADIAGA ROCIO ALEJANDRA | Desc: ONE ORLEANS PLACE CONDOMINIUM Unit: 612",
+        "RP-2022-98261 | 02/23/2022 | P/A | Grantor: CHEN XUEPING Grantee: CHEN XUESONG | Desc: DEVELOPMENT OF WINDSWEPT TOWNHOMES Lot: 46",
+        "RP-2021-397115 | 07/14/2021 | AGMT | Grantor: CHEN XUEPING Grantor: CHEN YANHUA Grantee: LONG LAKE LTD Grantee: WOODMERE DEVELOPMENT CO LTD | Desc: VILLAGES OF CYPRESS LAKES Sec: 35 Lot: 19 Block: 2"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHEN XUEPING')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "A/J": 1,
+        "LIEN": 5,
+        "NOTICE": 2,
+        "ORDER": 1,
+        "W/D": 2,
+        "REL": 1,
+        "P/A": 1,
+        "AGMT": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHEN XUEPING')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "11 instruments as grantee, 3 as grantor (index, name 'CHEN XUEPING')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHEN XUEPING')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 27943.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 14167.1,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 14167.1,
+        "impuestos_que_hereda": 2097.41,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 425.01,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: COTA SUPERIOR: total adeudado de todos los anios (el condado no separa anios de la sentencia); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 20689.52,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 15783.49,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.351,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "El condado aun no publica la apertura. 100% del predio en SFHA (FEMA efectivo). Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 15783.49,
+    "all_in_cost_estimate": 20689.52,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}

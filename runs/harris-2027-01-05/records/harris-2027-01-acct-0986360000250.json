@@ -1,0 +1,446 @@
+{
+  "property_id": "harris-2027-01-acct-0986360000250",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "8525 OBSERVATORY HOUSTON 77088",
+  "account_no": "0986360000250",
+  "cause_no": "202233838",
+  "intake": {
+    "opening_bid": {
+      "value": 13179.22,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 1; tipo Sale; sale# 1; sentencia 05/10/2023; anios_en_sentencia null - null; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "8525 OBSERVATORY, HOUSTON, 77088",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "VERSATILE INVESTMENTS LLC (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "2010 RAINY RIVER DR, HOUSTON, TX, 77088-3223",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A2",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "7860",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1804",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "1568",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2005",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "72750",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "30609",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "103359",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "99175",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 7140.0000xSF $69258 | Res Improved Table Value 720.0000xSF $3492",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Mobile Home/Manufactured Housing 1568sf built 2005",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "02/24/2006 2006-Z129109 | 03/29/2010 2010-0121513 | 07/07/2009 2009-0305801",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 250 BLK 8 MONTGOMERY TERRACE TR C U/R",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "09/10/2026",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0986360000250",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 0986360000250 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202233838 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de VERSATILE INVESTMENTS LLC (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.448916,
+        "lat": 29.878906
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0986360000250)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 7894,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0986360000250)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~60 x 133 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0986360000250)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202233838",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "05/10/2023",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 cerro el 2025-05-10 (si hubo citacion por publicacion)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-374999 | 09/15/2026 | W/D | Grantor: DENNIS EDNA MAE JONES Grantor: JONES EDNA Grantee: VERSATILE INVESTMENTS LLC | Desc: THOMPSON P Abstract: 768",
+        "RP-2026-199039 | 05/21/2026 | REL | Grantor: CONSTRUCTIVE LOANS LLC Grantee: VERSATILE INVESTMENTS LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2026-131673 | 04/07/2026 | REL | Grantor: BINOM SECURITIZATION TRUST 2021-INV1 Grantor: FAY SERVICING LLC Grantor: U S BANK NATIONAL ASSOCIATION Grantee: VERSATILE INVESTMENTS LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2025-459047 | 11/19/2025 | REL | Grantor: BINOM SECURITIZATION TRUST 2021-INV1 Grantor: FAY SERVICING LLC Grantor: U S BANK NATIONAL ASSOCIATION Grantee: VERSATILE INVESTMENTS LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2024-299809 | 08/16/2024 | D/T | Grantor: DAVIS AUSTIN Grantee: VERSATILE INVESTMENTS LLC Trustee: BURNETT JEFFREY W | Desc: WASHINGTON HEIGHTS ANNEX NO ONE REVISED HOUSTON SUBURBAN ADDITION Lot: 9-10 Block: 2 Related Docs",
+        "RP-2024-299808 | 08/16/2024 | CONT | Grantor: DAVIS AUSTIN Grantee: VERSATILE INVESTMENTS LLC | Desc: WASHINGTON HEIGHTS ANNEX NO 1 Lot: 9-10 Block: 2",
+        "RP-2024-287987 | 08/08/2024 | D/T | Grantor: BAZALDUA MARC Grantee: VERSATILE INVESTMENTS LLC Trustee: DOC PREP 911 | Desc: HIGHLAND HEIGHTS ADDITION Lot: 27-28 Block: 7",
+        "RP-2023-462166 | 12/08/2023 | CONT | Grantor: BOB IKINIJAWEIA D Grantor: BOB JOSEPH L Grantee: VERSATILE INVESTMENTS LLC | Desc: MADELINE PARK Lot: 1 Block: D",
+        "RP-2023-400152 | 10/18/2023 | W/D | Grantor: CARLTON JENNIFER Grantee: VERSATILE INVESTMENTS LLC | Desc: FAIRWAY FOREST TOWNHOMES Lot: 6 Block: 2 Related Docs",
+        "RP-2023-301706 | 08/09/2023 | W/D | Grantor: RIDEAUX FREDRICK Grantee: VERSATILE INVESTMENTS LLC | Desc: CARVER ESTATES Lot: 107 Block: 4 Tract: 107 Related Docs",
+        "RP-2022-422517 | 08/18/2022 | W/D | Grantor: CRAWFORD TERRANCE Grantor: DEAN EDWIN Grantor: HUBBARD KAREN Grantor: TAYLOR-PARKER LAQUANDA Grantee: VERSATILE INVESTMENTS LLC | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 10 Block: 38 Related Docs",
+        "RP-2022-30094 | 01/18/2022 | DEED | Grantor: RIDEAUX FREDRICK Grantee: VERSATILE INVESTMENTS LLC | Desc: HEATHER GLEN Sec: 1 Lot: 316 Block: 13",
+        "RP-2022-2051 | 01/03/2022 | CONT | Grantor: LOFTON ARIELLE Grantor: LOFTON MORRY Grantee: RIDEAUX FREDRICK Grantee: VERSATILE INVESTMENTS LLC | Desc: MCKENZIE PARK Sec: 4 Lot: 39 Block: 2",
+        "RP-2022-193554 | 04/12/2022 | W/D | Grantor: SHEPHERD DARRELL GLEN Grantor: SHEPHERD RODERICK JAMES Grantee: VERSATILE INVESTMENTS LLC | Desc: LINCOLN CITY ADDITION Sec: SEVENTH Lot: 199 Block: 8",
+        "RP-2021-78161 | 02/11/2021 | W/D | Grantor: DAVIS CYNTHIA Grantee: RIDEAUX FREDRICK Grantee: VERSATILE INVESTMENTS LLC | Desc: LINCOLN CITY Sec: 7 Lot: 110 Block: 5",
+        "RP-2021-351305 | 06/23/2021 | REL | Grantor: CONSTRUCTIVE LOANS LLC Grantee: VERSATILE INVESTMENTS LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-437039 | 09/16/2020 | W/D | Grantor: BLAIR MATTHEW Grantor: BLAIR TONYA Grantee: VERSATILE INVESTMENTS LLC | Desc: HARVEST HEIGHTS ANNEX Sec: 2 Lot: 2 Block: 20",
+        "RP-2020-316428 | 07/16/2020 | CORREC | Grantor: RIDEAUX FREDRICK L Grantor: TODAR PATRICIA Grantee: SEE INSTRUMENT Grantee: VERSATILE INVESTMENTS LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-262902 | 06/18/2020 | W/D | Grantor: THIBODEAUX JAMES Grantee: CCB GENERAL CONTRACTOR LLC Grantee: MAROON INDUSTRIES INC Grantee: VERSATILE INVESTMENTS LLC | Desc: HIGHLAND ACRE HOME ADDITION Lot: 18 Block: 4",
+        "RP-2020-194245 | 05/07/2020 | W/D | Grantor: DENNIS EDNA MAE JONES Grantee: VERSATILE INVESTMENTS LLC | Desc: CARVER ESTATES Lot: 107 Block: 4",
+        "RP-2020-194244 | 05/07/2020 | W/D | Grantor: RIDEAUX FREDRICK L Grantee: VERSATILE INVESTMENTS LLC | Desc: HIGHLAND ADDITION Lot: 36 Block: 7",
+        "RP-2020-194243 | 05/07/2020 | W/D | Grantor: RIDEAUX FREDRICK L Grantee: VERSATILE INVESTMENTS LLC | Desc: HIGHLAND HEIGHTS Lot: 1-2 Block: 25",
+        "RP-2020-194242 | 05/07/2020 | W/D | Grantor: RIDEAUX FREDRICK L Grantee: VERSATILE INVESTMENTS LLC | Desc: INWOOD PINES Sec: 4 Lot: 27 Block: 13 Related Docs",
+        "RP-2017-393889 | 09/06/2017 | W/D | Grantor: HERMOSILIA IRMA Grantor: REYNA JORGE Grantee: VERSATILE INVESTMENTS LLC | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 28-29 Block: 50"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'VERSATILE INVESTMENTS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-97638 | 03/16/2026 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: SEGURA ALBERTO | Desc: BENSON E Abstract: 110 Comment: 0.1090 Related Docs",
+        "RP-2026-397866 | 10/01/2026 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: KASTURI KRISHNA KUMAR | Desc: LINCOLN CITY Sec: 7 Lot: 110 Block: 5",
+        "RP-2026-397757 | 10/01/2026 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: KASTURI KRISHNA KUMAR | Desc: HARVEST HEIGHTS ANNEX NO 2 Lot: 2 Block: 20",
+        "RP-2026-149892 | 04/20/2026 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: SMITH FRANK JAMES Grantee: SMITH HELEN Grantee: SMITH TURCELLA ALEXIS | Desc: INWOOD PINES Sec: 4 Lot: 37 Block: 13",
+        "RP-2025-435674 | 11/03/2025 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: LOPEZ ROMEO CARLOS ALBERTO | Desc: HIGHLAND HEIGHTS ADDITION Lot: 1-2 Block: 25",
+        "RP-2025-417086 | 10/21/2025 | REL | Grantor: RIDEAUX FREDRICK Grantor: VERSATILE INVESTMENTS Grantee: J B THIBODEAUX HOMES & PROPERTIES Grantee: THIBODEAUX JAMES B | Desc: LYNAE HOMES Lot: 3 Block: 1 Related Docs",
+        "RP-2025-404709 | 10/10/2025 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: BOYD ISAIC | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 10 Block: 38 Related Docs",
+        "RP-2025-361734 | 09/11/2025 | MODIF | Grantor: RIDEAUX FREDRICK Grantor: VERSATILE INVESTMENTS LLC Grantee: CADENCE BANK | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2025-104107 | 03/24/2025 | REL | Grantor: RIDEAUX FREDRICK Grantor: VERSATILE INVESTMENTS LLC Grantee: DAVIS AUSTIN | Desc: WASHINGTON HEIGHTS ANNEX NO ONE Lot: 9-10 Block: 2 Related Docs",
+        "RP-2024-235368 | 06/27/2024 | W/D | Grantor: RIDEAUX FREDRICK Grantor: VERSATILE INVESTMENTS LLC Grantee: RIDEAUX FREDRICK | Desc: HEATHER GLEN Sec: 1 Lot: 316 Block: 13",
+        "RP-2024-230984 | 06/25/2024 | D/T | Grantor: VERSATILE INVESTMENTS LLC Grantee: CADENCE BANK Trustee: KUZDZAL SHANNA | Desc: FAIRWAY FOREST TOWNHOMES Lot: 6-7 Block: 2 Related Docs",
+        "RP-2021-477110 | 08/20/2021 | W/D | Grantor: MAROON INDUSTRIES INC Grantor: VERSATILE INVESTMENTS LLC Grantee: CCB GENERAL CONTRACTORS LLC | Desc: HIGHLAND ACRE HOME ADDITION Lot: 18 Block: 4 Tract: 27-28",
+        "RP-2021-253016 | 05/07/2021 | W/D | Grantor: RIDEAUX FREDRICK Grantor: VERSATILE INVESTMENTS LLC Grantee: LAUGHLIN REBECCA K | Desc: HIGHAND ADDITION Lot: 36 Block: 7",
+        "RP-2020-482836 | 10/08/2020 | D/T | Grantor: VERSATILE INVESTMENTS LLC Grantee: CONSTRUCTIVE LOANS LLC Trustee: PATRIOT TITLE | Desc: HIGHLAND HEIGHTS ADDITION Lot: 1-2 Block: 25 Related Docs",
+        "RP-2020-445709 | 09/22/2020 | D/T | Grantor: VERSATILE INVESTMENTS LLC Grantee: CONSTRUCTIVE LOANS LLC Trustee: PATRIOT TITLE | Desc: HIGHLAND HEIGHTS ADDITION Lot: 1-2 Block: 25 Related Docs",
+        "RP-2020-393203 | 08/25/2020 | D/T | Grantor: VERSATILE INVESTMENTS LLC Grantee: CONSTRUCTIVE LOANS LLC Trustee: PATRIOT TITLE | Desc: INWOOD PINES Sec: 4 Lot: 37 Block: 13 Related Docs",
+        "RP-2020-393170 | 08/25/2020 | D/T | Grantor: VERSATILE INVESTMENTS LLC Grantee: CONSTRUCTIVE LOANS LLC Trustee: PATRIOT TITLE | Desc: CARVER ESTATES Lot: 107 Block: 4 Related Docs",
+        "RP-2018-542506 | 12/04/2018 | W/D | Grantor: VERSATILE INVESTMENTS LLC Grantee: DE JESUS ENRIQUE MARIN Grantee: TORRES VERONICA MEDEL | Desc: HIGHLAND HEIGHTS ANNEX NO 6 Lot: 28-29 Block: 50"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'VERSATILE INVESTMENTS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "W/D": 23,
+        "REL": 6,
+        "D/T": 7,
+        "CONT": 3,
+        "DEED": 1,
+        "CORREC": 1,
+        "MODIF": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'VERSATILE INVESTMENTS')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "24 instruments as grantee, 18 as grantor (index, name 'VERSATILE INVESTMENTS')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'VERSATILE INVESTMENTS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 103359.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 52403.01,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 14338.99,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "No hay estado de cuenta de impuestos (cota de costo desconocida). Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "property_id": "harris-2027-01-acct-1353060010002",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "4459 NORTH MACGREGOR WAY HOUSTON 77004",
+  "account_no": "1353060010002",
+  "cause_no": "202626584",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 7; tipo EOS; sale# 1; sentencia 09/14/2026; anios_en_sentencia null - null; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "4459 N MACGREGOR WAY 145, HOUSTON, 77004",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "AC CAMPUS VUE STUDENT HOUSING LLC (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "240 NEWPORT CENTER DR STE 200, NEWPORT BEACH, CA, 92660",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "B1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "102333",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "2.3492",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "365578",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2015",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "3069990",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "40443942",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "43513932",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "34000000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Land Neighborhood Section 3 102333.0000xSF $3069990",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/19/2017 2017-RP-2017-167370",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "RES A1 BLK 1 CAMPUS VUE",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "01/01/2018",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2025,
+          "tax": 468106.52,
+          "penalties_interest": 0.0,
+          "collection_penalty": 0.0,
+          "total": 468106.52
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 468106.52,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15",
+      "note": "el condado no lista los anios incluidos en la sentencia"
+    },
+    "post_judgment_taxes": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15",
+      "note": "sin anios de sentencia no se puede separar"
+    },
+    "current_year_estimate": {
+      "value": 468106.52,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "AC CAMPUS VUE STUDENT HOUSING LLC % MR CHRISTOPHER LEE 240 NEWPORT CENTER DR STE 200 NEWPORT BEACH CA 92660 4459 N MACGREGOR WAY 145 RES A1 BLK 1 CAMPUS VUE",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 43513932.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1353060010002",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.342365,
+        "lat": 29.713563
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1353060010002)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 102135,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1353060010002)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~303 x 392 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1353060010002)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "AE",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "AE": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 100.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EOS",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202626584",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "09/14/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-09-14: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202626584 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de AC CAMPUS VUE STUDENT HOUSING LLC (1.000 en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-491281 | 12/11/2026 | L AFFT | Grantor: HAYDEN-WORSHAM DANIELLE Grantor: PROPERTY DOCTOR SERVICES LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: BRAZORIA Lot: 4 Block: A",
+        "RP-2026-432065 | 10/26/2026 | A/J | Grantor: AMERICAN FIRE SYSTEMS INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Comment: SEE INSTRUMENT",
+        "RP-2025-492618 | 12/15/2025 | L AFFT | Grantor: AMERICAN FIRE SYSTEMS INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: ASSET LIVING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2025-449177 | 11/12/2025 | L AFFT | Grantor: PROPERTY DOCTOR SERVICES LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: BRAZORIA Lot: 4 Block: A",
+        "RP-2025-330075 | 08/21/2025 | L AFFT | Grantor: AAA PLUMBERS INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2025-135849 | 04/14/2025 | L AFFT | Grantor: BERNSTEIN CRAIG A Grantor: INTERSOLUTIONS LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: CAMPUS VUE APARTMENTS | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2024-450840 | 12/04/2024 | AFFT | Grantor: BERNAL TURNKEY SOLUTIONS SL LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: VUE -HOUSTON CAMPUS | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2024-354913 | 09/25/2024 | L AFFT | Grantor: G O PLUMBING SERVICES INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: CAMPUS VUE APARTMENTS | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2024-339913 | 09/16/2024 | L AFFT | Grantor: AMERICAN FIRE SYSTEMS INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2024-285296 | 08/06/2024 | L AFFT | Grantor: DIAS DEBLIN Grantor: SCORE CONSTRUCTIONS AND REMODELING LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: DEVEAU RYAN | Comment: SEE INSTRUMENT",
+        "RP-2023-315579 | 08/17/2023 | REL | Grantor: AMERICAN FIRE SYSTEMS INC Grantee: AC CAMPUS VUE SENIOR APARTMENTS LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: CAMPUS VUE APARTMENTS | Desc: CAMPUS VUE Block: 1 Reserve: A1 Related Docs",
+        "RP-2023-263175 | 07/14/2023 | L AFFT | Grantor: AMERICAN FIRE SYSTEMS INC Grantee: AC CAMPUS VUE SENIOR APARTMENTS LLC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: CAMPUS VUE APARTMENTS | Desc: CAMPUS VUE Block: 1 Reserve: A1 Related Docs",
+        "RP-2022-9562 | 01/06/2022 | AFFT | Grantor: WOOD ELECTRICAL SERVICES INC Grantee: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: CAMPUS VUE APARTMENTS | Desc: CAMPUS VUE Block: 1 Reserve: A1",
+        "RP-2021-25493 | 01/15/2021 | REL | Grantor: SHERWIN-WILLIAMS COMPANY Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A",
+        "RP-2020-63846 | 02/11/2020 | L AFFT | Grantor: HD SUPPLY FACILITIES MAINTENANCE LTD Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE / PARCEL Block: 1 Reserve: A1",
+        "RP-2020-584079 | 11/30/2020 | L AFFT | Grantor: SHERWIN-WILLIAMS COMPANY Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A",
+        "RP-2018-126093 | 03/27/2018 | REL | Grantor: DOMINQUEZ SERRANO JOSE SMIR Grantor: ELEMENT PAINTING & CONTRACTING Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A Related Docs",
+        "RP-2018-126091 | 03/27/2018 | L/P | Grantor: ELEMENT PAINTING & CONTRACTING Grantor: SERRANO JOSE SMIR DOMINGUEZ Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A",
+        "RP-2017-167371 | 04/19/2017 | W/D | Grantor: CAMPUS VUE GP LLC Grantor: CAMPUS VUE LP Grantee: AC CAMPUS VUE SENIOR APARTMENTS LLC | Desc: CAMPUS VUE Block: 1 Reserve: A",
+        "RP-2017-167370 | 04/19/2017 | W/D | Grantor: CAMPUS VUE GP LLC Grantor: CAMPUS VUE LP Grantee: AC CAMPUS VUE STUDENT HOUSING LLC | Desc: CAMPUS VUE Block: 1 Reserve: A"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AC CAMPUS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2017-167372 | 04/19/2017 | D/T | Grantor: AC CAMPUS VUE STUDENT HOUSING LLC Grantee: WALKER & DUNLOP LLC Trustee: CONRAD REBECCA S | Desc: CAMPUS VUE Block: 1 Reserve: A"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AC CAMPUS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "L AFFT": 11,
+        "A/J": 1,
+        "AFFT": 2,
+        "REL": 3,
+        "L/P": 1,
+        "W/D": 2,
+        "D/T": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AC CAMPUS')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "20 instruments as grantee, 1 as grantor (index, name 'AC CAMPUS')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AC CAMPUS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 43513932.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 22061563.52,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 22061563.52,
+        "impuestos_que_hereda": 468106.52,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 661846.91,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: COTA SUPERIOR: total adeudado de todos los anios (el condado no separa anios de la sentencia); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 23195516.95,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 33338872.89,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.876,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "improved_warning": {
+      "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "El condado aun no publica la apertura. Es casa (HCAD): valor de reventa y ocupacion sin verificar. 100% del predio en SFHA (FEMA efectivo). Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lis pendens. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 33338872.89,
+    "all_in_cost_estimate": 23195516.95,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

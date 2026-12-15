@@ -1,0 +1,430 @@
+{
+  "property_id": "harris-2027-01-acct-1275880020018",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "6803 LATCHMORE LN HOUSTON 77049",
+  "account_no": "1275880020018",
+  "cause_no": "202218282",
+  "intake": {
+    "opening_bid": {
+      "value": 18940.06,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 3; tipo EOS; sale# 2; sentencia 04/04/2023; anios_en_sentencia null - null; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "6803 LATCHMORE LN, HOUSTON, 77049",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "PATTERSON SONYA (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "6803 LATCHMORE LN, HOUSTON, TX, 77049-1068",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "7334",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1683",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "4007",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2010",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "59405",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "316613",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "376018",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "388114",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 3600.0000xSF $29160 | Res Improved Table Value 3734.0000xSF $30245",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 4459sf built 2010",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/29/2011 2011-0198756 | 12/01/2009 2009-0575247",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 52 BLK 4 NEW FOREST SEC 2",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "04/29/2011",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1275880020018",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 1275880020018 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202218282 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de PATTERSON SONYA (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.172084,
+        "lat": 29.821408
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1275880020018)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 7311,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1275880020018)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~66 x 118 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1275880020018)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EOS",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202218282",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "04/04/2023",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 cerro el 2025-04-04 (si hubo citacion por publicacion)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2025-232178 | 06/17/2025 | DEED | Grantor: BREWER MARINA Grantee: BATTERTON WESLEY THOMAS Grantee: BREWER MARINA Grantee: BREWER THOMAS F Grantee: PATTERSON SONYA RODRIGUEZ | Comment: SEE INSTRUMENT",
+        "RP-2025-232177 | 06/17/2025 | DEED | Grantor: BREWER THOMAS F Grantee: BATTERTON WESLEY THOMAS Grantee: BREWER MARINA Grantee: BREWER THOMAS F Grantee: PATTERSON SONYA RODRIGUEZ | Comment: SEE INSTRUMENT",
+        "RP-2024-85138 | 03/11/2024 | DEED | Grantor: BREWER MARINA Grantor: BREWER THOMAS F Grantee: BREWER MARINA Grantee: BREWER THOMAS F Grantee: PATTERSON SONYA RODRIGUEZ Grantee: PATTERSON STEVEN R | Desc: CYPRESS FIELDS Sec: 1 Tract: 34",
+        "RP-2023-361119 | 09/20/2023 | A/J | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON GREGORY Grantee: PATTERSON SONYA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-269401 | 07/19/2023 | LIEN | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2021-435505 | 08/02/2021 | LIEN | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2020-296252 | 07/07/2020 | REL | Grantor: BANK OF AMERICA N A Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: JONES SONYA Grantee: PATTERSON SONYA | Desc: HOMESTEAD ADDITION Sec: 2 Lot: 10 Block: 5 Related Docs",
+        "RP-2020-203757 | 05/14/2020 | LIEN | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2019-452193 | 10/11/2019 | W/D | Grantor: JONES SONYA Grantor: PATTERSON SONYA GAIL Grantee: PATTERSON MARK ALAN Grantee: PATTERSON SONYA GAIL | Desc: WOODFOREST Sec: 17 Lot: 9 Block: 48",
+        "RP-2019-216099 | 05/23/2019 | LIEN | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2018-285598 | 06/26/2018 | LIEN | Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2017-351114 | 08/04/2017 | REL | Grantor: DITECH FINANCIAL LLC Grantor: GREEN TREE SERVICING LLC Grantee: PATTERSON SONYA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-168059 | 04/22/2016 | LIEN | Grantor: BARSALOU W AUSTIN Grantor: NEW FOREST HOMEOWNERS ASSOCIATION INC Grantee: PATTERSON SONYA | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'PATTERSON SONYA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2025-401743 | 10/09/2025 | MODIF | Grantor: PATTERSON SONYA Grantee: WELLS FARGO BANK N A | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4 Related Docs",
+        "RP-2023-442519 | 11/21/2023 | MODIF | Grantor: PATTERSON SONYA Grantee: WELLS FARGO BANK N A | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4 Related Docs",
+        "RP-2023-102235 | 03/23/2023 | AFFT | Grantor: PATTERSON SONYA Grantor: WHITE JAMEKA Grantor: WILSON CHRISTINE Grantee: WHITE ETHA L EST Grantee: WHITE ETHA LEAN EST Grantee: WHITE JAMES EST Grantee: WHITE JAMES JR EST Grantee: WHITE JAMES LAUNCE EST | Desc: GLENWOOD FOREST Sec: 1 Lot: 16 Block: 9",
+        "RP-2023-102234 | 03/23/2023 | AFFT | Grantor: PATTERSON SONYA Grantor: WHITE JAMEKA Grantor: WILSON CHRISTINE Grantee: WHITE ETHA L EST Grantee: WHITE ETHA LEAN EST Grantee: WHITE JAMES EST Grantee: WHITE JAMES LAUNCE EST | Desc: GLENWOOD FOREST Sec: 1 Lot: 16 Block: 9",
+        "RP-2021-400417 | 07/15/2021 | W/D | Grantor: PATTERSON SONYA Grantee: MAKNOJIYA HAMIRBHAI D | Desc: HOMESTEAD ADDITION Sec: 2 Lot: 10 Block: 5",
+        "RP-2019-452194 | 10/11/2019 | D/T | Grantor: PATTERSON MARK ALAN Grantor: PATTERSON SONYA GAIL Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: MR COOPER Grantee: NATIONSTAR MORTGAGE LLC Trustee: BAXTER & SCHWARTZ P C | Desc: WOODFOREST Sec: 17 Lot: 9 Block: 48",
+        "RP-2019-452193 | 10/11/2019 | W/D | Grantor: JONES SONYA Grantor: PATTERSON SONYA GAIL Grantee: PATTERSON MARK ALAN Grantee: PATTERSON SONYA GAIL | Desc: WOODFOREST Sec: 17 Lot: 9 Block: 48",
+        "RP-2019-382817 | 08/29/2019 | AFFT | Grantor: PATTERSON SONYA Grantor: PATTERSON SONYA DENISE Grantee: POWELL ARRON EST Grantee: POWELL ROSIE MAE EST | Comment: SEE INSTRUMENT",
+        "RP-2018-403319 | 09/04/2018 | MODIF | Grantor: PATTERSON SONYA Grantee: WELLS FARGO BANK N A | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4 Related Docs",
+        "RP-2018-379230 | 08/20/2018 | D/T | Grantor: PATTERSON SONYA Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: BEADLES DUDLEY | Desc: NEW FOREST Sec: 2 Lot: 52 Block: 4",
+        "RP-2017-328345 | 07/24/2017 | AFFT | Grantor: JONES SONYA Grantor: PATTERSON SONYA Grantee: SEE INSTRUMENT | Desc: HOMESTEAD ADDITION1 Sec: 2 Lot: 0 Block: 5",
+        "RP-2017-328344 | 07/24/2017 | D/T | Grantor: JONES SONYA Grantor: PATTERSON SONYA Grantee: BANK OF AMERICA N A Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEM INC Trustee: RECONTRUST COMPANY N A | Desc: HOMESTEAD ADDITION Sec: 2 Lot: 10 Block: 5 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'PATTERSON SONYA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "DEED": 3,
+        "A/J": 1,
+        "LIEN": 6,
+        "REL": 2,
+        "W/D": 3,
+        "MODIF": 3,
+        "AFFT": 4,
+        "D/T": 3
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'PATTERSON SONYA')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "13 instruments as grantee, 12 as grantor (index, name 'PATTERSON SONYA')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'PATTERSON SONYA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 376018.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 190641.13,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 20606.79,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "No hay estado de cuenta de impuestos (cota de costo desconocida). Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

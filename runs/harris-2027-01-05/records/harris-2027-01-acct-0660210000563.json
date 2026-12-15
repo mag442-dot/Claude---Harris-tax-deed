@@ -1,0 +1,609 @@
+{
+  "property_id": "harris-2027-01-acct-0660210000563",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "4715 BATON ROUGE ST HOUSTON 77028-4103",
+  "account_no": "0660210000563",
+  "cause_no": "202525720",
+  "intake": {
+    "opening_bid": {
+      "value": 17822.87,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 1; tipo SALE; sale# 7; sentencia 08/21/2026; anios_en_sentencia 1994 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "4715 BATON ROUGE ST, HOUSTON, 77028",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "COMB DOROTHY (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "4715 BATON ROUGE ST, HOUSTON, TX, 77028-4103",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "C1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "2351",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.0540",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "33988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "33988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "23392",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Vacant Table Value 2351.0000xSF $33988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "TR 286D BLK 11 TRINITY GARDENS",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "01/02/1988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2011,
+          "tax": 118.32,
+          "penalties_interest": 225.98,
+          "collection_penalty": 68.86,
+          "total": 413.16
+        },
+        {
+          "year": 2012,
+          "tax": 118.31,
+          "penalties_interest": 211.77,
+          "collection_penalty": 66.01,
+          "total": 396.09
+        },
+        {
+          "year": 2013,
+          "tax": 119.7,
+          "penalties_interest": 199.9,
+          "collection_penalty": 63.92,
+          "total": 383.52
+        },
+        {
+          "year": 2014,
+          "tax": 120.25,
+          "penalties_interest": 186.39,
+          "collection_penalty": 61.33,
+          "total": 367.97
+        },
+        {
+          "year": 2015,
+          "tax": 118.59,
+          "penalties_interest": 169.58,
+          "collection_penalty": 57.64,
+          "total": 345.81
+        },
+        {
+          "year": 2016,
+          "tax": 118.28,
+          "penalties_interest": 154.93,
+          "collection_penalty": 54.64,
+          "total": 327.85
+        },
+        {
+          "year": 2017,
+          "tax": 118.17,
+          "penalties_interest": 140.62,
+          "collection_penalty": 51.76,
+          "total": 310.55
+        },
+        {
+          "year": 2018,
+          "tax": 118.37,
+          "penalties_interest": 126.66,
+          "collection_penalty": 49.0,
+          "total": 294.03
+        },
+        {
+          "year": 2019,
+          "tax": 152.94,
+          "penalties_interest": 145.29,
+          "collection_penalty": 55.95,
+          "total": 354.18
+        },
+        {
+          "year": 2020,
+          "tax": 224.51,
+          "penalties_interest": 186.35,
+          "collection_penalty": 77.12,
+          "total": 487.98
+        },
+        {
+          "year": 2021,
+          "tax": 272.6,
+          "penalties_interest": 193.54,
+          "collection_penalty": 87.38,
+          "total": 553.52
+        },
+        {
+          "year": 2022,
+          "tax": 412.07,
+          "penalties_interest": 243.11,
+          "collection_penalty": 123.07,
+          "total": 778.25
+        },
+        {
+          "year": 2023,
+          "tax": 471.29,
+          "penalties_interest": 221.51,
+          "collection_penalty": 129.37,
+          "total": 822.17
+        },
+        {
+          "year": 2024,
+          "tax": 489.45,
+          "penalties_interest": 171.31,
+          "collection_penalty": 122.54,
+          "total": 783.3
+        },
+        {
+          "year": 2025,
+          "tax": 497.13,
+          "penalties_interest": 114.34,
+          "collection_penalty": 113.26,
+          "total": 724.73
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 7343.11,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 497.13,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 497.13,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "COMB DOROTHY 4715 BATON ROUGE ST HOUSTON TX 77028 4715 BATON ROUGE ST TR 286D BLK 11 TRINITY GARDENS",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0660210000563",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.320951,
+        "lat": 29.819044
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0660210000563)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 2227,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0660210000563)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~43 x 61 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0660210000563)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "SALE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202525720",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "08/21/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-08-21: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202525720 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de COMB DOROTHY (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2025-342232 | 08/29/2025 | LIEN | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY | Desc: TRINITY GARDENS Block: 11 Tract: 286D",
+        "RP-2022-606427 | 12/30/2022 | LIEN | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY | Desc: TRINITY GARDENS Block: 11 Tract: 286D",
+        "RP-2019-500341 | 11/11/2019 | LIEN | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY | Desc: TRINITY GARDENS Block: 11 Tract: 286D",
+        "RP-2016-90621 | 03/03/2016 | ORDER | Grantor: ARANDA JOHN C Grantee: COMB DOROTHY EST Grantee: COMB MCKINLEY EST | Desc: TRINITY GARDENS Lot: 465 Block: 11 Related Docs",
+        "RP-2016-90620 | 03/03/2016 | ORDER | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY EST Grantee: COMB MCKINLEY EST | Desc: TRINITY GARDENS Lot: 465 Block: 11 Related Docs",
+        "RP-2016-90619 | 03/03/2016 | ORDER | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY EST Grantee: COMB MCKINLEY EST | Desc: TRINITY GARDENS Lot: 465 Block: 11 Related Docs",
+        "RP-2016-60561 | 02/12/2016 | NOTICE | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY EST Grantee: COMB MCKINLEY EST | Desc: TRINITY GARDENS Lot: 465 Block: 11 Related Docs",
+        "RP-2016-235574 | 06/02/2016 | NOTICE | Grantor: CITY OF HOUSTON Grantee: COMB DOROTHY EST Grantee: COMB MCKINLEY EST | Desc: TRINITY GARDENS Lot: 465 Block: 11 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'COMB DOROTHY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2018-273534 | 06/20/2018 | DEED | Grantor: COMB DOROTHY Grantor: COMB MCKINLEY Grantor: HARRIS COUNTY Grantor: ROSEN ALAN CONST Grantee: HALFON AMOS | Desc: TRINITY GARDENS Lot: 465 Block: 11"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'COMB DOROTHY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "LIEN": 3,
+        "ORDER": 3,
+        "NOTICE": 2,
+        "DEED": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'COMB DOROTHY')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "8 instruments as grantee, 1 as grantor (index, name 'COMB DOROTHY')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'COMB DOROTHY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 33988.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 17231.92,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 19391.28,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 19391.28,
+        "impuestos_que_hereda": 497.13,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 581.74,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 24470.15,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 22032.3,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.389,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "NO PARA DUPLEX",
+    "rationale": "Lote 2,227 sqft / 0% del predio en zona de inundacion especial (SFHA): heuristica contra la salida dúplex (no es un limite legal). Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 22032.3,
+    "all_in_cost_estimate": 24470.15,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}

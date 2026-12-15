@@ -1,0 +1,132 @@
+﻿tier,account_no,direccion,clase,lote_sqft,construccion_sqft,valor_hcad,apertura,apertura_pct_valor,homestead,dueno,precinto_tipo,flags
+A,0420540000059,"0 LANGLEY, HOUSTON, 77016",C2,108900,0,272250,43424.42,16.0%,no,LANGLEY ROAD BAPTIST CHURCH (1.0000%),Precinct 3; tipo SALE,
+A,0660940000055,"14042 AMBROSE ST, HOUSTON, 77045",C1,39395,0,189096,14005.96,7.4%,no,BENCHMARK HOLDINGS LLC (1.0000%),Precinct 7; tipo SALE,
+A,0591580140008,"0 BAYOU DR, HOUSTON, 77022",C1,9500,0,170600,35690.79,20.9%,no,MEGA SHIPPING LLC (1.0000%),Precinct 1; tipo SALE,
+A,0222330140007,"0 DELHI ST, HOUSTON, 77022",C1,6000,0,168000,31255.20,18.6%,no,CAMINO NUEVO LLC (1.0000%),Precinct 1; tipo SALE,
+A,0521900000003,"2826 DENNIS ST, HOUSTON, 77004",C1,5200,0,156000,124041.94,79.5%,no,MEGA SHIPPING LLC (1.0000%),Precinct 7; tipo SALE,
+A,0122680000004,"5818 HAIGHT ST, HOUSTON, 77028",C1,13500,0,131626,109724.28,83.4%,no,E & F CONSTRUCTION ENTERPRISES LLC (1.0000%),Precinct 3; tipo SALE,
+A,0680550000010,"0 THERON AVE, HOUSTON, 77022",C1,9170,0,120445,22514.22,18.7%,no,M & G SALES INC (1.0000%),Precinct 1; tipo SALE,
+A,0610060430028,"6013 W MONTGOMERY RD, HOUSTON, 77091",C1,9250,0,115209,7394.04,6.4%,no,JONES CHRISTOPHER A (1.0000%),Precinct 1; tipo SALE,
+A,0610060430029,"0 W MONTGOMERY RD, HOUSTON, 77091",C1,9250,0,115209,7394.04,6.4%,no,JONES CHRIS (1.0000%),Precinct 1; tipo SALE,
+A,0791730240015,"6415 OBAN ST, HOUSTON, 77085",C1,7500,0,108750,20603.66,18.9%,no,GUZMAN AUGUSTINE (1.0000%),Precinct 7; tipo SALE,
+A,0691050050015,"4530 DIXIE DR, HOUSTON, 77021",C1,7306,0,104601,4931.89,4.7%,no,WONDERLAND INC LLC (1.0000%),Precinct 7; tipo SALE,apertura <5% del valor HCAD: verificar si es el monto completo
+A,0332190190011,"6734 ENGLAND ST, HOUSTON, 77021",C1,5150,0,103000,10918.70,10.6%,no,DOMINGUEZ LUIS A (0.5000%); MOLINA GRISELDA (0.5000%),Precinct 7; tipo SALE,
+A,1021440000010,"501 RED BUD LN, BAYTOWN, 77520",C3,26040,0,91828,91828.00,100.0%,no,MUCKLEROY KAREN M & KEVIN (1.0000%),Precinct 8; tipo Sale,
+A,0720200070010,"0 WHITE ROCK ST, HOUSTON, 77051",C1,5250,0,84000,13839.03,16.5%,no,JOHNSON DANNY L (1.0000%),Precinct 7; tipo SALE,
+A,0511380110012,"8212 LIVINGSTON ST, HOUSTON, 77051",C1,5000,0,80000,41327.65,51.7%,no,LIVINGSTON STREET FAMILY TRUST (1.0000%),Precinct 7; tipo SALE,
+A,0642040020041,"6100 VAN ZANDT ST, HOUSTON, 77016",C1,40500,0,75625,8012.51,10.6%,no,MOORE PHILLIP III (1.0000%),Precinct 3; tipo SALE,
+A,0651280560334,"5518 KASHMERE ST, HOUSTON, 77026",C1,15000,0,74370,18315.00,24.6%,no,LARKIN CHARLES & IVORY (1.0000%),Precinct 1; tipo SALE,
+A,1425240010001,"0 BUCK ST, HOUSTON, 77020",C1,1825,0,68963,125000.00,181.3%,no,ESPLORA DEVELOPMENT LLC (1.0000%),Precinct 6; tipo EXE,
+A,1425240010002,"0 BUCK ST, HOUSTON, 77020",C1,1725,0,68513,,,no,ESPLORA DEVELOPMENT LLC (1.0000%),Precinct 6; tipo EXE,sin apertura publicada
+A,0660260010274,"5010 DENMARK ST, HOUSTON, 77016",C1,10800,0,68040,10381.08,15.3%,no,LONG GLADYS SMITH (1.0000%),Precinct 1; tipo SALE,
+A,0772470010010,"0 SUNBEAM, HOUSTON, 77033",C1,5700,0,67200,42755.16,63.6%,no,REESE OLIVE JEWELL (1.0000%),Precinct 7; tipo SALE,
+A,0761170140209,"7933 LINDA VISTA RD, HOUSTON, 77028",C1,7800,0,67155,9429.50,14.0%,no,E & F CONSTRUCTION ENTERPRISES LLC (1.0000%),Precinct 3; tipo SALE,
+A,1425240010003,"0 BUCK ST, HOUSTON, 77020",C1,1450,0,66555,,,no,ESPLORA DEVELOPMENT LLC (1.0000%),Precinct 6; tipo EXE,sin apertura publicada
+A,0731790000111,"4718 BOICEWOOD ST, HOUSTON, 77016",C1,9145,0,64909,,,no,JACKSON WILLIE (1.0000%),Precinct 1; tipo EXE,sin apertura publicada
+A,0350460180005,"0 BARTON ST, HOUSTON, 77028",C1,8172,0,64688,17848.70,27.6%,no,CURRENT OWNER (1.0000%),Precinct 3; tipo SALE,dueno generico en HCAD
+A,0300170080007,"8126 JEFFERY, HOUSTON, 77028",C1,4000,0,64000,14171.89,22.1%,no,GARCIA JUAN GALEANA (1.0000%),Precinct 3; tipo SALE,
+A,0642120000085,"0 FIRNAT ST, HOUSTON, 77093",C1,5100,0,62501,8103.62,13.0%,no,RODRIGUEZ JORGE (1.0000%),Precinct 1; tipo SALE,
+A,0770490040057,"10518 BAINBRIDGE ST, HOUSTON, 77016",C1,8060,0,61013,16615.93,27.2%,no,WORTHLESS LOT INC (1.0000%),Precinct 3; tipo SALE,
+A,0570050020033,"7910 LOCKWOOD DR, HOUSTON, 77016",C1,10308,0,60331,15004.00,24.9%,no,SELLS LOUIS (1.0000%),Precinct 1; tipo SALE,
+A,0331590170014,"0 BOULDER ST, HOUSTON, 77012",C1,5000,0,60000,7664.71,12.8%,no,RAMOS ANGEL (1.0000%),Precinct 6; tipo SALE,
+A,0651270330002,"0 WIPPRECHT ST, HOUSTON, 77026",C1,4357,0,47330,7505.03,15.9%,no,KAARI JEVON INC (1.0000%),Precinct 1; tipo SALE,
+A,0670760140358,"3809 REID ST, HOUSTON, 77026",C1,6250,0,47319,47319.00,100.0%,no,RANDALL HARGIE L SR ESTATE (1.0000%),Precinct 1; tipo SALE,
+A,0871130000432,"3306 WARDMONT ST, HOUSTON, 77093",C3,6264,0,43844,,,yes,DELEON EDY A (1.0000%),Precinct 1; tipo ReSale,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+A,0902320000010,"610 HAROLD LN, BAYTOWN, 77521",C3,6300,0,35910,35910.00,100.0%,no,MCCLURE MARY A (1.0000%),Precinct 8; tipo Sale,
+A,0660210000563,"4715 BATON ROUGE ST, HOUSTON, 77028",C1,2351,0,33988,17822.87,52.4%,no,COMB DOROTHY (1.0000%),Precinct 1; tipo SALE,
+A,0121870000005,"0 BOBBY BURNS, HOUSTON, 77028",C1,6750,0,32906,10935.61,33.2%,no,THAYER GAYLORD A (1.0000%),Precinct 3; tipo SALE,
+A,0122060000011,"5511 QUEENSLAND ST, HOUSTON, 77028",C1,6750,0,32906,7046.13,21.4%,no,ICEMAKERS INC (1.0000%),Precinct 3; tipo SALE,
+A,0122100000014,"0 BOBBY BURNS ST, HOUSTON, 77028",C1,6750,0,32906,10627.03,32.3%,no,CEREDA SLENTZ ESTATE OF (1.0000%),Precinct 3; tipo SALE,
+A,0512540040024,"1236 CHERRY ST, BAYTOWN, 77520",C1,2500,0,23269,44031.03,189.2%,no,MICHEL JUAN (1.0000%),Precinct 8; tipo Sale,
+A,0512540040026,"1236 CHERRY ST, BAYTOWN, 77520",C1,2500,0,23269,,,no,MICHEL JUAN (1.0000%),Precinct 8; tipo Sale,sin apertura publicada
+A,0512540040027,"1236 CHERRY ST, BAYTOWN, 77520",C1,2500,0,23269,,,no,MICHEL JUAN (1.0000%),Precinct 8; tipo Sale,sin apertura publicada
+A,1024560000005,"0 AIRPORT BL, HOUSTON, 77048",C1,1758,0,15822,7235.21,45.7%,no,ELK INTERNATIONAL CORP (1.0000%),Precinct 7; tipo SALE,
+A,1024560000004,"0 AIRPORT BL, HOUSTON, 77048",C1,1692,0,15228,7029.62,46.2%,no,ELK INTERNATIONAL CORP (1.0000%),Precinct 7; tipo SALE,
+A,0781230010072,"0 COLVIN, HOUSTON, 77013",C1,9000,0,15075,24786.00,164.4%,no,NEWMONT CALVARY BAPTIST CHURCH (1.0000%),Precinct 2; tipo SALE,
+A,1024560000003,"0 AIRPORT BL, HOUSTON, 77048",C1,1639,0,14751,6864.83,46.5%,no,ELK INTERNATIONAL CORP (1.0000%),Precinct 7; tipo SALE,
+A,1024560000002,"0 AIRPORT BL, HOUSTON, 77048",C1,1600,0,14400,6742.93,46.8%,no,ELK INTERNATIONAL CORP (1.0000%),Precinct 7; tipo SALE,
+A,0781230010076,"0 COLVIN, HOUSTON, 77013",C1,4680,0,9711,,,no,NEWMONT CALVARY BAPTIST (1.0000%),Precinct 2; tipo SALE,sin apertura publicada
+B,0440110010029,"30819 COCO ST, CYPRESS, 77433",A1,102204,8405,1423180,170454.76,12.0%,no,BERNABE JUAN CARLOS (1.0000%),Precinct 4; tipo Sale,
+B,1200670010006,"105 BIRDSALL ST, HOUSTON, 77007",A1,2500,3261,631817,150000.00,23.7%,no,FGMS HOLDINGS LLC (1.0000%),Precinct 1; tipo ReSale,
+B,0271830000011,"1607 CHAPMAN ST, HOUSTON, 77009",A1,5000,2754,548527,35753.18,6.5%,no,EDWARD CHARLES DESIGN GROUP LLC (1.0000%),Precinct 6; tipo Sale,
+B,1155030020015,"14911 TUPPERGLENN DR, HOUSTON, 77070",A1,11500,4027,505829,,,no,GAMA OFELIA YANEZ (1.0000%); IBARRA ALCIDES CRISPIN RODRIGUEZ (0.0000%),Precinct 1; tipo EXE,sin apertura publicada
+B,1149750020017,"8102 ASHLEY CIRCLE DR S, HOUSTON, 77071",A1,12000,3459,505512,,,no,NAPIER NIKKI L (0.5000%); GAMBLE ROBERT E (0.5000%),Precinct 7; tipo EOS,sin apertura publicada
+B,0871130000431,"3306 WARDMONT ST, HOUSTON, 77093",A1,7020,2340,437999,215000.00,49.1%,no,DELEON EDY A (1.0000%),Precinct 1; tipo ReSale,
+B,1416750010057,"20931 GRAND SURPRISE CT, CYPRESS, 77433",A1,6073,2461,429583,,,no,NAVY TAMARAH (1.0000%); SMITH CHRISTOPHER A (0.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1389930020029,"3713 CREEKMONT GARDENS LN, HOUSTON, 77091",A1,1829,1798,377113,,,no,NGUETSOP JOEL (1.0000%),Precinct 1; tipo EOS,sin apertura publicada
+B,1275880020018,"6803 LATCHMORE LN, HOUSTON, 77049",A1,7334,4007,376018,18940.06,5.0%,no,PATTERSON SONYA (1.0000%),Precinct 3; tipo EOS,
+B,1122990000002,"7638 ANTOINE DR, HOUSTON, 77088",A1,14664,3870,366766,64698.52,17.6%,no,HERNANDEZ HUGO BASURTO (1.0000%),Precinct 1; tipo Sale,
+B,1347800030012,"2403 GREY REEF DR, KATY, 77449",A1,5005,2577,359873,,,no,AWAIS JUNAID (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1271980050054,"18622 BRISTOL POINT LN, TOMBALL, 77377",A1,6663,2202,350480,14841.91,4.2%,no,FERRIS EMILY JANESE (1.0000%),Precinct 4; tipo AliasEOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1286800010019,"13726 LAKE LIVINGSTON DR, HOUSTON, 77044",A1,7800,2543,349562,24419.45,7.0%,no,HILBERT SHANTE (1.0000%),Precinct 3; tipo EOS,
+B,1414920030015,"21658 CALICO BUSH TRL, KATY, 77449",A1,5542,2390,334932,,,no,GUERRERO OSWALDO (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,0984570000284,"5403 CANDLECREST DR, HOUSTON, 77091",A1,9120,2371,328727,138427.67,42.1%,no,IDLEBIRD ELNORA S ESTATE OF (1.0000%),Precinct 1; tipo Sale,
+B,1097330000001,"15003 ROYAL SHADOWS DR, HOUSTON, 77082",A1,13200,1728,306259,,,no,CALDWELL GRACE ABUEVA (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1236230020042,"2615 CHATFORD HOLLOW LN, HOUSTON, 77014",A1,6529,2654,286065,5533.39,1.9%,no,WALKER JOHN (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1370320010022,"14310 PERSIMMON WOODS DR, HOUSTON, 77068",A1,5685,2050,279865,935.66,0.3%,no,SPURLOCK ROVANDA M (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1155380010005,"19011 WALDEN FOREST DR, HUMBLE, 77346",A1,10816,3071,277500,10437.45,3.8%,no,WILLIAMS TAVARIUS D (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1143210290029,"3427 CAVE SPRINGS DR, HUMBLE, 77339",A1,9150,2168,274605,1842.58,0.7%,no,BRIGGS ANDREW (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1232240060002,"20019 STERLING MEADOW CT, KATY, 77449",A1,6350,2274,273666,50000.00,18.3%,no,JOHNSON & STARR (1.0000%),Precinct 5; tipo ReSale,
+B,1274170040024,"10814 CANE GROVE LN, HOUSTON, 77075",A1,4442,1851,255646,,,no,AVALOS DANIEL P GARCIA DELEON SR (1.0000%); LEON ELIZABETH C (0.0000%),Precinct 2; tipo EOS,sin apertura publicada
+B,1259610010043,"9415 GNARLED CHESTNUT CT, HOUSTON, 77075",A1,4200,1782,250386,,,no,GLOVER SHEMARIA (0.5000%); MENDOZA ERICA P (0.5000%),Precinct 2; tipo EOS,sin apertura publicada
+B,1441060010034,"18406 RUNNING SHADOW CT, HOCKLEY, 77447",A1,6877,1598,248778,954.40,0.4%,no,BENITO MARIA S (0.5000%); HERNANDEZ SERGIO (0.5000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1141250100032,"15718 AMAPOLA DR, HOUSTON, 77083",A1,7320,2186,243569,,,no,KLEIN RICHARD A (0.5000%); DAVIS LINDA L ESTATE OF (0.5000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1307860020037,"2103 NAPLECHASE CREST DR, SPRING, 77373",A1,5335,1704,235333,960.62,0.4%,no,AGUILAR ROGER (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1055430000051,"4602 SCONE ST, HOUSTON, 77084",A1,7700,1767,231346,,,no,BRECKENRIDGE PROPERTY FUND LLC (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1076170000034,"11666 SAGEWIND DR, HOUSTON, 77089",A1,9454,1976,228504,,,no,CISNEROS ARTURO & GLORIA (1.0000%),Precinct 2; tipo EOS,sin apertura publicada
+B,1124880000037,"4322 REGENCY VILLA DR, HOUSTON, 77084",A1,4992,1609,226026,,,no,YARRINGTON JOHN (1.0000%),Precinct 5; tipo EXE,sin apertura publicada
+B,1157600030024,"18523 AUTUMN HILLS DR, KATY, 77449",A1,4725,1907,222372,,,no,TURET TERI M (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,1118850000028,"3323 WESTWICK DR, HOUSTON, 77082",A1,11168,2539,206600,,,no,WIESE AARON J (1.0000%),Precinct 5; tipo EOS,sin apertura publicada
+B,0591060000001,"3419 MICHIGAN ST, BAYTOWN, 77520",A1,7150,2901,203580,31279.52,15.4%,no,HILL R G & MARY (1.0000%),Precinct 8; tipo Sale,
+B,1078440000020,"7026 STONEY RIVER DR, SPRING, 77379",A1,8300,1470,199954,971.04,0.5%,no,TOHN IMMANUEL C & KAYLA (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1145940110025,"23514 PRAIRIE BIRD DR, SPRING, 77373",A1,4800,1016,169592,935.66,0.6%,no,LAMARCHE RODA N (1.0000%),Precinct 4; tipo EOS,apertura <5% del valor HCAD: verificar si es el monto completo
+B,1116160000050,"13023 NATURE TRL, HOUSTON, 77044",A1,8487,1328,164442,,,no,ALADE ZEDECK S (1.0000%),Precinct 7; tipo PluriesEOS,sin apertura publicada
+B,1136040000022,"17603 KAKERGLEN CT, HOUSTON, 77084",A1,7875,1372,139821,,,no,HARPER BRENDA (1.0000%),Precinct 5; tipo ALIAS EOS,sin apertura publicada
+B,0690320070002,"1002 S SHEPHERD DR, BAYTOWN, 77520",A1,7425,1285,104723,29588.98,28.3%,no,KIMBALL JENNIFER A ESTATE OF (1.0000%),Precinct 8; tipo Sale,
+B,0986360000250,"8525 OBSERVATORY, HOUSTON, 77088",A2,7860,1568,103359,13179.22,12.8%,no,VERSATILE INVESTMENTS LLC (1.0000%),Precinct 1; tipo Sale,
+B,0720510060004,"5030 COLLINS RD, HOUSTON, 77093",A1,14250,2814,82776,39227.45,47.4%,no,CHAVEZ MARTHA & JOSE C (1.0000%),Precinct 3; tipo Sale,
+B,1069760110076,"11875 ALGONQUIN DR, HOUSTON, 77089",A3,1628,0,27943,,,no,CHEN XUEPING (1.0000%),Precinct 2; tipo EOS,sin apertura publicada
+C,1453680020009,"8502 OCEANMIST COVE DR, CYPRESS, 77433",A1,8259,3172,447365,,,yes,ROEL RAMIRO JR (1.0000%),Precinct 5; tipo ALIAS EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1226330020002,"16031 CARLISLE PARK, HOUSTON, 77084",A1,9188,3474,425958,,,yes,MCCLINTOCK ROBERT V (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1418740010005,"2907 CHASE CROSS LN, HOUSTON, 77047",A1,4800,2386,378831,,,yes,MCNAIR RASHUNDA (1.0000%),Precinct 7; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1168750020018,"14202 REDBUD VALLEY TRL, HOUSTON, 77062",A1,8268,2520,369113,,,yes,MILIAN JOHN STEVEN & NICOLE MARIE (1.0000%),Precinct 8; tipo PluriesEOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1243720020005,"19002 FIR CANYON TRL, CYPRESS, 77429",A1,7999,2980,368665,6506.44,1.8%,yes,NGUYEN TAM CHI (1.0000%); TRAN THI HUYEN (0.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1060200000014,"510 HOUGHTON RD, KATY, 77450",A1,8295,2427,365769,,,yes,ROBBIE REBECCA LYNN & SEYTH LUADER (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1176870030001,"9442 BARRETTS GLEN CT, HOUSTON, 77065",A1,8888,2238,357900,112047.90,31.3%,yes,ORTEGA JUAN JOSE (1.0000%),Precinct 4; tipo Sale,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1309880020034,"16915 CHEROKEE LAKE LN, HOUSTON, 77044",A1,6241,2848,348380,11163.96,3.2%,yes,KOCH JEFFREY A & VANESSA M (1.0000%),Precinct 3; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1004900000030,"20502 MARILYN LN, SPRING, 77388",A1,11152,1930,340600,894.10,0.3%,yes,NOEL CLINTON & ROSHONDA (1.0000%),Precinct 4; tipo EXE,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1245840030017,"2923 INTREPID ELM ST, HOUSTON, 77084",A1,5775,2913,330258,,,yes,TRAN THONG & MINH H (1.0000%),Precinct 5; tipo PLURIES EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1410060020005,"3004 MAUGHAN HEIGHTS TRL, HOUSTON, 77047",A1,5285,1616,309492,,,yes,CAGE SHONTEL L (1.0000%),Precinct 7; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1503760010010,"12530 FLEET RIVER RD, HOUSTON, 77047",A1,6719,1650,307145,,,yes,JOLIVET CEDRIC (1.0000%),Precinct 7; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1410060020010,"3014 MAUGHAN HEIGHTS TRL, HOUSTON, 77047",A1,5185,1640,306349,,,yes,ARRISOLA DESTINY ELISE (1.0000%),Precinct 7; tipo AliasEOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1410060010001,"12526 NEWPORT ARCH LN, HOUSTON, 77047",A1,5057,1655,306340,15834.44,5.2%,yes,WASHINGTON LUCINDA LYONS (1.0000%),Precinct 7; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1410060010019,"12513 NEWPORT ARCH LN, HOUSTON, 77047",A1,5475,1634,305206,,,yes,EDWARDS RUDOLPH (1.0000%),Precinct 7; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1263690040012,"14711 FALL CREEK PRESERVE DR, HUMBLE, 77396",A1,5940,2567,303037,7630.74,2.5%,yes,JULIEN MABLE M (1.0000%),Precinct 3; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1381120020028,"14211 BROAD CYPRESS CT, HOUSTON, 77068",A1,9490,2008,301243,555.02,0.2%,yes,SOR THIDA (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1243640010009,"3135 DOGWOOD SPRINGS DR, HOUSTON, 77073",A1,6360,2463,296427,8327.94,2.8%,yes,ANDINO JONAS (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1288820010026,"18134 IRIS EDGE WAY, CYPRESS, 77429",A1,6663,2620,295038,6638.88,2.3%,yes,FAUSTO CHRISTOPHER (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1502630010004,"12415 STARRY SUMMER LN, HUMBLE, 77346",A1,5807,2003,294302,11181.06,3.8%,yes,DAVIS MARK ANTHONY (1.0000%); SPELLS TOI DEZUNA (0.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1270050030001,"15102 SIERRA RIDGE DR, HUMBLE, 77396",A1,5750,2295,288185,11988.88,4.2%,yes,BERRYMAN DARIEN & ARLISICIA (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1159320130027,"18194 GARDEN MANOR DR, HOUSTON, 77084",A1,6300,2018,284353,,,yes,GUY CHRISTINA (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1113690000065,"2003 FERNSPRAY LN, HOUSTON, 77084",A1,8190,1896,283751,,,yes,SALGADO LEOBIGILDO R (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1157750030013,"7747 PINE CENTER DR, HOUSTON, 77095",A1,6138,2076,275741,,,yes,JONES STAN J SR & LAVERNA (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,0934100000022,"7714 PELLA DR, HOUSTON, 77036",A1,9360,1818,272652,150372.10,55.2%,yes,BATZ TOMAS R & JOSE F (1.0000%),Precinct 5; tipo Sale,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1387640050022,"3555 PAGANINI PL, KATY, 77493",A1,6346,1570,268518,,,yes,NOLLEY ARTHUR W JR & MANUELA T (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1152830260020,"5227 SHADY MAPLE DR, HUMBLE, 77339",A1,7800,2224,267941,7549.56,2.8%,yes,MITCHELL ALICIA (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1283120020019,"7019 COATS CREEK LN, KATY, 77449",A1,5750,1670,256039,,,yes,POPE KASHALA TRANELLE (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1163710010020,"16615 CREEK TRL, HOUSTON, 77084",A1,11034,1776,252991,,,yes,GARCIA NICOLAS A (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1181080040005,"21211 RIVER COURT DR, KATY, 77449",A1,9200,1586,244816,,,yes,SANCHEZ SCOTT (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1195810030006,"16414 GREAT FRST, HUMBLE, 77346",A1,6050,2207,244595,12184.91,5.0%,yes,PACELY CORTNEY & LATIA (1.0000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1147160090002,"2810 PARK MEADOWS AVE, DEER PARK, 77536",A1,7752,1384,241630,,,yes,MAYER BRADLEY J & JAIME R (1.0000%),Precinct 8; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1090490000026,"16719 GLAMIS LN, HOUSTON, 77084",A1,7700,1514,235898,,,yes,CHAVEZ JUNIOR ALEXANDER (1.0000%); SAENZ DIANNE (0.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1098170000059,"3226 CASCADE CREEK DR, HUMBLE, 77339",A1,8576,2215,229075,935.66,0.4%,yes,CHISUM DAVID L (0.5000%); MONTENEGRO DAWN P (0.5000%),Precinct 4; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,1248170080029,"12326 KING HENRY DR, HOUSTON, 77044",A1,5097,1554,223561,7151.19,3.2%,yes,GOMEZ EDUARDO (1.0000%),Precinct 3; tipo EOS,homestead en el roll (posible redencion de 2 anos; revisar con abogado) | apertura <5% del valor HCAD: verificar si es el monto completo
+C,0251380000021,"7607 AVENUE F, HOUSTON, 77012",A1,6000,1597,174109,73171.66,42.0%,yes,FLORES ANITA M (0.5000%); CASTILLEJA PEDRO (0.5000%),Precinct 6; tipo Sale,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,0830120000015,"2915 CHARTER OAKS DR, HOUSTON, 77093",A1,7600,1065,153874,69239.00,45.0%,yes,CASTILLO DIONICIO & MARIA (1.0000%),Precinct 1; tipo Sale,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+C,1094580000055,"15507 TUMBLING RAPIDS DR, HOUSTON, 77084",A1,8050,2002,150337,,,yes,RAM FERIDOUN (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+D,1353060010002,"4459 N MACGREGOR WAY 145, HOUSTON, 77004",B1,102333,365578,43513932,,,no,AC CAMPUS VUE STUDENT HOUSING LLC (1.0000%),Precinct 7; tipo EOS,sin apertura publicada
+D,1142000100001,"4801 ALLENDALE RD 182, HOUSTON, 77017",B1,211746,147057,7696128,,,no,TC SPE 6 LLC (1.0000%),Precinct 2; tipo EOS,sin apertura publicada
+D,0410080080024,"3802 NASA ROAD 1 89, SEABROOK, 77586",B1,152460,66277,5401503,,,no,PELICAN REEF SEABROOK TX LLC (1.0000%),Precinct 8; tipo EOS,sin apertura publicada
+D,0590950000006,"3126 WISCONSIN ST, BAYTOWN, 77520",B2,5000,1104,121036,29789.41,24.6%,no,MANZO ORALIA (1.0000%),Precinct 8; tipo Sale,
+D,0590910000012,"3509 MARKET ST, BAYTOWN, 77520",F1,2500,0,22392,14833.46,66.2%,yes,CASTRO JOSE L & NORMA L (1.0000%),Precinct 8; tipo Sale,homestead en el roll (posible redencion de 2 anos; revisar con abogado)
+D,1371180020027,"20706 GENTLE RAIN CT, KATY, 77449",A1,7807,2636,,,,yes,BRIDGES LLOYD JR & LORETHA (1.0000%),Precinct 5; tipo EOS,sin apertura publicada | homestead en el roll (posible redencion de 2 anos; revisar con abogado)

@@ -1,0 +1,433 @@
+{
+  "property_id": "harris-2027-01-acct-1143210290029",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "3427 CAVE SPRINGS DR HUMBLE 77339",
+  "account_no": "1143210290029",
+  "cause_no": "202357777",
+  "intake": {
+    "opening_bid": {
+      "value": 1842.58,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 4; tipo EOS; sale# 5; sentencia 12/05/2023; anios_en_sentencia null - null; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "3427 CAVE SPRINGS DR, HUMBLE, 77339",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "BRIGGS ANDREW (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "3427 CAVE SPRINGS DR, KINGWOOD, TX, 77339-2249",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "9150",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.2101",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "2168",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1982",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "65208",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "203232",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "274605",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "282416",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 8040.0000xSF $64320 | Res Improved Table Value 1110.0000xSF $888",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 2264sf built 1982",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "03/07/2018 2018-RP-2018-103813 | 03/30/2010 2010-0127968 | 08/29/2005 2005-Y737957",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 29 BLK 29 WOODLAND HILLS VILLAGE SEC 12",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "03/07/2018",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1143210290029",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 1143210290029 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202357777 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de BRIGGS ANDREW (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.224305,
+        "lat": 30.062011
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1143210290029)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 8678,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1143210290029)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~76 x 120 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1143210290029)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EOS",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202357777",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "12/05/2023",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 cerro el 2025-12-05 (si hubo citacion por publicacion)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2024-96866 | 03/20/2024 | A/J | Grantor: SOUTH WOODLAND HILLS VILLAGE COMMUNITY ASSOCIATION INC Grantee: BRIGGS ANDREW | Comment: SEE INSTRUMENT",
+        "RP-2022-569946 | 12/01/2022 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: NBKC BANK Grantee: BRIGGS ANDREW Grantee: BRIGGS KRISTIN | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2021-657185 | 11/15/2021 | LIEN | Grantor: SOUTH WOODLAND HILLS VILLAGE COMMUNITY ASSOCIATION Grantor: TOLLETT LUKE P Grantee: BRIGGS ANDREW | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29",
+        "RP-2020-627366 | 12/21/2020 | NOTICE | Grantor: BRIGGS ANDREW Grantor: LEGEND CLASSIC HOMES LTD Grantee: BRIGGS ANDREW Grantee: LEGEND CLASSIC HOMES LTD | Desc: CAMILLO LAKES Sec: 4 Lot: 49 Block: 4",
+        "RP-2020-627364 | 12/21/2020 | W/D | Grantor: LEGEND CLASSIC HOMES LTD Grantee: BRIGGS ANDREW Grantee: BRIGGS ANGELIQUE SIMONE | Desc: CAMILLO LAKES Sec: 4 Lot: 49 Block: 4",
+        "RP-2020-522595 | 10/28/2020 | NOTICE | Grantor: BRIGGS ANDREW DALE Grantor: BRIGGS BRITTANY RIDGWAY Grantor: RIDGWAY DENISE A Grantor: RIDGWAY JOHN L Grantee: BRIGGS ANDREW DALE Grantee: BRIGGS BRITTANY RIDGWAY Grantee: RIDGWAY DENISE A Grantee: RIDGWAY JOHN L | Desc: BAYWOOD OAKS VILLAGE Sec: 4 Lot: 5 Block: 2 Related Docs",
+        "RP-2020-522593 | 10/28/2020 | W/D | Grantor: RIDGEWAY DENISE A Grantor: RIDGEWAY JOHN L Grantee: BRIGGS ANDREW DALES Grantee: BRIGGS BRITTANY RIDGEWAY | Desc: BAYWOOD OAKS VILLAGE Sec: 4 Lot: 5 Block: 2",
+        "RP-2020-375462 | 08/17/2020 | REL | Grantor: FAIRWAY INDEPENDENT MORTGAGE Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: BRIGGS ANDREW | Desc: FALL CREEK Sec: 30 Lot: 4 Block: 3 Related Docs",
+        "RP-2019-182890 | 05/03/2019 | REL | Grantor: FIRST COMMUNITY MORTGAGE INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: BRIGGS ANDREW N Grantee: BRIGGS KRISTIN C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2019-173654 | 04/29/2019 | W/D | Grantor: CORPORATE RELOCATION INC Grantor: CORPORATE RELOCATION LLC Grantee: BRIGGS ANDREW Grantee: BRIGGS KRISTIN | Desc: FALL CREEK Sec: 30 Lot: 4 Block: 3",
+        "RP-2018-103813 | 03/13/2018 | W/D | Grantor: ABRAHAM MARIA E Grantor: ABRAHAM MARIA ELENA Grantee: BRIGGS ANDREW | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BRIGGS ANDREW')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2025-340191 | 08/28/2025 | MODIF | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: NEWREZ LLC Grantee: SHELLPOINT MORTGAGE SERVICING | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2024-363320 | 10/01/2024 | MODIF | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: NEWREZ LLC Grantee: SHELLPOINT MORTGAGE SERVICING | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2023-51338 | 02/14/2023 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: POLUNSKY ALLAN B | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29",
+        "RP-2023-51337 | 02/14/2023 | MODIF | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: NEWREZ LLC Grantee: SHELLPOINT MORTGAGE SERVICING | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2023-472488 | 12/15/2023 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: POLUNSKY ALLAN B | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2023-472487 | 12/15/2023 | MODIF | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: NEWREZ LLC Grantee: SHELLPOINT MORTGAGE SERVICING | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2022-545042 | 11/09/2022 | W/D | Grantor: BRIGGS ANDREW Grantor: BRIGGS KRISTIN Grantee: FISHER ANGELIA LANELL | Desc: FALL CREEK Sec: 30 Lot: 4 Block: 3",
+        "RP-2021-595118 | 10/15/2021 | MTG | Grantor: BRIGGS ANDREW Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: SEE INSTRUMENT | Desc: WOODLAND HILLS Sec: 21 Lot: 29 Block: 29",
+        "RP-2021-595117 | 10/15/2021 | MODIF | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: NEWREZ LLC Grantee: SHELLPOINT MORTGAGE SERVICING | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs",
+        "RP-2020-627366 | 12/21/2020 | NOTICE | Grantor: BRIGGS ANDREW Grantor: LEGEND CLASSIC HOMES LTD Grantee: BRIGGS ANDREW Grantee: LEGEND CLASSIC HOMES LTD | Desc: CAMILLO LAKES Sec: 4 Lot: 49 Block: 4",
+        "RP-2020-627365 | 12/21/2020 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS ANGELIQUE SIMONE Grantee: FIRST CHOICE LENDING GROUP LP Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BURNS MICHAEL | Desc: CAMILLO LAKES Sec: 4 Lot: 49 Block: 4",
+        "RP-2020-522595 | 10/28/2020 | NOTICE | Grantor: BRIGGS ANDREW DALE Grantor: BRIGGS BRITTANY RIDGWAY Grantor: RIDGWAY DENISE A Grantor: RIDGWAY JOHN L Grantee: BRIGGS ANDREW DALE Grantee: BRIGGS BRITTANY RIDGWAY Grantee: RIDGWAY DENISE A Grantee: RIDGWAY JOHN L | Desc: BAYWOOD OAKS VILLAGE Sec: 4 Lot: 5 Block: 2 Related Docs",
+        "RP-2020-522594 | 10/28/2020 | D/T | Grantor: BRIGGS ANDREW DALE Grantor: BRIGGS BRITTANY RIDGWAY Grantee: NAVY FEDERAL CREDIT UNION Trustee: POLUNSKY ALLAN B | Desc: BAYWOOD OAKS VILLAGE Sec: 4 Lot: 5 Block: 2",
+        "RP-2020-337185 | 07/28/2020 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS KRISTIN Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: NBKC BANK Trustee: GOOCH FREDRIC J | Desc: FALL CREEK Sec: 30 Lot: 4 Block: 3 Related Docs",
+        "RP-2019-173655 | 04/29/2019 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS KRISTIN Grantee: FAIRWAY INDEPENDENT MORTGAGE CORPORATION Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: PORTERFIELD CYNTHIA | Desc: FALL CREEK Sec: 30 Lot: 4 Block: 3 Related Docs",
+        "RP-2019-166009 | 04/24/2019 | W/D | Grantor: BRIGGS ANDREW N Grantor: BRIGGS KRISTIN C Grantee: MCCORMICK DUKE Grantee: NGUYEN QUYEN K | Desc: FALL CREEK Sec: 15 Lot: 63 Block: 1",
+        "RP-2018-103814 | 03/13/2018 | D/T | Grantor: BRIGGS ANDREW Grantor: BRIGGS ASHLEY Grantee: GUARANTEED RATE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 29 Block: 29 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BRIGGS ANDREW')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "A/J": 1,
+        "REL": 3,
+        "LIEN": 1,
+        "NOTICE": 4,
+        "W/D": 6,
+        "MODIF": 5,
+        "D/T": 7,
+        "MTG": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BRIGGS ANDREW')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "11 instruments as grantee, 17 as grantor (index, name 'BRIGGS ANDREW')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BRIGGS ANDREW')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 274605.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 139224.74,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 2004.73,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "No hay estado de cuenta de impuestos (cota de costo desconocida). Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

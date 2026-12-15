@@ -1,0 +1,435 @@
+{
+  "property_id": "harris-2027-01-acct-0720510060004",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "5030 COLLINS RD HOUSTON 77093",
+  "account_no": "0720510060004",
+  "cause_no": "202419911",
+  "intake": {
+    "opening_bid": {
+      "value": 39227.45,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 3; tipo Sale; sale# 1; sentencia 03/26/2026; anios_en_sentencia 2007 - 2013; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "5030 COLLINS RD, HOUSTON, 77093",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "CHAVEZ MARTHA & JOSE C (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "11638 NEWHALL ST, HOUSTON, TX, 77093-1742",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "14250",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.3272",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "2814",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1960",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "25707",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "56523",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "82776",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "82776",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 9120.0000xSF $20064 | Res Improved Table Value 5130.0000xSF $5643",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 3168sf built 1960",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "09/01/2012 2012-0590690",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 4 & TR 3B BLK 6 LYNCREST",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "09/01/2012",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0720510060004",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 0720510060004 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202419911 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de CHAVEZ MARTHA & JOSE C (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.317669,
+        "lat": 29.88908
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0720510060004)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 14242,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0720510060004)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~94 x 153 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0720510060004)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202419911",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "03/26/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-03-26: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-490558 | 12/10/2026 | REL | Grantor: FNA VI LLC Grantor: HUNTER-KELSEY IV LLC Grantor: PROPEL FINANCIAL SERVICES Grantee: CHAVEZ JOSE C Grantee: CHAVEZ MARTHA | Desc: LYNNCREST SUBDIVISION Block: 6 Related Docs",
+        "RP-2026-337990 | 08/19/2026 | REL | Grantor: NATIONAL CITY BANK Grantor: NATIONAL CITY MORTGAGE Grantor: PNC BANK NATIONAL ASSOCIATION Grantee: CHAVEZ ISAIAS A Grantee: CHAVEZ MARTHA Y | Desc: BEAR CREEK GLEN Lot: 21 Block: 2 Related Docs",
+        "RP-2026-170077 | 05/01/2026 | W/D | Grantor: PRICE DANIEL B Grantor: RUIZ ALEXIS Grantee: CHAVEZ MARTHA PATRICIA ARANDAS | Desc: WESTLAKE FOREST Sec: 2 Lot: 56 Block: 8",
+        "RP-2025-307845 | 08/06/2025 | REL | Grantor: WELLS FARGO BANK N A Grantee: CHAVEZ HECTOR Grantee: CHAVEZ HECTOR J Grantee: CHAVEZ MARTHA Grantee: CHAVEZ MARTHA P | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2024-215273 | 06/13/2024 | W/D | Grantor: CHAVEZ HECTOR JAVIER Grantee: CHAVEZ MARTHA P Grantee: FERNANDEZ MARTHA | Desc: WESTBANK Sec: 4 Lot: 2 Block: 8",
+        "RP-2023-71365 | 03/02/2023 | REL | Grantor: LVNV FUNDING LLC Grantee: CHAVEZ MARTHA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-7137 | 01/05/2022 | REL | Grantor: BANK OF AMERICA N A Grantor: FIRST AMERICAN MORTGAGE SOLUTIONS LLC Grantee: CHAVEZ JAIME Grantee: CHAVEZ MARTHA F Grantee: FLORES MARTHA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-344073 | 07/01/2022 | W/D | Grantor: CHAVEZ ISAIAS ANTHONY Grantee: CHAVEZ MARTHA YUSEB | Desc: BEAR CREEK GLEN Lot: 21 Block: 2",
+        "RP-2022-335548 | 06/29/2022 | REL | Grantor: CACHET CONDOMINIUMS Grantor: SUGAR BRANCH CONDOMINIUM ASSOCIATION Grantee: CHAVEZ MARTHA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2021-107799 | 03/03/2021 | REL | Grantor: BANCO POPULAR NORTH AMERICA Grantor: POPULAR BANK Grantee: CHAVEZ MARTHA Grantee: SANCHEZ JOSE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-20602 | 01/15/2020 | DEED | Grantor: CHAVEZ MARTHA Grantee: CHAVEZ ANTHONY Grantee: CHAVEZ ERNEST JR Grantee: CHAVEZ MARTHA Grantee: CHAVEZ RODNEY Grantee: SWANSON SOPHIA Grantee: THOMPSON MONICA | Desc: SHERWOOD TRAILS Sec: 1 Lot: 134 Block: 4",
+        "RP-2019-150374 | 04/15/2019 | NOTICE | Grantor: CHAVEZ MARTHA E Grantor: CHAVEZ VICENTE Grantor: HARDY VENTURES LLC Grantee: CHAVEZ MARTHA E Grantee: CHAVEZ VICENTE Grantee: HARDY VENTURES LLC | Desc: SOUTHMORE PLAZA Sec: 5 Lot: 74 Block: 10",
+        "RP-2019-150372 | 04/15/2019 | W/D | Grantor: HARDY VENTURES LLC Grantee: CHAVEZ MARTHA ELVIA Grantee: CHAVEZ VICENTE | Desc: SOUTHMORE PLAZA Sec: 5 Lot: 74 Block: 10",
+        "RP-2018-423597 | 09/14/2018 | REL | Grantor: SHARED RESOURCES CREDIT UNION Grantee: CHAVEZ JUAN M Grantee: CHAVEZ MARTHA | Desc: RED BLUFF TERRACE Sec: 5 Lot: 31 Block: 38 Related Docs",
+        "RP-2018-333504 | 07/24/2018 | L/P | Grantor: SUGAR BRANCH CONDOMINIUM ASSOCIATION Grantee: CHAVEZ MARTHA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-133732 | 03/29/2018 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: CHAVEZ FIDEL Grantee: CHAVEZ MARTHA ALICIA | Comment: SEE INSTRUMENT Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHAVEZ MARTHA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-322662 | 08/10/2026 | W/D | Grantor: CHAVEZ MARTHA YUSEB Grantee: OJEDA NATALY LOPEZ Grantee: RODRIGUEZ JOSE ALEJANDRO DE LA HOZ | Desc: BEAR CREEK GLEN Lot: 21 Block: 2",
+        "RP-2026-170078 | 05/01/2026 | D/T | Grantor: CHAVEZ MARTHA PATRICIA ARANDAS Grantee: KINGS MORTGAGE SERVICES INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK MANN & GRAHAM LLP | Desc: WESTLAKE FOREST Sec: 2 Lot: 56 Block: 8",
+        "RP-2025-116231 | 04/01/2025 | L/P | Grantor: CHAVEZ MARTA Grantor: CHAVEZ MARTHA J Grantee: CLEMENTS DONALD G Grantee: LWT LLC Grantee: NICHOLSON J ART Grantee: WREN BARRY C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-266785 | 05/20/2022 | AFFT | Grantor: ANDERSON DANIEL SR Grantor: CHAVEZ MARTHA L Grantor: MORALES YOLANDA Grantee: ANDERSON BELINDA | Desc: CYPRESS POINT SUBDIVISION Sec: 7 Lot: 10 Related Docs",
+        "RP-2020-20602 | 01/15/2020 | DEED | Grantor: CHAVEZ MARTHA Grantee: CHAVEZ ANTHONY Grantee: CHAVEZ ERNEST JR Grantee: CHAVEZ MARTHA Grantee: CHAVEZ RODNEY Grantee: SWANSON SOPHIA Grantee: THOMPSON MONICA | Desc: SHERWOOD TRAILS Sec: 1 Lot: 134 Block: 4",
+        "RP-2019-275945 | 06/28/2019 | ASSGN | Grantor: ALDINE ISD Grantor: CHAVEZ JOSE Grantor: CHAVEZ MARTHA Grantee: TLF NATIONAL TAX LIEN | Desc: LYNCREST Lot: 4 Block: 6 Tract: 3B",
+        "RP-2019-150374 | 04/15/2019 | NOTICE | Grantor: CHAVEZ MARTHA E Grantor: CHAVEZ VICENTE Grantor: HARDY VENTURES LLC Grantee: CHAVEZ MARTHA E Grantee: CHAVEZ VICENTE Grantee: HARDY VENTURES LLC | Desc: SOUTHMORE PLAZA Sec: 5 Lot: 74 Block: 10",
+        "RP-2019-150373 | 04/15/2019 | D/T | Grantor: CHAVEZ MARTHA ELVIA Grantor: CHAVEZ VICENTE Grantee: HARDY VENTURES LLC Trustee: BADGER TRAVIS | Desc: SOUTHMORE PLAZA Sec: 5 Lot: 74 Block: 10 Related Docs",
+        "RP-2018-438184 | 09/25/2018 | ASSGN | Grantor: CHAVEZ JOSE C Grantor: CHAVEZ MARTHA Grantor: HARRIS COUNTY Grantor: HARRIS COUNTY DEPARTMENT OF EDUCATION Grantor: HARRIS COUNTY FLOOD CONTROL DISTRICT Grantor: HARRIS COUNTY HOSPITAL DISTRICT Grantor: HC ESD #1 Grantor: HC ESD #25 Grantor: LONE STAR COLLEGE SYSTEM Grantor: PORT OF HOUSTON AUTHORITY Grantee: TLF NATIONAL TAX LIEN TRUST 2017-1 | Desc: LYNCREST Lot: 4 Block: 6 Tract: 3B Related Docs",
+        "RP-2018-423599 | 09/14/2018 | AFFT | Grantor: CHAVEZ JUAN M Grantor: CHAVEZ MARTHA E Grantee: SEE INSTRUMENT | Desc: RED BLUFF TERRACE Sec: 5 Lot: 31 Block: 38",
+        "RP-2018-423598 | 09/14/2018 | D/T | Grantor: CHAVEZ JUAN M Grantor: CHAVEZ MARTHA E Grantee: SHARED RESOURCES CREDIT UNION Trustee: BAIRD MICHAEL FRITZ | Desc: RED BLUFF TERRACE Sec: 5 Lot: 31 Block: 38",
+        "RP-2018-287068 | 06/27/2018 | D/T | Grantor: CHAVEZ MARTHA Grantee: ACTION IMMIGRATION BONDS & INSURANCE SERVICES INC Trustee: BANKERS INSURANCE COMPANY | Desc: LYNCREST SUBDIVISION Lot: 9 Block: 5",
+        "RP-2018-267164 | 06/15/2018 | D/T | Grantor: CHAVEZ MARTHA Grantor: VILLARREAL JORGE ALONSO DELGADO Grantee: SUNCOAST INVESTMENT GROUP LLC Trustee: NEWSOM STEVEN | Desc: FREEWAY MANOR Sec: 6 Lot: 27 Block: 20",
+        "RP-2016-28067 | 01/22/2016 | W/D | Grantor: CHAVEZ MARTHA Grantor: PITA ELISEO Grantee: MARTINEZ JUAN CARLOS GOMEZ Grantee: PITA-CHAVEZ JUANA | Desc: HOUSTON MANOR Block: 6"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHAVEZ MARTHA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "REL": 9,
+        "W/D": 6,
+        "DEED": 2,
+        "NOTICE": 2,
+        "L/P": 2,
+        "D/T": 5,
+        "AFFT": 2,
+        "ASSGN": 2
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHAVEZ MARTHA')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "16 instruments as grantee, 14 as grantor (index, name 'CHAVEZ MARTHA')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'CHAVEZ MARTHA')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 82776.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 41967.43,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 42679.47,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "No hay estado de cuenta de impuestos (cota de costo desconocida). Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

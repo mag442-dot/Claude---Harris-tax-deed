@@ -1,0 +1,421 @@
+{
+  "property_id": "harris-2027-01-acct-1274170040024",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "10814 CANE GROVE LANE HOUSTON 77075",
+  "account_no": "1274170040024",
+  "cause_no": "202528789",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 2; tipo EOS; sale# 3; sentencia 02/10/2026; anios_en_sentencia null - null; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "10814 CANE GROVE LN, HOUSTON, 77075",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "AVALOS DANIEL P GARCIA DELEON SR (1.0000%); LEON ELIZABETH C (0.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "10814 CANE GROVE LN, HOUSTON, TX, 77075-4088",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "4442",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1020",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "1851",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2007",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "37579",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "216824",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "255646",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "264819",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 4400.0000xSF $37400 | Res Improved Table Value 42.0000xSF $179",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 2444sf built 2007",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/19/2021 2021-RP-2021-212594 | 06/26/2007 2007-0399423 | 06/26/2007 2019-RP-2019-46138",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 24 BLK 4 DURHAM PARK SEC 4",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "04/19/2021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1274170040024",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 1274170040024 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202528789 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de AVALOS DANIEL P GARCIA DELEON SR (1.0000 en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.26272,
+        "lat": 29.608378
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1274170040024)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 4429,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1274170040024)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~41 x 110 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1274170040024)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EOS",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202528789",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "02/10/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-02-10: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-230192 | 06/10/2026 | REL | Grantor: CAPITAL ONE N A Grantor: NATIONSTAR MORTGAGE LLC Grantor: ROCKET MORTGAGE LLC Grantor: RUSHMORE LOAN MANAGEMENT SERVICES LLC Grantee: AVALOS BRENDA Grantee: AVALOS DANIEL Grantee: AVALOS DANIEL OMAR | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2025-457913 | 11/18/2025 | W/D | Grantor: AVALOS DANIEL PEREZ Grantor: SUHUL ALBERTINA JACOBA PU Grantee: AVALOS DANIEL PEREZ Grantee: PU DANIEL ALEXANDER PEREZ Grantee: SUHUL ALBERTINA JACOBA PU | Desc: QUIMBY ADDITION Lot: 40",
+        "RP-2025-110793 | 03/27/2025 | W/D | Grantor: DELGADO MARTIN H Grantee: AVALOS DANIEL PEREZ Grantee: PU DANIEL ALEXANDER PEREZ Grantee: SUHUL ALBERTINA JACOBA PU | Desc: LIBERTY TERRACE Lot: 25 Block: 3",
+        "RP-2024-258520 | 07/18/2024 | LIEN | Grantor: ARCHER NOW LLC Grantor: DURHAM PARK COMMUNITY ASSOCIATION Grantor: GOODWIN & COMPANY Grantor: HAYS CLINT Grantee: AVALOS DANIEL Grantee: LEON ELIZABETH | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2022-155608 | 03/24/2022 | L AFFT | Grantor: QUEEN READY MIX INC Grantee: AVALOS DANIEL SUHUL & ALBERTINA J PU Grantee: RIGOS CONCRETE LLC | Comment: SEE INSTRUMENT",
+        "RP-2021-448822 | 08/09/2021 | NOTICE | Grantor: AVALOS DANIEL Grantor: BORGMAN ROBERT Grantor: CABALLERO ROXANN Grantee: AVALOS DANIEL Grantee: BORGMAN ROBERT Grantee: CABALLERO ROXANN | Desc: SPRING BRANCH Sec: 3 Lot: 4 Block: 8",
+        "RP-2021-448820 | 08/09/2021 | W/D | Grantor: BORGMAN ROBERT Grantor: CABALLERO ROXANN Grantee: AVALOS BRENDA Grantee: AVALOS DANIEL | Desc: SPRING BRANCH Sec: 3 Lot: 4 Block: 8",
+        "RP-2021-212597 | 04/20/2021 | NOTICE | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: CRUZ JUANA ESCALANTE DE Grantor: DE LA CRUZ JUANA B Grantor: LEON ELIZABETH CASTILLO Grantee: AVALOS DANIEL P GARCIA DE LEON SR Grantee: CRUZ JUANA ESCALANTE DE Grantee: DE LA CRUZ JUANA B Grantee: LEON ELIZABETH CASTILLO | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2021-212596 | 04/20/2021 | NOTICE | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: CRUZ JUANA ESCALANTE DE Grantor: DE LA CRUZ JUANA B Grantor: LEON ELIZABETH CASTILLO Grantee: AVALOS DANIEL P GARCIA DE LEON SR Grantee: CRUZ JUANA ESCALANTE DE Grantee: DE LA CRUZ JUANA B Grantee: LEON ELIZABETH CASTILLO | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2021-212594 | 04/20/2021 | W/D | Grantor: CRUZ JUANA ESCALANTE DE Grantor: DE LA CRUZ JUANA B Grantee: AVALOS DANIEL P GARCIA DE LEON SR Grantee: LEON ELIZABETH CASTILLO | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2019-556409 | 12/17/2019 | W/D | Grantor: GIRALDO STEVEN Grantee: AVALOS DANIEL PEREZ Grantee: PU SUHUL ALBERTINA J | Comment: SEE INSTRUMENT",
+        "RP-2016-291478 | 07/06/2016 | REL | Grantor: CAPITAL ONE N A Grantee: AVALOS BRENDA Grantee: AVALOS DANIEL Grantee: AVALOS DANIEL OMAR | Comment: SEE INSTRUMENT Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AVALOS DANIEL')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-136203 | 04/10/2026 | MTG | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: LEON ELIZABETH CASTILLO Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: SEE INSTRUMENT | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2025-457913 | 11/18/2025 | W/D | Grantor: AVALOS DANIEL PEREZ Grantor: SUHUL ALBERTINA JACOBA PU Grantee: AVALOS DANIEL PEREZ Grantee: PU DANIEL ALEXANDER PEREZ Grantee: SUHUL ALBERTINA JACOBA PU | Desc: QUIMBY ADDITION Lot: 40",
+        "RP-2025-22745 | 01/23/2025 | MTG | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: LEON ELIZABETH CASTILLO Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: SEE INSTRUMENT | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2021-448822 | 08/09/2021 | NOTICE | Grantor: AVALOS DANIEL Grantor: BORGMAN ROBERT Grantor: CABALLERO ROXANN Grantee: AVALOS DANIEL Grantee: BORGMAN ROBERT Grantee: CABALLERO ROXANN | Desc: SPRING BRANCH Sec: 3 Lot: 4 Block: 8",
+        "RP-2021-448821 | 08/09/2021 | D/T | Grantor: AVALOS BRENDA Grantor: AVALOS DANIEL Grantee: LOANDEPOT.COM LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK MANN & GRAHAM LLP | Desc: SPRING BRANCH Sec: 3 Lot: 4 Block: 8",
+        "RP-2021-212597 | 04/20/2021 | NOTICE | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: CRUZ JUANA ESCALANTE DE Grantor: DE LA CRUZ JUANA B Grantor: LEON ELIZABETH CASTILLO Grantee: AVALOS DANIEL P GARCIA DE LEON SR Grantee: CRUZ JUANA ESCALANTE DE Grantee: DE LA CRUZ JUANA B Grantee: LEON ELIZABETH CASTILLO | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2021-212596 | 04/20/2021 | NOTICE | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: CRUZ JUANA ESCALANTE DE Grantor: DE LA CRUZ JUANA B Grantor: LEON ELIZABETH CASTILLO Grantee: AVALOS DANIEL P GARCIA DE LEON SR Grantee: CRUZ JUANA ESCALANTE DE Grantee: DE LA CRUZ JUANA B Grantee: LEON ELIZABETH CASTILLO | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4",
+        "RP-2021-212595 | 04/20/2021 | D/T | Grantor: AVALOS DANIEL P GARCIA DE LEON SR Grantor: LEON ELIZABETH CASTILLO Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: TOWN SQUARE MORTGAGE Grantee: TOWN SQUARE MORTGAGE AND INVESTMENTS LLC Trustee: TROY D PHILLIPS P C | Desc: DURHAM PARK Sec: 4 Lot: 24 Block: 4 Related Docs",
+        "RP-2020-75355 | 02/19/2020 | A/J | Grantor: AVALOS DANIEL Grantee: AAA TEXAS COUNTY MUT. INS. CO. | Comment: SEE INSTRUMENT",
+        "RP-2016-256302 | 06/15/2016 | D/T | Grantor: AVALOS BRENDA Grantor: AVALOS DANIEL Grantor: AVALOS DANIEL OMAR Grantee: CAPITAL ONE N A Trustee: JOSHI ABHIJIT | Desc: SPRING POINT CONDOMINIUMS Unit: 325 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AVALOS DANIEL')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "REL": 2,
+        "W/D": 6,
+        "LIEN": 1,
+        "L AFFT": 1,
+        "NOTICE": 6,
+        "MTG": 2,
+        "D/T": 3,
+        "A/J": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AVALOS DANIEL')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "12 instruments as grantee, 10 as grantor (index, name 'AVALOS DANIEL')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'AVALOS DANIEL')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 255646.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 129612.52,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "El condado aun no publica la apertura. No hay estado de cuenta de impuestos (cota de costo desconocida). Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

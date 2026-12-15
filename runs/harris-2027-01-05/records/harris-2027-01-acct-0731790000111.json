@@ -1,0 +1,510 @@
+{
+  "property_id": "harris-2027-01-acct-0731790000111",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "4718 BOICEWOOD ST HOUSTON 77076",
+  "account_no": "0731790000111",
+  "cause_no": "CV21C0025828",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 1; tipo EXE; sale# 2; sentencia 07/21/2009; anios_en_sentencia null - null; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "4718 BOICEWOOD ST, HOUSTON, 77016",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "JACKSON WILLIE (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "4718 BOICEWOOD ST, HOUSTON, TX, 77016-5103",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "C1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "9145",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.2099",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "64909",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "64909",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "64909",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Vacant Table Value 8600.0000xSF $64500 | Res Vacant Table Value 545.0000xSF $409",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/03/2012 2012-0159215 | 09/03/2013 2013-0488277",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 111 BUCKINGHAM PLACE SEC 1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "09/03/2013",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "tax_statement": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0731790000111",
+      "retrieved_at": "2026-12-15",
+      "note": "El condado no produjo estado de cuenta (cuenta no certificada, inexistente o error)."
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "tax",
+      "item": "Pedir estado de cuenta de 0731790000111 al Tax Office (713-274-8120)",
+      "why": "statement no disponible en hctax.net"
+    },
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause CV21C0025828 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de JACKSON WILLIE (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.320352,
+        "lat": 29.842432
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0731790000111)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 9026,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0731790000111)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~59 x 154 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0731790000111)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EXE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "CV21C0025828",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "07/21/2009",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 cerro el 2011-07-21 (si hubo citacion por publicacion)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-354725 | 08/31/2026 | REL | Grantor: CITIMORTGAGE INC Grantee: JACKSON WILLIE C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2026-304037 | 07/28/2026 | AFFT | Grantor: JACKSON DARRELL Grantor: NWOSU BARBARA Grantor: WASHINGTON TRESHA Grantee: JACKSON WILLIE EST | Desc: SMALLWOOD TERRACE Lot: 13 Block: 15",
+        "RP-2026-209965 | 05/28/2026 | AFFT | Grantor: TILLMAN SEGRID Grantor: WILLIAMS-BROOKS VANESSA FAYE Grantee: COLLINS LOUARIE EST Grantee: HUNTER JOSIE JACKSON EST Grantee: JACKSON DORETHA EST Grantee: JACKSON ESPER EST Grantee: JACKSON LORRAINE EST Grantee: JACKSON OLLIE Grantee: JACKSON PERNELL EST Grantee: JACKSON ROOSEVELT EST Grantee: JACKSON WILLIE Grantee: JACKSON WILLIE EST Grantee: JACKSON WILLIE JR EST Grantee: WILLIAMS BERNICE EST | Comment: SEE INSTRUMENT",
+        "RP-2026-185009 | 05/12/2026 | A/J | Grantor: PALLIDA L L C Grantor: PHARIA L L C Grantee: JACKSON WILLIE J | Comment: SEE INSTRUMENT",
+        "RP-2025-42184 | 02/05/2025 | DEED | Grantor: JACKSON WILLIE JEAN Grantor: WILLIAMS WILLIE JEAN Grantee: JACKSON WILLIE JEAN Grantee: WILLIAMS HENRY JR Grantee: WILLIAMS MARVIN Grantee: WILLIAMS WILLIE JEAN | Desc: TUSKEGEE PLAZA Lot: 9 Related Docs",
+        "RP-2025-294125 | 07/28/2025 | AFFT | Grantor: HAGLER PAMELA M Grantor: HAYES BERNIER Grantor: NOBLE BRITNEE Grantee: BOWENS SHARON A EST Grantee: HENDERSON JACQUELYN EST Grantee: JACKSON ALBERT EST Grantee: JACKSON GUSTAVIA REED EST Grantee: JACKSON MARY ELIZABETH EST Grantee: JACKSON WILLIE EST Grantee: VAN DOROTHY EST | Desc: FIFELITY ADDITION Lot: 11-12 Block: 72",
+        "RP-2025-294124 | 07/28/2025 | AFFT | Grantor: HAGLER PAMELA M Grantor: NOBLE BRITTNEE Grantor: SMITH THURMAN Grantee: BOWENS SHARON A EST Grantee: HENDERSON JACQUELYN EST Grantee: JACKSON ALBERT EST Grantee: JACKSON GUSTAVIA REED EST Grantee: JACKSON MARY ELIZABETH EST Grantee: JACKSON WILLIE EST Grantee: VAN DOROTHY EST | Desc: FIDELITY ADDITION Lot: 11-12 Block: 72",
+        "RP-2025-261575 | 07/08/2025 | AFFT | Grantor: JACKSON NICOLE TRANESE Grantor: JACKSON RAYSHARD DEMOND Grantor: JEFFERSON JAYNA Grantor: JOHNSON BIONCA Grantee: JACKSON WILLIE JR EST | Comment: SEE INSTRUMENT",
+        "RP-2025-156234 | 04/28/2025 | AFFT | Grantor: WILLIAMS MARVIN Grantee: JACKSON WILLIE JEAN EST Grantee: WILLIAMS WILLIE JEAN EST | Desc: TUSKEGEE PLAZA Lot: 9 Related Docs",
+        "RP-2024-403920 | 10/30/2024 | AFFT | Grantor: BRADFORD SAMUEL J Grantor: JACKSON PAUL A Grantor: JACKSON PAUL ALLEN Grantor: PRUITT D ANDRE C Grantee: JACKSON ANNIE M EST Grantee: JACKSON WILLIE J EST | Comment: SEE INSTRUMENT",
+        "RP-2024-403919 | 10/30/2024 | AFFT | Grantor: BURNS ERIC Grantor: PHILLIPS LEROY SR Grantor: WHITE LATONYA Grantee: JACKSON ANNIE M EST Grantee: JACKSON WILLIE J EST | Comment: SEE INSTRUMENT",
+        "RP-2024-403918 | 10/30/2024 | AFFT | Grantor: BURNS ERIC Grantor: PHILLIPS LEROY SR Grantor: WHITE LATONYA Grantee: JACKSON ANNIE M EST Grantee: JACKSON WILLIE J EST | Comment: SEE INSTRUMENT",
+        "RP-2024-20431 | 01/19/2024 | AFFT | Grantor: TURNER CHRISTOPHER Grantee: JACKSON WILLIE JR EST | Comment: SEE INSTRUMENT",
+        "RP-2024-175691 | 05/14/2024 | AFFT | Grantor: DIXON KIMBERLY Grantor: JAMES PAMELA Grantor: SMITH DENISE Grantee: JACKSON WILLIAM MONROE EST Grantee: JACKSON WILLIE MAE EST | Desc: WILLOW RUN Sec: 6 Lot: 250 Block: 25",
+        "RP-2024-175690 | 05/14/2024 | AFFT | Grantor: DIXON KIMBERLY Grantor: JAMES PAMELA Grantor: SMITH DENISE Grantee: JACKSON WILLIE MAE EST | Desc: WILLOW RUN Sec: 6 Lot: 250 Block: 25",
+        "RP-2024-161297 | 05/03/2024 | AFFT | Grantor: PINK SAM Grantor: PRICE WENDELL JR Grantor: WILSON MALCOLM Grantee: JACKSON WILLIE EST | Desc: NORVIEW TERRACE Lot: 41 Block: B",
+        "RP-2024-161296 | 05/03/2024 | AFFT | Grantor: PINK SAM Grantor: PRICE WENDELL JR Grantor: WILSON MALCOLM Grantee: JACKSON GEORGIA RUTH EST Grantee: JACKSON WILLIE EST Grantee: PRICE CHARLESETTA SHANNON EST Grantee: PRICE MONROE EST | Desc: NORVIEW TERRACE Lot: 41 Block: B",
+        "RP-2024-120219 | 04/04/2024 | AFFT | Grantor: GREEN JUDGE JR Grantor: GREEN-JACKSON JOSIE V Grantor: GREEN-JACKSON JOSIE VARILYNN Grantor: TAPPIN BOBBY Grantee: JACKSON WILLIE EST | Desc: WILLIAM A WILSON REALTY COMPANY Lot: 2 Block: 17",
+        "RP-2023-147237 | 04/25/2023 | ORDER | Grantor: CITY OF HOUSTON Grantee: JACKSON KATHERINE Grantee: JACKSON KATHERINE EST Grantee: JACKSON WILLIE EST | Desc: NORTHWOOD MANOR Sec: 2 Lot: 21 Block: 32",
+        "RP-2023-116065 | 04/03/2023 | NOTICE | Grantor: CITY OF HOUSTON Grantee: JACKSON KATHERINE Grantee: JACKSON KATHERINE EST Grantee: JACKSON WILLIE EST | Desc: NORTHWOOD MANOR Sec: 2 Lot: 21 Block: 32",
+        "RP-2023-107081 | 03/28/2023 | W/D | Grantor: COMMON ZITA M Grantor: COMMONS DENNIS M Grantor: COMMONS ZITA M Grantee: JACKSON MONICA Grantee: JACKSON WILLIE III | Desc: EAGLE SPRINGS Sec: 28 Lot: 20 Block: 2",
+        "RP-2022-549932 | 11/14/2022 | REL | Grantor: AMERICAS WHOLESALE LENDER Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: JACKSON WILLIE Grantee: OLIVER PRISCILLA K | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-547767 | 11/11/2022 | MEMO | Grantor: GOLD COAST EQUITY LLC Grantee: JACKSON WILLIE J Grantee: TARLETON GEORGIA | Desc: LINCOLN CITY Sec: 5 Lot: 263 Block: 6",
+        "RP-2022-523519 | 10/25/2022 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: TOWNE MORTGAGE COMPANY Grantee: JACKSON GERALDINE Grantee: JACKSON WILLIE JR | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-445126 | 09/01/2022 | AFFT | Grantor: DAVIS ANTHONY Grantee: JACKSON WILLIE EST | Desc: LUMBER LANE Lot: 4-5 Block: 1",
+        "RP-2021-75110 | 02/10/2021 | LIEN | Grantor: SOUTH WOODLAND HILLS VILLAGE COMMUNITY ASSOCIATION Grantor: TOLLETT LUKE P Grantee: JACKSON EVA Grantee: JACKSON WILLIE | Desc: WOODLAND HILLS VILLAGE Sec: 12 Lot: 17 Block: 30",
+        "RP-2021-713364 | 12/14/2021 | AFFT | Grantor: ANDERSON SANDRA K Grantee: JACKSON CARRIE L EST Grantee: JACKSON DRANELL EST Grantee: JACKSON WILLIE EST | Comment: SEE INSTRUMENT",
+        "RP-2021-676155 | 11/24/2021 | NOTICE | Grantor: GIESEMANN ALYSSA Grantor: JACKSON WILLIE DELL JR Grantor: SMETANA RYAN Grantee: GIESEMANN ALYSSA Grantee: JACKSON WILLIE DELL JR Grantee: SMETANA RYAN | Desc: OAK CREEK VILLAGE Sec: 1 Lot: 6 Block: 8 Related Docs",
+        "RP-2021-676153 | 11/24/2021 | W/D | Grantor: GIESEMANN ALYSSA Grantor: SMETANA RYAN Grantee: JACKSON WILLIE DELL JR | Desc: OAK CREEK VILLAGE Sec: 1 Lot: 6 Block: 8",
+        "RP-2021-392104 | 07/13/2021 | REL | Grantor: CITIMORTGAGE INC Grantee: JACKSON WILLIE E Grantee: ROSAS JANE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2021-257303 | 05/11/2021 | REL | Grantor: FCI LENDER SERVICES INC Grantor: OCEAN 18 LLC Grantee: JACKSON WILLIE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-74733 | 02/19/2020 | W/D | Grantor: DUPAS MILDRED Grantor: JOHNSON JOSEPHINE Grantor: WRIGHT FLORA Grantee: JACKSON WILLIE Grantee: TARLETON GEORGIA LEE | Desc: LINCOLN CITY Sec: 5 Lot: 263 Block: 6",
+        "RP-2020-630056 | 12/22/2020 | A/J | Grantor: CITIBANK N A Grantee: JACKSON WILLIE J Grantee: JACKSON WILLIE JEWEL JR | Comment: SEE INSTRUMENT",
+        "RP-2020-601842 | 12/08/2020 | W/D | Grantor: JACKSON ROY DEAN EST Grantor: SANSOM GEOFFREY Grantee: JACKSON WILLIE JR | Desc: SCENIC WOODS Lot: 22 Block: 34",
+        "RP-2020-54050 | 02/05/2020 | AFFT | Grantor: ADAMS BARBARA Grantor: JACKSON DONALD Grantor: JACKSON TERRI TRENASE Grantee: JACKSON AMANDA ELIZABETH EST Grantee: JACKSON DARRELL WAYNE EST Grantee: JACKSON GREGORY EUGENE EST Grantee: JACKSON WILLIE JR EST | Comment: SEE INSTRUMENT",
+        "RP-2020-54049 | 02/05/2020 | AFFT | Grantor: ADAMS BARBARA Grantor: JACKSON DONALD Grantor: JACKSON TERRI TRENASE Grantor: JACKSOON DONALD Grantee: JACKSON DARRELL WAYNE EST Grantee: JACKSON GREGORY EUGENE EST Grantee: JACKSON WILLIE JR EST | Comment: SEE INSTRUMENT",
+        "RP-2020-460649 | 09/29/2020 | W/D | Grantor: BROWN CECIL B Grantor: BROWN SHARON T Grantee: JACKSON GERALDINE Grantee: JACKSON WILLIE FLOYD JR | Desc: GROVES Sec: 22 Lot: 6 Block: 2",
+        "RP-2020-362537 | 08/10/2020 | W/D | Grantor: JORDAN SHELIA RENEE Grantee: JACKSON WILLIE S JR | Desc: CORINTHIAN POINTE Sec: 3 Lot: 7 Block: 4",
+        "RP-2020-323546 | 07/21/2020 | REL | Grantor: HARRIS COUNTY COMMUNITY SERVICES DEPARTMENT Grantee: JACKSON WILLIE L | Desc: WOODLAND PINES Sec: 3 Lot: 17 Block: 4 Related Docs",
+        "RP-2020-310475 | 07/14/2020 | AFFT | Grantor: EVANS JIMMY Grantor: FRANCIS GILBERT Grantee: JACKSON WILLIE EST | Desc: LUMBER LANE Lot: 4-5 Block: 1",
+        "RP-2020-310474 | 07/14/2020 | AFFT | Grantor: EVANS MIRANDA Grantor: GREEN ERIC Grantee: JACKSON SUSIE EST Grantee: JACKSON WILLIE EST | Desc: LUMBER LANE Lot: 4-5 Block: 1",
+        "RP-2019-372837 | 08/23/2019 | LIEN | Grantor: ATTORNEY GENERAL OF TEXAS Grantor: KYLE TRICIA ANNE Grantee: JACKSON WILLIE DURNELL | Comment: SEE INSTRUMENT",
+        "RP-2019-36609 | 01/29/2019 | AFFT | Grantor: JACKSON TONYA Grantee: ALEXANDER TYRONE Grantee: BEVIL JESSIE MAY Grantee: BEVIL SHIRLEY Grantee: BEVIL WILLIE H Grantee: JACKSON WILLIE ROSY JEAN Grantee: SIMMONS ISADORA | Comment: SEE INSTRUMENT",
+        "RP-2019-248996 | 06/12/2019 | W/D | Grantor: DALE BERNARD A Grantee: JACKSON WILLIE E JR | Desc: REBA SECOND ADDITION Lot: 11 Block: 4",
+        "RP-2019-248994 | 06/12/2019 | W/D | Grantor: DALE BERNARD A Grantee: JACKSON WILLIE E JR | Desc: REBA Sec: 2 Lot: 11 Block: 4",
+        "RP-2018-520768 | 11/16/2018 | DEED | Grantor: JACKSON WILLIE ROSY JEAN Grantee: AKEREDOLCE GLORIA Grantee: JACKSON TONYA YVETTE Grantee: JACKSON WILLIE ROSY JEAN | Desc: SCOTT HEIGHTS Block: 8",
+        "RP-2018-515965 | 11/14/2018 | REL | Grantor: USAA FEDERAL SAVINGS BANK HOME EQUITY LOAN SERVICING Grantee: JACKSON BRADLEY B Grantee: JACKSON WILLIE Grantee: WILLIAMS WILLIE J | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-156046 | 04/12/2018 | REL | Grantor: BANK OF OKLAHOMA NA Grantor: BOKF NA Grantee: JACKSON GLENDA A Grantee: JACKSON WILLIE R | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-547794 | 12/13/2017 | REL | Grantor: ASSOCIATES Grantor: ASSOCIATES FINANCIAL SERVICES COMPANY INC Grantor: ASSOCIATES FIRST CAPITAL CORPORATION Grantor: CITIMORTGAGE INC Grantee: JACKSON ANN Grantee: JACKSON WILLIE EARL | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-485769 | 11/03/2017 | REL | Grantor: NATIONSCREDIT FINANCIAL SERVICES CORPORATION Grantor: SELECT PORTFOLIO SERVICING INC Grantee: JACKSON ROSIE JEAN Grantee: JACKSON WILLIE ROSIE JEAN | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-458506 | 10/18/2017 | AFFT | Grantor: WEBBER MYRTLE J Grantee: JACKSON WILLIE B EST | Desc: FALLBROOK Sec: 1 Lot: 409 Block: 14",
+        "RP-2017-205145 | 05/11/2017 | REL | Grantor: ASSETS OF UM CAPITAL LLC Grantor: DITECH FINANCIAL LLC Grantor: GREEN TREE SERVICING LLC Grantor: PINTA LLC Grantee: JACKSON WILLIE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-424876 | 09/21/2016 | REL | Grantor: WOODLAND PINES OWNER'S ASSOCIATION INC Grantee: JACKSON WILLIE L | Desc: WOODLAND PINES Sec: 3 Lot: 17 Block: 4",
+        "RP-2016-41625 | 02/01/2016 | AFFT | Grantor: WILSON CURTIS Grantee: GREEN CARNELL EST Grantee: JACKSON VERLINE EST Grantee: JACKSON WILLIE EST | Comment: SEE INSTRUMENT",
+        "RP-2016-372268 | 08/22/2016 | REL | Grantor: INTERNAL REVENUE SERVICE Grantee: JACKSON WILLIE S JR | Comment: SEE INSTRUMENT",
+        "RP-2016-337560 | 08/02/2016 | A/J | Grantor: DISCOVER BANK Grantee: JACKSON WILLIE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-318378 | 07/21/2016 | REL | Grantor: STATE OF TEXAS Grantee: JACKSON WILLIE T | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-310196 | 07/18/2016 | REL | Grantor: NATIONSTAR MORTGAGE LLC Grantee: JACKSON WANDA Grantee: JACKSON WILLIE D | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-283289 | 06/30/2016 | NOTICE | Grantor: JACKSON RICHARD W Grantor: JACKSON WILLIE T Grantor: LYELL DAVID Grantee: JACKSON RICHARD W Grantee: JACKSON WILLIE T Grantee: LYELL DAVID | Desc: STIMSON E Abstract: 702 Comment: 0.17844",
+        "RP-2016-267233 | 06/21/2016 | REL | Grantor: DITECH FINANCIAL LLC Grantor: EVERBANK Grantor: GREEN TREE SERVICING LLC Grantee: JACKSON SHARON D Grantee: JACKSON WILLIE D | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-198664 | 05/11/2016 | LIEN | Grantor: WOODLAND PINES OWNERS ASSOCIATION INC Grantee: JACKSON WILLIE L | Desc: WOODLAND PINES Sec: 3 Lot: 17 Block: 4"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JACKSON WILLIE')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-94522 | 03/13/2026 | FI STM | Grantor: JACKSON WILLIE Grantee: SOLAR MOSAIC INC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2026-335428 | 08/18/2026 | W/D | Grantor: JACKSON ANNHONY Grantor: JACKSON WILLIE CHARLES EST Grantee: HARKOR HOMES LLC | Desc: MISSION BEND NORTH Sec: 3 Lot: 33 Block: 1",
+        "RP-2026-16305 | 01/15/2026 | AFFT | Grantor: ADAMS PAULINE Grantor: ALLEN ROBERT EARL Grantor: JACKSON WILLIE E Grantee: GATSON FATE SR EST Grantee: GATSON VERA MATTAX EST Grantee: HARRIS RHODIA MAE EST Grantee: HARRIS WILLIE LEE EST | Desc: FONTAINE PLACE Sec: 6 Lot: 985 Block: 21",
+        "RP-2026-16304 | 01/15/2026 | AFFT | Grantor: ADAMS PAULINE Grantor: ALLEN ROBERT EARL Grantor: JACKSON WILLIE E Grantee: HARRIS RHODIA MAE EST Grantee: HARRIS WILBERT EST Grantee: HARRIS WILLIE LEE EST Grantee: THOMAS LODUSTER EST | Desc: FONTAINE PLACE Sec: 6 Lot: 985 Block: 21",
+        "RP-2025-80858 | 03/06/2025 | FI STM | Grantor: JACKSON WILLIE E Grantee: VANDERBILT MORTGAGE AND FINANCE INC | Desc: REBA Sec: 2 Lot: 11 Block: 4 Related Docs",
+        "RP-2025-42184 | 02/05/2025 | DEED | Grantor: JACKSON WILLIE JEAN Grantor: WILLIAMS WILLIE JEAN Grantee: JACKSON WILLIE JEAN Grantee: WILLIAMS HENRY JR Grantee: WILLIAMS MARVIN Grantee: WILLIAMS WILLIE JEAN | Desc: TUSKEGEE PLAZA Lot: 9 Related Docs",
+        "RP-2025-38542 | 02/04/2025 | T/L | Grantor: JACKSON WILLIE Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "RP-2024-309302 | 08/23/2024 | W/D | Grantor: JACKSON WILLIE LEE JR EST Grantor: JACKSON YOLANDA L Grantee: JACKSON YOLANDA L | Desc: VERE FOREST Sec: 1 Lot: 24 Block: 4",
+        "RP-2024-175693 | 05/14/2024 | CORREC | Grantor: DIXON KIMBERLY M Grantor: JACKSON WILLIE MAE EST Grantee: DIXON KIMBERLY M | Desc: WILLOW RUN Sec: 6 Lot: 250 Block: 25 Related Docs",
+        "RP-2023-107082 | 03/28/2023 | D/T | Grantor: JACKSON MONICA Grantor: JACKSON WILLIE III Grantee: GATEWAY FIRST BANK Grantee: GATEWAY MORTGAGE Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: GESELL SCOTT | Desc: EAGLE SPRINGS Sec: 28 Lot: 20 Block: 2",
+        "RP-2022-509637 | 10/14/2022 | W/D | Grantor: JACKSON GERALDINE Grantor: JACKSON WILLIE F Grantor: JACKSON WILLIE FLOYD JR Grantee: AGOSTO DOMINGUEZ FERNANDO | Desc: GROVES Sec: 22 Lot: 6 Block: 2",
+        "RP-2022-503635 | 10/12/2022 | W/D | Grantor: JACKSON WILLIE ROY Grantee: T&C INVESTMENT LLC | Desc: SOUTHCREST Sec: 2 Lot: 12 Block: 25",
+        "RP-2021-676155 | 11/24/2021 | NOTICE | Grantor: GIESEMANN ALYSSA Grantor: JACKSON WILLIE DELL JR Grantor: SMETANA RYAN Grantee: GIESEMANN ALYSSA Grantee: JACKSON WILLIE DELL JR Grantee: SMETANA RYAN | Desc: OAK CREEK VILLAGE Sec: 1 Lot: 6 Block: 8 Related Docs",
+        "RP-2021-676154 | 11/24/2021 | D/T | Grantor: JACKSON WILLIE DELL JR Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: MORTGAGE RESEARCH CENTER LLC Grantee: VETERANS UNITED HOME LOANS Trustee: VALBY SCOTT R | Desc: OAK CREEK VILLAGE Sec: 1 Lot: 6 Block: 8",
+        "RP-2021-493245 | 08/30/2021 | MODIF | Grantor: JACKSON WILLIE LEE Grantee: WELLS FARGO BANK N.A. | Desc: WOODLAND PINES Sec: 3 Lot: 17 Block: 4 Related Docs",
+        "RP-2021-427143 | 07/28/2021 | AFFT | Grantor: DENKINS KIMBERLEY Grantor: GILMORE DEBRA Grantor: JACKSON WILLIE R Grantor: JACKSON WILLIE RANDOLPH Grantee: HILL D C EST Grantee: HILL TODD J EST | Desc: GLEN IRIS Sec: 2 Lot: 31 Block: 9",
+        "RP-2021-36823 | 01/22/2021 | W/D | Grantor: JACKSON WILLIE S JR Grantor: JORDAN SHELIA RENEE Grantee: CORONADO IVAN A | Desc: CORINTHIAN POINTE Sec: 3 Lot: 7 Block: 4",
+        "RP-2021-140859 | 03/18/2021 | FI STM | Grantor: JACKSON WILLIE Grantee: SOLAR MOSAIC INC | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-460650 | 09/29/2020 | D/T | Grantor: JACKSON BRIANT Grantor: JACKSON GERALDINE Grantor: JACKSON WILLIE Grantor: JACKSON WILLIE JR Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: TOWNE MORTGAGE COMPANY Trustee: BURNS MICHAEL | Desc: GROVES Sec: 22 Lot: 6 Block: 2 Related Docs",
+        "RP-2020-460647 | 09/29/2020 | P/A | Grantor: JACKSON WILLIE Grantee: JACKSON BRIANT | Desc: GROVES Sec: 22 Lot: 6 Block: 2",
+        "RP-2020-432907 | 09/15/2020 | FI STM | Grantor: JACKSON WILLIE E Grantee: VANDERBILT MORTGAGE AND FINANCE INC | Desc: REBA Sec: 2 Lot: 11 Block: 4 Related Docs",
+        "RP-2020-235160 | 06/03/2020 | AMEND | Grantor: BURROUGHS SHERMAN FLOYD JR Grantor: JACKSON WILLIE Grantor: NORTON DOR C Grantee: DAVIS PHILIP H JR EST | Desc: GALENA MANOR Lot: 6 Block: 10",
+        "RP-2019-61411 | 02/14/2019 | AMEND | Grantor: JACKSON WILLIE EST Grantee: JACKSON LAVON | Desc: ELTON PLACE Lot: 4",
+        "RP-2019-54102 | 02/08/2019 | AMEND | Grantor: JACKSON WILLIE Grantee: JACKSON LAVON | Comment: SEE INSTRUMENT",
+        "RP-2019-506363 | 11/14/2019 | AFFT | Grantor: CRAYTON RICHARD TAYLOR Grantor: JACKSON WILLIE Grantor: WEST DAYLON Grantee: TAYLOR MATTIE LEE EST | Desc: CHOCOLATE BAYOU ESTATES Sec: 2 Lot: 5 Block: 16",
+        "RP-2019-364307 | 08/19/2019 | REL | Grantor: JACKSON LILLIE Grantor: JACKSON WILLIE Grantee: SEE INSTRUMENT | Comment: SEE INSTRUMENT",
+        "RP-2019-316929 | 07/23/2019 | W/D | Grantor: JACKSON WILLIE JR Grantee: HARKOR HOMES LLC | Desc: CLAIRMONT PLACE Sec: 1 Lot: 242 Block: 10",
+        "RP-2019-248995 | 06/12/2019 | D/T | Grantor: JACKSON WILLIE E JR Grantee: FLAGSTAR BANK FSB Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: VALBY SCOTT R | Desc: REBA SECOND ADDITION Lot: 11 Block: 4",
+        "RP-2019-175195 | 04/30/2019 | T/L | Grantor: JACKSON WILLIE J JR Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "RP-2019-175194 | 04/30/2019 | T/L | Grantor: JACKSON CHERISE N Grantor: JACKSON WILLIE J JR Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2019-131165 | 04/02/2019 | MODIF | Grantor: JACKSON WILLIE C Grantee: CITIMORTGAGE INC | Desc: MISSION BEND NORTH Sec: 3 Lot: 33 Block: 1 Related Docs",
+        "RP-2018-520768 | 11/16/2018 | DEED | Grantor: JACKSON WILLIE ROSY JEAN Grantee: AKEREDOLCE GLORIA Grantee: JACKSON TONYA YVETTE Grantee: JACKSON WILLIE ROSY JEAN | Desc: SCOTT HEIGHTS Block: 8",
+        "RP-2018-38737 | 01/30/2018 | D/T | Grantor: JACKSON ESTELLA Y Grantor: JACKSON ESTELLA YOLANDA Grantor: JACKSON WILLIE LEE Grantor: JACKSON WILLIE LEE JR Grantee: U S SMALL BUSINESS ADMINISTRATION Trustee: BAKA ANDREW F | Desc: VERDE FOREST Sec: 1 Lot: 24 Block: 4",
+        "RP-2018-38736 | 01/30/2018 | CONT | Grantor: JACKSON ESTELLA Y Grantor: JACKSON ESTELLA YOLANDA Grantor: JACKSON WILLIE LEE Grantor: JACKSON WILLIE LEE JR Grantee: VELASQUEZ CARLOS | Desc: VERDE FOREST Sec: 1 Lot: 24 Block: 4",
+        "RP-2018-128071 | 03/27/2018 | DEED | Grantor: BAILEY RAYFORD Grantor: DUNN PLESHETTE Grantor: HARRIS COUNTY Grantor: JACKSON AVALONIA WADE Grantor: JACKSON JAMES L Grantor: JACKSON LAMONT Grantor: JACKSON LAMONT DEADERE Grantor: JACKSON LAMONT DEANDRE Grantor: JACKSON LATERRIUS Grantor: JACKSON LATERRIUS GERARD Grantor: JACKSON LEONARD Grantor: JACKSON MICHELLE LAVETTE Grantor: JACKSON RUSH III Grantor: JACKSON RUSH JR Grantor: JACKSON WILLIE E Grantor: JACKSON WILLIE EARL Grantor: MOORE MICHELLE Grantor: MOORE MICHELLE J JACKSON Grantor: MOORE MICHELLE JACKSON Grantor: MOORE MICHELLE LAVETTE Grantor: PALISADES COLLECTION LLC Grantor: ROSEN ALAN CONST Grantor: SMITH JOYCE Grantor: SMITH JOYCE A Grantor: SMITH JOYCE ANN Grantor: WASHINGTON MARY Grantor: WASHINGTON MARY ANN Grantee: HT INVESTMENTS | Desc: GRUSS ROAD ADDITION Lot: 10 Block: 1",
+        "RP-2017-79826 | 02/24/2017 | AFFT | Grantor: JACKSON WILLIE B EST Grantee: WEBBER MYRTLE JEAN | Comment: SEE INSTRUMENT",
+        "RP-2017-440263 | 10/05/2017 | DEED | Grantor: AKEREDOLU GLORIA Grantor: BEVIL WILLIE Grantor: CAUSEY BESSIE J Grantor: GRAY PAMELA CAUSEY Grantor: HARRIS COUNTY Grantor: JACKSON DERWIN Grantor: JACKSON GABRIEL D Grantor: JACKSON HIRAM Grantor: JACKSON MARCUS Grantor: JACKSON OSSIE B JR Grantor: JACKSON OSSIE BOYD Grantor: JACKSON TONYA E Grantor: JACKSON WILLIE Grantor: JACKSON WILLIE ROSY Grantor: JOHNSON GEORGE Grantor: KONATE TAMMIE Grantor: MCGRUDER GLORIA Grantor: MCGRUDER GLORIA JACKSON Grantor: PARKER WIILIE IRENE Grantor: TEAMER KIMBERLY D Grantor: TREVINO SILVIA CONST Grantor: WILLIAMS PONIKA Grantee: BAL MAIN REAL ESTATE INVESTMENTS LLC | Desc: OLEANDER HEGHTS Lot: 9-11 Block: 10",
+        "RP-2016-57297 | 02/11/2016 | W/D | Grantor: JACKSON JEFFERSON D JR Grantor: JACKSON WILLIE R Grantee: JACKSON CAROL L Grantee: TUBBS CAROL L | Desc: MELROSE GARDENS Lot: 5 Block: 3",
+        "RP-2016-283289 | 06/30/2016 | NOTICE | Grantor: JACKSON RICHARD W Grantor: JACKSON WILLIE T Grantor: LYELL DAVID Grantee: JACKSON RICHARD W Grantee: JACKSON WILLIE T Grantee: LYELL DAVID | Desc: STIMSON E Abstract: 702 Comment: 0.17844",
+        "RP-2016-283288 | 06/30/2016 | W/D | Grantor: JACKSON RICHARD W Grantor: JACKSON WILLIE T Grantee: LYELL DAVID | Desc: NORTH BELT FOREST Sec: 1 Lot: 85",
+        "RP-2016-283286 | 06/30/2016 | AFFT | Grantor: JACKSON WILLIE T Grantee: SEE INSTRUMENT | Desc: NORTH BELT FOREST Sec: 1 Lot: 85-86"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JACKSON WILLIE')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "REL": 17,
+        "AFFT": 30,
+        "A/J": 3,
+        "DEED": 6,
+        "ORDER": 1,
+        "NOTICE": 5,
+        "W/D": 16,
+        "MEMO": 1,
+        "LIEN": 3,
+        "FI STM": 4,
+        "T/L": 3,
+        "CORREC": 1,
+        "D/T": 5,
+        "MODIF": 2,
+        "P/A": 1,
+        "AMEND": 3,
+        "CONT": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JACKSON WILLIE')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "61 instruments as grantee, 41 as grantor (index, name 'JACKSON WILLIE')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JACKSON WILLIE')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 64909.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 32908.86,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "bid_ceiling": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin estado de cuenta de impuestos no se calcula techo"
+    },
+    "all_in_costs": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "exit_strategy_used": {
+      "value": "ninguna",
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "El condado aun no publica la apertura. No hay estado de cuenta de impuestos (cota de costo desconocida). Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": null,
+    "all_in_cost_estimate": null,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}

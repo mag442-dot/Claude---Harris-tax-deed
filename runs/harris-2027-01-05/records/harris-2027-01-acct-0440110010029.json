@@ -1,0 +1,514 @@
+{
+  "property_id": "harris-2027-01-acct-0440110010029",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "30819 COCO ST. CYPRESS 77433",
+  "account_no": "0440110010029",
+  "cause_no": "202202252",
+  "intake": {
+    "opening_bid": {
+      "value": 170454.76,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 4; tipo Sale; sale# 1; sentencia 08/27/2025; anios_en_sentencia null - null; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "30819 COCO ST, CYPRESS, 77433",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "BERNABE JUAN CARLOS (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "6902 GONZALES ST, HOUSTON, TX, 77020-6946",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "102204",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "2.3463",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "8405",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "2002",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "235069",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "1188111",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "1423180",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "1377614",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 43560.0000xSF $100188 | Res Improved Table Value 58644.0000xSF $134881",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 11783sf built 2015 | Residential 1330sf built 2002",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/09/2021 2021-RP-2021-530657 | 06/03/2005 2005-Y526467",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "TR 29 COCO ESTATES U/R ABST 585 W MCCANN",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "04/09/2021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2024,
+          "tax": 2276.81,
+          "penalties_interest": 796.89,
+          "collection_penalty": 470.52,
+          "total": 3544.22
+        },
+        {
+          "year": 2025,
+          "tax": 9199.14,
+          "penalties_interest": 2115.8,
+          "collection_penalty": 131.6,
+          "total": 11446.54
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 14990.76,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15",
+      "note": "el condado no lista los anios incluidos en la sentencia"
+    },
+    "post_judgment_taxes": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15",
+      "note": "sin anios de sentencia no se puede separar"
+    },
+    "current_year_estimate": {
+      "value": 9199.14,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "BERNABE JUAN CARLOS 6902 GONZALES ST HOUSTON TX 77020 30819 COCO ST TR 29 COCO ESTATES U/R ABST 585 W MCCANN",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 1423180.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0440110010029",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.776826,
+        "lat": 30.009823
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0440110010029)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 101868,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0440110010029)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~222 x 463 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0440110010029)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202202252",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "08/27/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-08-27: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202202252 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de BERNABE JUAN CARLOS (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-187328 | 05/13/2026 | P/A | Grantor: CARMICHAEL WILLIAM B Grantee: BERNABE JUAN CARLOS JR Grantee: JCB BAIL BONDS | Comment: SEE INSTRUMENT",
+        "RP-2025-85751 | 03/11/2025 | W/D | Grantor: ARREDONDO CARMELO Grantor: ARREDONDO CRUZ Grantee: BERNABE JUAN CARLOS | Desc: FIDELITY ADDITION Lot: 29-31 Block: 66",
+        "RP-2025-84917 | 03/10/2025 | W/D | Grantor: ARREDONDO CARMELO Grantor: ARREDONDO CRUZ Grantee: BERNABE JUAN CARLOS | Desc: LIBERTY HEIGHTS Sec: 4 Lot: 5 Block: 36",
+        "RP-2024-189014 | 05/24/2024 | P/A | Grantor: AMERICAN SURETY COMPANY Grantee: BERNABE JUAN CARLOS JR Grantee: JCB BAIL BONDS | Comment: SEE INSTRUMENT",
+        "RP-2023-245653 | 06/30/2023 | NOTICE | Grantor: BERNABE JUAN CARLOS Grantor: M & T REALLY INVESTMENTS LLC Grantee: BERNABE JUAN CARLOS Grantee: M & T REALLY INVESTMENTS LLC | Desc: CLINTON PARK Lot: 15 Block: 18",
+        "RP-2023-245652 | 06/30/2023 | W/D | Grantor: M & T REALTY INVESTMENTS LLC Grantee: BERNABE JUAN CARLOS | Desc: CLINTON PARK Lot: 15 Block: 18",
+        "RP-2023-149553 | 04/27/2023 | W/D | Grantor: TRAN JESSICA Grantee: BERNABE JUAN CARLOS JR | Desc: WOODLAND BAPTIST ADDITION Lot: 5 Block: 1",
+        "RP-2023-11660 | 01/11/2023 | W/D | Grantor: SORIA MARIA Grantor: SORIA VICTOR Grantee: BERNABE JUAN CARLOS JR | Desc: DENVER ANNEX Lot: 19 Block: 4",
+        "RP-2023-11659 | 01/11/2023 | W/D | Grantor: SORIA MARIA Grantor: SORIA VICTOR Grantee: BERNABE JUAN CARLOS JR | Desc: DENVER ANNEX Lot: 4 Block: 3",
+        "RP-2022-246507 | 05/10/2022 | P/A | Grantor: AMERICAN SURETY COMPANY Grantee: BERNABE JUAN CARLOS JR Grantee: JCB BAIL BONDS | Comment: SEE INSTRUMENT",
+        "RP-2021-587042 | 10/12/2021 | P/A | Grantor: AMERICAN SURETY COMPANY Grantee: BERNABE JUAN CARLOS JR Grantee: JCB BAIL BONDS | Comment: SEE INSTRUMENT",
+        "RP-2021-530657 | 09/16/2021 | CORREC | Grantor: SAUCEDO BETTY MARITZA Grantor: SAUCEDO EDMUNDO Grantee: BERNABE JUAN CARLOS | Desc: MCCANN W Abstract: 585 Comment: 2.3463 Related Docs",
+        "RP-2021-206762 | 04/16/2021 | NOTICE | Grantor: AYALA JASON Grantor: BERNABE JUAN CARLOS JR Grantee: AYALA JASON Grantee: BERNABE JUAN CARLOS JR | Desc: LIBERTY HEIGHTS ADDITION Lot: 2-3 Block: 19",
+        "RP-2021-206761 | 04/16/2021 | W/D | Grantor: AYALA JASON Grantee: BERNABE JUAN CARLOS JR | Desc: LIBERTY HEIGHTS ADDITION Lot: 2-3 Block: 19",
+        "RP-2020-268529 | 06/22/2020 | P/A | Grantor: AMERICAN SURETY COMPANY Grantee: BERNABE JUAN CARLOS JR Grantee: JCB BAIL BONDS | Comment: SEE INSTRUMENT",
+        "RP-2018-544379 | 12/05/2018 | W/D | Grantor: ARREDONDO CRUZ Grantee: BERNABE JUAN CARLOS JR | Desc: HOUSTON HARBOR ADDITION Lot: 11-12 Block: 122",
+        "RP-2018-544362 | 12/05/2018 | W/D | Grantor: ARREDONDO CRUZ Grantee: ARREDONDO CARMELO Grantee: BERNABE JUAN CARLOS JR Grantee: BERNABE JUAN CARLOS SR | Desc: HOUSTON HARBOR ADDITION Lot: 25-90 Block: 118"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BERNABE JUAN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2024-73810 | 03/04/2024 | AFFT | Grantor: BERNABE JUAN CARLOS Grantee: SEE INSTRUMENT | Desc: COCO ESTATES Sec: 585 Tract: 29",
+        "RP-2023-245653 | 06/30/2023 | NOTICE | Grantor: BERNABE JUAN CARLOS Grantor: M & T REALLY INVESTMENTS LLC Grantee: BERNABE JUAN CARLOS Grantee: M & T REALLY INVESTMENTS LLC | Desc: CLINTON PARK Lot: 15 Block: 18",
+        "RP-2023-149554 | 04/27/2023 | D/T | Grantor: BERNABE JUAN CARLOS JR Grantee: TRAN JESSICA Trustee: SCHULTE BRET A | Desc: WOODLAND BAPTIST ADDITION Lot: 5 Block: 1",
+        "RP-2021-206762 | 04/16/2021 | NOTICE | Grantor: AYALA JASON Grantor: BERNABE JUAN CARLOS JR Grantee: AYALA JASON Grantee: BERNABE JUAN CARLOS JR | Desc: LIBERTY HEIGHTS ADDITION Lot: 2-3 Block: 19",
+        "RP-2020-205282 | 05/15/2020 | L/P | Grantor: BERNABE JUAN CARLOS Grantee: ARREDONDO CRUZ | Desc: HOUSTON HARBOR ADDITION Lot: 11-12 Block: 122",
+        "RP-2020-167155 | 04/20/2020 | L/P | Grantor: BERNABE JUAN CARLOS Grantor: BERNABE JUAN CARLOS JR Grantee: ARREDONDO CARMELO Grantee: ARREDONDO CRUZ | Desc: LIBERTY HEIGHTS Lot: 5 Block: 36",
+        "RP-2020-167154 | 04/20/2020 | L/P | Grantor: BERNABE JUAN CARLOS Grantor: BERNABE JUAN CARLOS JR Grantee: CRUZ ARREDONDO Grantee: CRUZ CARMELO | Desc: FIDELITY ADDITION Lot: 29-31 Block: 66",
+        "RP-2020-167153 | 04/20/2020 | L/P | Grantor: BERNABE JUAN CARLOS Grantor: BERNABE JUAN CARLOS JR Grantee: ARREDONDO CARMELO Grantee: ARREDONDO CRUZ | Desc: HOUSTON HARBOR ADDITION Lot: 25-30 Block: 18",
+        "RP-2019-372577 | 08/23/2019 | W/D | Grantor: ARREDONDO CARMELO Grantor: BERNABE JUAN CARLOS JR Grantor: BERNABE JUAN CARLOS SR Grantee: ARREDONDO CRUZ | Desc: LOS PATIOS Block: 1 Reserve: A",
+        "RP-2017-450470 | 10/13/2017 | LEASE | Grantor: BERNABE JUAN CARLOS JR Grantee: BUI LEAN SANDRA | Comment: SEE INSTRUMENT"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BERNABE JUAN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "P/A": 5,
+        "W/D": 10,
+        "NOTICE": 4,
+        "CORREC": 1,
+        "AFFT": 1,
+        "D/T": 1,
+        "L/P": 4,
+        "LEASE": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BERNABE JUAN')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "17 instruments as grantee, 10 as grantor (index, name 'BERNABE JUAN')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BERNABE JUAN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 1423180.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 721552.26,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 185454.78,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 721552.26,
+        "impuestos_que_hereda": 14990.76,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 21646.57,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: COTA SUPERIOR: total adeudado de todos los anios (el condado no separa anios de la sentencia); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 762189.59,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 1086944.89,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.867,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "improved_warning": {
+      "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "CONDICIONAL",
+    "rationale": "Techo teorico $1,086,945 >= cierre esperado $721,552. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 1086944.89,
+    "all_in_cost_estimate": 762189.59,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

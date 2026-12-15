@@ -1,0 +1,615 @@
+{
+  "property_id": "harris-2027-01-acct-0902320000010",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "610 HAROLD LANE BAYTOWN 77521",
+  "account_no": "0902320000010",
+  "cause_no": "202163854",
+  "intake": {
+    "opening_bid": {
+      "value": 35910.0,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 8; tipo Sale; sale# 2; sentencia 04/30/2026; anios_en_sentencia 2006 - 2025; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "610 HAROLD LN, BAYTOWN, 77521",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "MCCLURE MARY A (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "PO BOX 8029, BAYTOWN, TX, 77522-8029",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "C3",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "6300",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1446",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1959",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "35910",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "35910",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "35910",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 6300.0000xSF $35910",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "03/08/2006 2006-Z148693",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 10 BLK 4 GLEN ARBOR SEC 2",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "03/08/2006",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2011,
+          "tax": 142.38,
+          "penalties_interest": 271.94,
+          "collection_penalty": 82.86,
+          "total": 497.18
+        },
+        {
+          "year": 2012,
+          "tax": 221.59,
+          "penalties_interest": 396.64,
+          "collection_penalty": 123.64,
+          "total": 741.87
+        },
+        {
+          "year": 2013,
+          "tax": 269.82,
+          "penalties_interest": 450.6,
+          "collection_penalty": 144.08,
+          "total": 864.5
+        },
+        {
+          "year": 2014,
+          "tax": 269.65,
+          "penalties_interest": 417.96,
+          "collection_penalty": 137.53,
+          "total": 825.14
+        },
+        {
+          "year": 2015,
+          "tax": 350.35,
+          "penalties_interest": 501.0,
+          "collection_penalty": 170.26,
+          "total": 1021.61
+        },
+        {
+          "year": 2016,
+          "tax": 402.25,
+          "penalties_interest": 526.95,
+          "collection_penalty": 185.84,
+          "total": 1115.04
+        },
+        {
+          "year": 2017,
+          "tax": 417.02,
+          "penalties_interest": 496.25,
+          "collection_penalty": 182.64,
+          "total": 1095.91
+        },
+        {
+          "year": 2018,
+          "tax": 417.01,
+          "penalties_interest": 446.2,
+          "collection_penalty": 172.64,
+          "total": 1035.85
+        },
+        {
+          "year": 2019,
+          "tax": 496.18,
+          "penalties_interest": 471.38,
+          "collection_penalty": 146.37,
+          "total": 1113.93
+        },
+        {
+          "year": 2020,
+          "tax": 499.79,
+          "penalties_interest": 414.83,
+          "collection_penalty": 138.31,
+          "total": 1052.93
+        },
+        {
+          "year": 2021,
+          "tax": 210.56,
+          "penalties_interest": 149.5,
+          "collection_penalty": 54.01,
+          "total": 414.07
+        },
+        {
+          "year": 2022,
+          "tax": 192.29,
+          "penalties_interest": 113.44,
+          "collection_penalty": 45.86,
+          "total": 351.59
+        },
+        {
+          "year": 2023,
+          "tax": 192.15,
+          "penalties_interest": 90.31,
+          "collection_penalty": 42.37,
+          "total": 324.83
+        },
+        {
+          "year": 2024,
+          "tax": 218.59,
+          "penalties_interest": 76.51,
+          "collection_penalty": 44.27,
+          "total": 339.37
+        },
+        {
+          "year": 2025,
+          "tax": 225.84,
+          "penalties_interest": 51.95,
+          "collection_penalty": 41.67,
+          "total": 319.46
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 11113.28,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 225.84,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 225.84,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "MCCLURE MARY A PO BOX 8029 BAYTOWN TX 77522 610 HAROLD LN LT 10 BLK 4 GLEN ARBOR SEC 2",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 35910.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0902320000010",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -94.97408,
+        "lat": 29.752658
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0902320000010)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 6236,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0902320000010)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~61 x 105 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0902320000010)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (0.2 PCT ANNUAL CHANCE FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF BAYTOWN",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202163854",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "04/30/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-04-28: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202163854 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de MCCLURE MARY A (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2025-424840 | 10/27/2025 | A/J | Grantor: CITY OF BAYTOWN Grantor: GOOSE CREEK CONSOLIDATED INDEPENDENT SCHOOL DISTRICT Grantor: HARRIS COUNTY Grantor: HARRIS COUNTY EDUCATION DEPARTMENT Grantor: HARRIS COUNTY FLOOD CONTROL DISTRICT Grantor: HARRIS COUNTY HOSPITAL DISTRICT Grantor: LEE COLLEGE DISTRICT Grantor: PORT OF HOUSTON AUTHORITY OF HARRIS COUNTY Grantee: MCCLURE MARY ANNE | Comment: SEE INSTRUMENT",
+        "RP-2023-317874 | 08/21/2023 | REL | Grantor: NEW PENN FINANCIAL LLC Grantor: NEW RESIDENTIAL MORTGAGE LLC Grantor: NEWREZ LLC Grantor: SHELLPOINT MORTGAGE SERVICING Grantee: MCCLURE MARY C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-28974 | 01/27/2023 | LIEN | Grantor: CITY OF BAYTOWN Grantee: GONZALEZ VIOLETA M Grantee: LAKEWOOD NO 1 Grantee: MAIN LESTER M Grantee: MCCLURE MARY A Grantee: SWARZMAN LINDA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-183127 | 05/19/2023 | LIEN | Grantor: CITY OF BAYTOWN Grantee: EAGLETON CHARLOTTE Grantee: GRN ENDEAVORS LLC Grantee: LANGFORD KAROL K Grantee: MAIN LESTER M Grantee: MCCLURE MARY A | Comment: SEE INSTRUMENT",
+        "RP-2023-17262 | 01/18/2023 | LIEN | Grantor: CITY OF BAYTOWN Grantee: BURNETT CHARLES P Grantee: LAKEWOOD NO 1 Grantee: MCCLURE MARY A Grantee: SWARZMAN LINDA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-381755 | 08/21/2018 | REL | Grantor: JPMORGAN CHASE BANK NA Grantee: MCCLURE DANIEL A JR Grantee: MCCLURE MARY | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-381646 | 08/21/2018 | REL | Grantor: CTX MORTGAGE COMPANY LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: MCCLURE DANIEL A Grantee: MCCLURE MARY A | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-23594 | 01/19/2018 | LIEN | Grantor: CITY OF BAYTOWN Grantee: ABERDEEN NORTH VENTURES LP Grantee: BOWD RUSSELL R Grantee: ENTRUST GROUP INC Grantee: MCCLURE MARY A Grantee: SANCHEZ LUIS A Grantee: SANCHEZ LYDIA O Grantee: STEVENSON CURTIS | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2018-157226 | 04/13/2018 | LIEN | Grantor: CITY OF BAYTOWN Grantee: MCCLURE MARY A | Desc: GLEN ARBOR Sec: 2 Lot: 10 Block: 4",
+        "RP-2018-142096 | 04/04/2018 | REL | Grantor: CAPITAL ONE N A Grantee: GILCREASE DANNY L Grantee: GILCREASE DANNY LYNN Grantee: GILCREASE MARY ANNA Grantee: MCCLURE MARY | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-498700 | 11/13/2017 | LIEN | Grantor: CITY OF BAYTOWN Grantee: BARRETT MICHAEL Grantee: DEPUSOIR SUSAN GAIL Grantee: FOX MALISHA D Grantee: HOWARD SIGN CO INC Grantee: MCCLURE MARY A | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-474019 | 10/27/2017 | NOTICE | Grantor: CITY OF BAYTOWN Grantee: GIBSON PHILLIP Grantee: MCCLURE MARY A Grantee: MEDJAOURI SHERIF Grantee: RIOS RALPH JR | Comment: SEE INSTRUMENT",
+        "RP-2017-4233 | 01/04/2017 | LIEN | Grantor: CITY OF BAYTOWN Grantee: ATKINS MELBA D Grantee: GOLDEN INVESTMENT GROUP Grantee: MCCLURE MARY A Grantee: WHEELIS VIGINIA Grantee: WILBURN JOE | Comment: SEE INSTRUMENT",
+        "RP-2017-37158 | 01/26/2017 | LIEN | Grantor: CITY OF BAYTOWN Grantee: BRAIMER GLOSTER Grantee: BROWN WALTER EST Grantee: MCCLURE MARY A Grantee: ROBINSON STELLA Grantee: SMITH RUBY LEE | Comment: SEE INSTRUMENT",
+        "RP-2017-365979 | 08/15/2017 | LIEN | Grantor: CITY OF BAYTOWN TEXAS Grantee: INGRAM LUELLA B Grantee: KNIGHT PATRICIA A Grantee: KNIGHT ROBERT E Grantee: MCCLURE MARY A Grantee: NORRIS JOE Grantee: NORRIS MARY Grantee: SCHRULL CLAUDIA A | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-517180 | 11/16/2016 | LIEN | Grantor: CITY OF BAYTOWN Grantee: BOON LANSLORD LESLEY Grantee: FOX MALISHA D Grantee: HOUSING & URBAN DEVELOPMENT Grantee: MCCLURE MARY A Grantee: TOTTEN RAYMOND L | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-412680 | 09/14/2016 | LIEN | Grantor: CITY OF BAYTOWN Grantee: LFC ASSET RECOVERY Grantee: MCCLURE MARY A Grantee: MEADOWS COLLEEN Grantee: MEADOWS EDWARD Grantee: RUIZ DORA O T Grantee: TEXAS GARDEN HOMES LLC | Comment: SEE INSTRUMENT",
+        "RP-2016-313069 | 07/19/2016 | LIEN | Grantor: CITY OF BAYTOWN Grantee: MARTINEZ AMANDA Grantee: MCCLURE MARY A Grantee: MUSICK L O Grantee: ODOM MATTHEW R Grantee: PARKER RICHARD E Grantee: PARKER ROSE M Grantee: SINGLETON NICHOLAS MARTIN | Comment: SEE INSTRUMENT"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MCCLURE MARY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2018-357315 | 08/06/2018 | AFFT | Grantor: MCCLURE DANIEL A Grantor: MCCLURE MARY A Grantee: SEE INSTRUMENT | Desc: CLEAR LAKE CITY Sec: 4 Lot: 917 Block: 52",
+        "RP-2018-357314 | 08/06/2018 | D/T | Grantor: MCCLURE DANIEL A Grantor: MCCLURE MARY A Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEM INC Grantee: PRIMELENDING Trustee: POLUNSKY ALLAN B | Desc: CLEAR LAKE CITY Sec: 4 Lot: 917 Block: 52",
+        "RP-2018-129147 | 03/28/2018 | W/D | Grantor: GILCREASE DANNY LYNN Grantor: GILCREASE MARY ANNA Grantor: MCCLURE MARY ANNA Grantee: ANC REAL ESTATE INVESTMENT LLC | Desc: KEEGANS GLEN Sec: 3 Lot: 4 Block: 5",
+        "RP-2017-399961 | 09/11/2017 | W/D | Grantor: MCCLURE MARYANNE Grantee: LU CHIA LI | Desc: WESTHOLLOW Unit: 4 Reserve: H Related Docs",
+        "RP-2016-207629 | 05/17/2016 | D/T | Grantor: GILCREASE DANNY L Grantor: GILCREASE DANNY LYNN Grantor: GILCREASE MARY ANNA Grantor: MCCLURE MARY Grantee: CAPITAL ONE NA Trustee: JOSHI ABHIJIT | Desc: KEEGANS GLEN Sec: 3 Lot: 4 Block: 5 Related Docs",
+        "RP-2016-108680 | 03/16/2016 | W/D | Grantor: GILCREASE MARY ANNA Grantor: MCCLURE MARY ANNA Grantee: GILCREASE DANNY LYNN Grantee: GILCREASE MARY ANNA | Desc: KEEGANS GLEN Sec: 3 Lot: 4 Block: 5"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MCCLURE MARY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "A/J": 1,
+        "REL": 4,
+        "LIEN": 12,
+        "NOTICE": 1,
+        "AFFT": 1,
+        "D/T": 2,
+        "W/D": 3
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MCCLURE MARY')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "18 instruments as grantee, 6 as grantor (index, name 'MCCLURE MARY')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MCCLURE MARY')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 35910.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 18206.37,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 39070.08,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 39070.08,
+        "impuestos_que_hereda": 225.84,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 1172.1,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 44468.02,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 23788.5,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": -0.192,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "BAJA",
+    "rationale": "Techo teorico $23,788 < apertura $35,910. Jurisdiccion: CITY OF BAYTOWN. Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 23788.5,
+    "all_in_cost_estimate": 44468.02,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}

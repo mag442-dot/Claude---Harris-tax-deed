@@ -1,0 +1,548 @@
+{
+  "property_id": "harris-2027-01-acct-0642040020041",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "6100 VAN ZANDT ST HOUSTON 77016",
+  "account_no": "0642040020041",
+  "cause_no": "202451271",
+  "intake": {
+    "opening_bid": {
+      "value": 8012.51,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 3; tipo SALE; sale# 7; sentencia 06/02/2025; anios_en_sentencia 2021 - 2024; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "6100 VAN ZANDT ST, HOUSTON, 77016",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "MOORE PHILLIP III (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "PO BOX 111515, HOUSTON, TX, 77293-0515",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "C1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "40500",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.9297",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "75625",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "75625",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "45375",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Vacant Table Value 20000.0000xSF $50000 | Res Vacant Table Value 20500.0000xSF $25625",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 41 BLK 2 TIMBER ACRES SEC 1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "01/02/1988",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2021,
+          "tax": 416.09,
+          "penalties_interest": 295.43,
+          "collection_penalty": 133.36,
+          "total": 844.88
+        },
+        {
+          "year": 2022,
+          "tax": 999.11,
+          "penalties_interest": 589.47,
+          "collection_penalty": 298.41,
+          "total": 1886.99
+        },
+        {
+          "year": 2023,
+          "tax": 914.21,
+          "penalties_interest": 429.67,
+          "collection_penalty": 250.92,
+          "total": 1594.8
+        },
+        {
+          "year": 2024,
+          "tax": 807.69,
+          "penalties_interest": 282.7,
+          "collection_penalty": 202.23,
+          "total": 1292.62
+        },
+        {
+          "year": 2025,
+          "tax": 964.32,
+          "penalties_interest": 221.79,
+          "collection_penalty": 167.02,
+          "total": 1353.13
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 6972.42,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 1353.13,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 964.32,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 2317.45,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "MOORE PHILLIP III PO BOX 111515 HOUSTON TX 77293 6100 VAN ZANDT ST LT 41 BLK 2 TIMBER ACRES SEC 1",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0642040020041",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.297484,
+        "lat": 29.88117
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0642040020041)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 39582,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0642040020041)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~98 x 406 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0642040020041)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "SALE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202451271",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "06/02/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-06-02: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202451271 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de MOORE PHILLIP III (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2024-54985 | 02/16/2024 | NOTICE | Grantor: MOORE PHILLIP RYAN Grantor: POWER KATRINA MARIE Grantor: ROSENTHAL CHARLES A EST Grantor: ROSENTHAL CYNTHIA A Grantee: MOORE PHILLIP RYAN Grantee: POWER KATRINA MARIE Grantee: ROSENTHAL CHARLES A EST Grantee: ROSENTHAL CYNTHIA A | Desc: BRIARMEADOW Sec: 1 Lot: 3 Block: 20 Related Docs",
+        "RP-2024-54983 | 02/16/2024 | W/D | Grantor: ROSENTHAL CHARLES A EST Grantor: ROSENTHAL CYNTHIA Grantee: MOORE PHILLIP RYAN Grantee: POWER KATRINA MARIE | Desc: BRIARMEADOW Sec: 1 Lot: 3 Block: 20",
+        "RP-2024-204437 | 06/05/2024 | NOTICE | Grantor: MOORE PHILLIP Grantor: POWER KATRINA Grantor: POWER KATRINA M Grantor: REYES MARIA F HERNANDEZ Grantor: REYES MARIA HERNANDEZ Grantee: MOORE PHILLIP Grantee: POWER KATRINA Grantee: POWER KATRINA M Grantee: REYES MARIA F HERNANDEZ Grantee: REYES MARIA HERNANDEZ | Desc: MCKINNEY ESTATES Lot: 2 Block: 1 Related Docs",
+        "RP-2023-163202 | 05/05/2023 | REL | Grantor: WELLS FARGO BANK N A Grantee: MOORE PHILLIP Grantee: MOORE SONYA KAY | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2021-294533 | 05/27/2021 | REL | Grantor: C&T MORTGAGE INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: ADLONG-MOORE MICHELLE RENE Grantee: MOORE PHILLIP LEE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-421618 | 09/09/2020 | AFFT | Grantor: REED DARLENE Grantor: REED RAY Grantee: MOORE MALENE SIMS EST Grantee: MOORE PHILIP III EST Grantee: MOORE PHILLIP JR EST | Desc: TIMBER ACRES ADDITION Lot: 44 Block: 2",
+        "RP-2019-50917 | 02/07/2019 | REL | Grantor: C & T MORTGAGE INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: ADLONG-MOORE MICHELLE RENE Grantee: MOORE PHILLIP LEE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2019-154843 | 04/17/2019 | REL | Grantor: DAVIS CLEFF Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Desc: MISSION BEND CABILDO SQUARE Sec: 1 Lot: 12 Block: 40 Related Docs",
+        "RP-2019-154839 | 04/17/2019 | REL | Grantor: DAVIS CLIFF Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Desc: MISSION BEND CABILDO SQUARE Sec: 1 Lot: 12 Block: 40 Related Docs",
+        "RP-2019-154774 | 04/17/2019 | REL | Grantor: DAVIS CLIFF Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Desc: MISSION BEND CABILDO SQUARE Sec: 1 Lot: 12 Block: 40 Related Docs",
+        "RP-2019-154746 | 04/17/2019 | REL | Grantor: DAVIS CLIFF Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2019-123897 | 03/28/2019 | NOTICE | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: LENNAR HOMES OF TEXAS SALES AND MARKETING LTD Grantor: LENNAR TEXAS HOLDING COMPANY Grantor: MOORE PHILLIP LEE Grantee: ADLONG-MOORE MICHELLE RENE Grantee: LENNAR HOMES OF TEXAS SALES AND MARKETING LTD Grantee: LENNAR TEXAS HOLDING COMPANY Grantee: MOORE PHILLIP LEE | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2019-123895 | 03/28/2019 | W/D | Grantor: BAKER DEBRA Grantor: LENNAR HOMES OF TEXAS SALES AND MARKETING LTD Grantor: LENNAR TEXAS HOLDING COMPANY Grantee: ADLONG-MOORE MICHELLE RENE Grantee: MOORE PHILLIP LEE | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2018-270747 | 06/19/2018 | A/J | Grantor: DISCOVER BANK Grantee: MOORE PHILLIP J | Comment: SEE INSTRUMENT",
+        "RP-2017-72666 | 02/21/2017 | A/J | Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-49991 | 02/03/2017 | REL | Grantor: BARSALOU W AUSTIN Grantor: YAUPON RANCH HOMEOWNERS ASSOCIATION INC Grantee: MOORE PHILLIP | Desc: YAUPON RANCH Sec: 2 Lot: 3 Block: 3",
+        "RP-2017-176305 | 04/25/2017 | REL | Grantor: WELLS FARGO BANK N A Grantee: MOORE PHILLIP R Grantee: MOORE VICKI | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-167644 | 04/19/2017 | NOTICE | Grantor: LE KHANH Grantor: LE KHOA Grantor: MOORE PHILLIP R Grantor: MOORE VICKIE Grantee: LE KHANH Grantee: LE KHOA Grantee: MOORE PHILLIP R Grantee: MOORE VICKIE | Desc: STEEPLECHASE Sec: 6 Lot: 17 Block: 1",
+        "RP-2017-164697 | 04/18/2017 | REL | Grantor: TRUSTMARK NATIONAL BANK Grantee: MOORE PHILLIP R Grantee: MOORE VICKIE J | Desc: STEEPLECHASE Sec: 6 Lot: 17 Block: 1 Related Docs",
+        "RP-2016-535608 | 11/30/2016 | REL | Grantor: C & T MORTGAGE INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: ADLONG-MOORE MICHELLE RENE Grantee: MOORE PHILLIP LEE | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-467548 | 10/17/2016 | L/P | Grantor: MISSION BEND CIVIC ASSOCIATION INC Grantee: MOORE GINA R Grantee: MOORE PHILLIP C | Desc: MISSION BEND CABILDO SQUARE Sec: 1 Lot: 12 Block: 40 Related Docs",
+        "RP-2016-172275 | 04/26/2016 | LIEN | Grantor: BARSALOU W AUSTIN Grantor: YAUPON RANCH HOMEOWNERS ASSOCIATION INC. Grantee: MOORE PHILLIP | Desc: YAUPON RANCH Sec: 2 Lot: 3 Block: 3"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MOORE PHILLIP')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2024-77028 | 03/05/2024 | QCD | Grantor: MOORE PHILIP CARL Grantor: MOORE PHILLIP C Grantee: MOORE GINA R | Desc: MISSION BEND CABILDO SQUARE 1 Lot: 12 Block: 40",
+        "RP-2024-54985 | 02/16/2024 | NOTICE | Grantor: MOORE PHILLIP RYAN Grantor: POWER KATRINA MARIE Grantor: ROSENTHAL CHARLES A EST Grantor: ROSENTHAL CYNTHIA A Grantee: MOORE PHILLIP RYAN Grantee: POWER KATRINA MARIE Grantee: ROSENTHAL CHARLES A EST Grantee: ROSENTHAL CYNTHIA A | Desc: BRIARMEADOW Sec: 1 Lot: 3 Block: 20 Related Docs",
+        "RP-2024-54984 | 02/16/2024 | D/T | Grantor: MOORE PHILLIP RYAN Grantor: POWER KATRINA MARIE Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: PROVIDENT FUNDING ASSOCIATES L P Trustee: BLACK MANN & GRAHAM L L P | Desc: BRIARMEADOW Sec: 1 Lot: 3 Block: 20",
+        "RP-2024-204437 | 06/05/2024 | NOTICE | Grantor: MOORE PHILLIP Grantor: POWER KATRINA Grantor: POWER KATRINA M Grantor: REYES MARIA F HERNANDEZ Grantor: REYES MARIA HERNANDEZ Grantee: MOORE PHILLIP Grantee: POWER KATRINA Grantee: POWER KATRINA M Grantee: REYES MARIA F HERNANDEZ Grantee: REYES MARIA HERNANDEZ | Desc: MCKINNEY ESTATES Lot: 2 Block: 1 Related Docs",
+        "RP-2024-204435 | 06/05/2024 | W/D | Grantor: MOORE PHILLIP Grantor: POWER KATRINA M Grantee: REYES MARIA F HERNANDEZ | Desc: MCKINNEY ESTATES Lot: 2 Block: 1",
+        "RP-2024-131382 | 04/12/2024 | L/P | Grantor: MOORE PHILLIP III EST Grantor: SANSOM GEOFFTEY Grantee: TIMBER ACRES | Comment: SEE INSTRUMENT",
+        "RP-2024-131381 | 04/12/2024 | L/P | Grantor: MOORE PHILLIP III EST Grantor: SANSOM GEOFFTEY Grantee: TIMBER ACRES SECTION 1 | Comment: SEE INSTRUMENT",
+        "RP-2024-131380 | 04/12/2024 | L/P | Grantor: MOORE PHILLIP III Grantor: SANSOM GEOFFTEY Grantee: TIMBER ACRES SECTION ONE | Comment: SEE INSTRUMENT",
+        "RP-2023-421888 | 11/03/2023 | AFFT | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: SEE INSTRUMENT | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2023-421887 | 11/03/2023 | D/T | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: INTERNATIONAL BANK COMMERCE Trustee: BARNES ROBERT B | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2021-277675 | 05/19/2021 | D/T | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: C&T MORTGAGE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: GARNER RUTH W | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2021-201556 | 04/15/2021 | L/P | Grantor: MOORE PHILLIP III EST Grantee: TIMBER ACRES ADDITION | Desc: TIMBER ACRES ADDITION Lot: 44 Block: 2 Related Docs",
+        "RP-2019-19708 | 01/16/2019 | W/D | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: DURFEE CHARLES WALTER Grantee: DURFEE HOLLY | Desc: CANYON GATE AT NORTHPOINTE Sec: 7 Lot: 2 Block: 2",
+        "RP-2019-123897 | 03/28/2019 | NOTICE | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: LENNAR HOMES OF TEXAS SALES AND MARKETING LTD Grantor: LENNAR TEXAS HOLDING COMPANY Grantor: MOORE PHILLIP LEE Grantee: ADLONG-MOORE MICHELLE RENE Grantee: LENNAR HOMES OF TEXAS SALES AND MARKETING LTD Grantee: LENNAR TEXAS HOLDING COMPANY Grantee: MOORE PHILLIP LEE | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1",
+        "RP-2019-123896 | 03/28/2019 | D/T | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: C&T MORTGAGE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: HANSZEN KENT M | Desc: WILDWOOD AT OAKCREST NORTH Sec: 23 Lot: 35 Block: 1 Related Docs",
+        "RP-2017-167644 | 04/19/2017 | NOTICE | Grantor: LE KHANH Grantor: LE KHOA Grantor: MOORE PHILLIP R Grantor: MOORE VICKIE Grantee: LE KHANH Grantee: LE KHOA Grantee: MOORE PHILLIP R Grantee: MOORE VICKIE | Desc: STEEPLECHASE Sec: 6 Lot: 17 Block: 1",
+        "RP-2017-167643 | 04/19/2017 | W/D | Grantor: MOORE PHILLIP R Grantor: MOORE VICKIE Grantee: LE KHANH Grantee: LE KHOA | Desc: STEEPLECHASE Sec: 6 Lot: 17 Block: 1",
+        "RP-2017-133809 | 03/30/2017 | W/D | Grantor: DAVIS ANNA MARIA Grantor: MOORE PHILLIP EUGENE Grantor: MOORE STEPHEN ALEXANDER Grantee: MOORE ANITA | Desc: FONVILLE TERRACE Lot: 1 Block: F",
+        "RP-2016-515171 | 11/15/2016 | D/T | Grantor: ADLONG-MOORE MICHELLE RENE Grantor: MOORE PHILLIP LEE Grantee: C & T MORTGAGE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: GIBSON MALCOLM D | Desc: CANYON GATE AT NORTHPOINTE Sec: 7 Lot: 2 Block: 2 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MOORE PHILLIP')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "NOTICE": 8,
+        "W/D": 6,
+        "REL": 11,
+        "AFFT": 2,
+        "A/J": 2,
+        "L/P": 5,
+        "LIEN": 1,
+        "QCD": 1,
+        "D/T": 5
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MOORE PHILLIP')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "22 instruments as grantee, 19 as grantor (index, name 'MOORE PHILLIP')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MOORE PHILLIP')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 75625.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 38341.88,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 8717.61,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 38341.88,
+        "impuestos_que_hereda": 2317.45,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 1150.26,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 45809.59,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 52604.42,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.651,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "CONDICIONAL",
+    "rationale": "Techo teorico $52,604 >= cierre esperado $38,342. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 52604.42,
+    "all_in_cost_estimate": 45809.59,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}

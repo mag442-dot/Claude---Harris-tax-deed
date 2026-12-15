@@ -1,0 +1,586 @@
+{
+  "property_id": "harris-2027-01-acct-1122990000002",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "7638 ANTOINE DR HOUSTON 77088",
+  "account_no": "1122990000002",
+  "cause_no": "202279296",
+  "intake": {
+    "opening_bid": {
+      "value": 64698.52,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 1; tipo Sale; sale# 2; sentencia 10/09/2025; anios_en_sentencia null - null; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "7638 ANTOINE DR, HOUSTON, 77088",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "HERNANDEZ HUGO BASURTO (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "7642 ANTOINE DR, HOUSTON, TX, 77088-5410",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "14664",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.3366",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "3870",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1978",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "54158",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "312608",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "366766",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "343863",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 8400.0000xSF $50400 | Res Improved Table Value 6264.0000xSF $3758",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 5514sf built 1978",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "03/06/2007 2007-0144726 | 05/11/2023 2023-RP-2023-171994 | 08/01/2022 2022-RP-2022-411592",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 2 BLK 1 INWOOD FOREST SEC 20",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "05/11/2023",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2025,
+          "tax": 4312.44,
+          "penalties_interest": 991.87,
+          "collection_penalty": 927.85,
+          "total": 6232.16
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 6232.16,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15",
+      "note": "el condado no lista los anios incluidos en la sentencia"
+    },
+    "post_judgment_taxes": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15",
+      "note": "sin anios de sentencia no se puede separar"
+    },
+    "current_year_estimate": {
+      "value": 4312.44,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "HERNANDEZ HUGO BASURTO 7642 ANTOINE DR HOUSTON TX 77088 7638 ANTOINE DR LT 2 BLK 1 INWOOD FOREST SEC 20",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 366766.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1122990000002",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.473453,
+        "lat": 29.87527
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1122990000002)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 14193,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1122990000002)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~75 x 213 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1122990000002)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202279296",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "10/09/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-10-09: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202279296 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de HERNANDEZ HUGO BASURTO (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-84497 | 03/05/2026 | NOTICE | Grantor: ARCHAMBAULT CHRIS Grantor: INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION Grantor: THE PORTER LAW FIRM Grantee: HERNANDEZ HUGO BASURTO | Desc: INWOOD FOREST Sec: 20 Lot: 1 Block: 1 Related Docs",
+        "RP-2026-434738 | 10/28/2026 | L/P | Grantor: INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION Grantee: HERNANDEZ HUGO BASURTO | Desc: INWOD FOREST Sec: 20 Lot: 2 Block: 1",
+        "RP-2026-42426 | 02/04/2026 | NOTICE | Grantor: ARCHAMBAULT CHRIS Grantor: INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION Grantee: HERNANDEZ HUGO BASURTO | Desc: INWOOD FOREST Sec: 20 Lot: 2 Block: 1",
+        "RP-2026-160750 | 04/28/2026 | REL | Grantor: TOP ONE HOUSING LLC Grantee: HERNANDEZ HUGO FLORENCIO | Desc: BRIARMEADOW Sec: 1 Lot: 30 Block: 3 Related Docs",
+        "RP-2026-130133 | 04/07/2026 | REL | Grantor: 4321 MT VERNON LLC Grantee: HERNANDEZ HUGO SALVADOR | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9 Related Docs",
+        "RP-2025-75931 | 03/04/2025 | W/D | Grantor: AGUILAR GERMAN R Grantee: HERNANDEZ HUGO | Desc: INWOOD FOREST Sec: 5 Lot: 20 Block: 3",
+        "RP-2025-296094 | 07/29/2025 | W/D | Grantor: FIGUEROA JOSUE MIGUEL HERRERA Grantor: LOPEZ JAQUELINE ESMERALDA GARCIA Grantee: HERNANDEZ HUGO MEDEL Grantee: ORELLANA MACARIA GUADALUPE MUNIZ | Desc: ADELAIDE Sec: 3 Lot: 7 Block: 5",
+        "RP-2025-282763 | 07/21/2025 | REL | Grantor: CALIBER HOME LOANS INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: HERNANDEZ HUGO GARCIA Grantee: MARTINEZ MA DE JESUS MORALES | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2025-260541 | 07/07/2025 | A/J | Grantor: MIDLAND FUNDING LLC Grantee: HERNANDEZ HUGO | Comment: SEE INSTRUMENT",
+        "RP-2024-96308 | 03/19/2024 | W/D | Grantor: HUBBARD PAMELA Grantor: PICKNEY PAMELA Grantee: CERVANTES KARLA SUCELLY JORDAN Grantee: HERNANDEZ HUGO JONAS | Desc: VICTORY PLACE Lot: 3 Block: 1",
+        "RP-2024-81434 | 03/08/2024 | W/D | Grantor: TX BEST HOME BUILDERS II INC Grantee: HERNANDEZ HUGO ALBERTO JR Grantee: IBARRA ALEJANDRO G BUENO | Desc: BUCKINGHAM PLACE Sec: 1 Lot: 254",
+        "RP-2024-80334 | 03/07/2024 | W/D | Grantor: GUEVARA HECTOR SALVADOR Grantee: HERNANDEZ HUGO B | Desc: INWOOD FOREST Sec: 20 Lot: 3 Block: 1",
+        "RP-2024-482121 | 12/27/2024 | NOTICE | Grantor: 4321 MT VERNON LLC Grantor: HERNANDEZ HUGO SALVADOR Grantee: 4321 MT VERNON LLC Grantee: HERNANDEZ HUGO SALVADOR | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9",
+        "RP-2024-482119 | 12/27/2024 | W/D | Grantor: 4321 MT VERNON LLC Grantee: HERNANDEZ HUGO SALVADOR | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9",
+        "RP-2024-452181 | 12/04/2024 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: W7 HOMES LLC Grantee: HERNANDEZ HUGO Grantee: W7 HOMES LLC | Desc: WILLOW RUN Sec: 3 Lot: 45 Block: 5",
+        "RP-2024-452179 | 12/04/2024 | W/D | Grantor: W7 HOMES LLC Grantee: HERNANDEZ HUGO | Desc: WILLOW RUN Sec: 3 Lot: 45 Block: 5",
+        "RP-2024-345229 | 09/19/2024 | W/D | Grantor: TOP ONE HOUSING LLC Grantee: HERNANDEZ HUGO FLORENCIO | Desc: BRIARMEADOW Sec: 1 Lot: 30 Block: 3",
+        "RP-2024-110911 | 04/01/2024 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: SUNTRUST MORTGAGE INC Grantee: HERNANDEZ HUGO Grantee: RIVERA IDALIA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-60064 | 02/22/2023 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: NARES EDNA KAREN Grantor: REYNA ELIAS BADILLO Grantee: HERNANDEZ HUGO Grantee: NARES EDNA KAREN Grantee: REYNA ELIAS BADILLO | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1",
+        "RP-2023-60063 | 02/22/2023 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: NARES EDNA KAREN Grantor: REYNA ELIAS BADILLO Grantee: HERNANDEZ HUGO Grantee: NARES EDNA KAREN Grantee: REYNA ELIAS BADILLO | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1 Related Docs",
+        "RP-2023-60061 | 02/22/2023 | W/D | Grantor: CISNEROS VIOLETA Grantor: REYNA ELIAS BADILLO Grantee: HERNANDEZ HUGO Grantee: NARES EDNA KAREN | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1",
+        "RP-2023-46654 | 02/10/2023 | W/D | Grantor: GUEVARA JOSE MARTINEZ Grantor: MEDINA RICARDO MARTINEZ Grantee: HERNANDEZ ANA Grantee: HERNANDEZ HUGO WILSON | Desc: ALDINE GARDENS SUBDIVISION Lot: 183",
+        "RP-2023-291227 | 08/02/2023 | REL | Grantor: MIDFIRST BANK Grantee: HERNANDEZ HUGO A | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-275525 | 07/24/2023 | NOTICE | Grantor: HERNANDEZ HUGO NAVA Grantor: HREAL COMPANY LLC Grantee: HERNANDEZ HUGO NAVA Grantee: HREAL COMPANY LLC | Desc: STERLING GREEN SOUTH Sec: 9 Lot: 9 Block: 1",
+        "RP-2023-275523 | 07/24/2023 | W/D | Grantor: HREAL COMPANY LLC Grantor: LIZAMA MIRIAM Grantee: HERNANDEZ HUGO NAVA | Desc: STERLING GREEN SOUTH Sec: 9 Lot: 9 Block: 1",
+        "RP-2023-249222 | 07/05/2023 | NOTICE | Grantor: DE REYES HILENIA AMELL Grantor: HERNANDEZ HUGO REYES Grantor: LONG LAKE LTD Grantee: AMELL DE REYES HILENIA Grantee: HERNANDEZ HUGO REYES Grantee: LONG LAKE LTD | Desc: MORTON CREEK RANCH Sec: 27 Lot: 13 Block: 1",
+        "RP-2023-249220 | 07/05/2023 | W/D | Grantor: LONG LAKE LTD Grantee: DE REYES HILENIA AMELI Grantee: HERNANDEZ HUGO REYES | Desc: MORTON CREEK RANCH Sec: 27 Lot: 13 Block: 1",
+        "RP-2023-171994 | 05/11/2023 | W/D | Grantor: HO ANDY Grantee: HERNANDEZ HUGO BASURTO | Desc: INWOOD FOREST Sec: 20 Lot: 2 Block: 1",
+        "RP-2023-168844 | 05/09/2023 | W/D | Grantor: HO YSABELLA Grantee: HERNANDEZ HUGO BASURTO | Desc: INWOOD FOREST Sec: 20 Lot: 1 Block: 1",
+        "RP-2022-456686 | 09/09/2022 | DEED | Grantor: HERNANDEZ JUAN MANUEL Grantee: HERNANDEZ HUGO Grantee: HERNANDEZ JUAN MANUEL Grantee: RAMIREZ YOLANDA H | Desc: ELDORADO Lot: 25 Block: 10",
+        "RP-2022-357219 | 07/11/2022 | L/P | Grantor: HCFCD Grantee: ADKINS SANDRA Grantee: ALDO ENRIQUE HERNANDEZ Grantee: ALFREDEO ROSILES Grantee: ALVARADO ANTONIO Grantee: ALVARADO EPIFANIO C Grantee: AVALOS LUIS JULIAN Grantee: BALLEZA MARIA GUADALUPE Grantee: BARRIENTOS CLAUDIA Grantee: BLANCO YANCY Grantee: BLAS JUARES JUAREZ Grantee: CARRIZALES CELIA Grantee: CASTRO VELIA Grantee: CHINCILLA CRISTINA Grantee: CRUZ MIGUEL ANGEL MONTOYA Grantee: CUEVAS ARACELY Grantee: CUEVAS BERTHA Grantee: DOMINGUEZ TOMAS Grantee: EARL ROSS MYERS Grantee: ESPINOSA ANGEL Grantee: ESPINOZA MARIA GRISELDA Grantee: FIGUEROA JOSE ANTONIO Grantee: GARCIA KARINA Grantee: GARCIA MARIA DOLORES HERNANDEZ Grantee: GARCIA RAMON Grantee: GARCIA ROBERTO M Grantee: GARCIA SILVIA ORTIZ Grantee: GONZALES AGUSTIN Grantee: GONZALEZ DIEGO Grantee: GONZALEZ FELIPE Grantee: GUILLERMO MIRANDA Grantee: GUTIERREZ JOSE MEDINA Grantee: GUTIERREZ MARIA G Grantee: HERNANDEZ CAYETANO Grantee: HERNANDEZ HUGO LINO MARES Grantee: HERNANDEZ JOSE ALFREDO Grantee: HERNANDEZ ROLANDO G Grantee: IBARRA MARTIN CAMARILLO Grantee: JARREZ ELVIA MAN Grantee: JUAREZ OSCAR Grantee: LEON MISAEL Grantee: LEON VANESSA Grantee: LOPEZ-PARDO JORGE A Grantee: LOREDO TERESA GUTIERREZ Grantee: MARQUEZ-HERNANDEZ MARIANA Grantee: MARTINEZ ANA LILIAN REYES Grantee: MARTINEZ GLADIEL CABRERA Grantee: MEDINA JOSE GUTIERREZ Grantee: MEJIA GRACIELA CARDONA RODRIGUEZ Grantee: MIGUEL MIGUEL Grantee: MONTALBANO JOHANNA Grantee: MONTOYA SANDRA Grantee: MORIN PEDRO Grantee: MUNOZ ROSA S Grantee: NAVARTE IDASI Grantee: NINO NORBERTO Grantee: OCHOA DILCIA YAMILE MADRID Grantee: OVALLE GUADENCIA Grantee: OVALLE PATRICIO Grantee: PALACIOS JOSE CARMEN LOPEZ Grantee: PALACIOS TIMOTEO Grantee: PAREDEZ EVA Grantee: PEREZ JOSE F Grantee: RAMON SANTOS MORALES Grantee: REYES DIANA Grantee: REYES JANET Grantee: RIOS JESUS Grantee: ROSILES SAUL Grantee: SALCEDA GILBERTO Grantee: SANCHEZ BRENDA Grantee: SANCHEZ DELFINO Grantee: SANCHEZ MARIA ISABEL Grantee: SIFUENTES DAVID Grantee: SOLHJOU BAHRAM Grantee: TORRES JESSICA Grantee: TORRES JOSE Grantee: TORRES MARIA Grantee: TRIGO JUAN ROBLE Grantee: TRUJILLO IRMA Grantee: URESTI BLANCA Grantee: VARGAS MARICELA Grantee: VAZQUEZ ARTURO Grantee: VELAZQUEZ MAGDALENO | Desc: W L HILL SUBDIVISION Lot: 72 Related Docs",
+        "RP-2022-265387 | 05/20/2022 | AFFT | Grantor: FAVER JACK M JR Grantor: FAVER YING W Grantor: PATTEN TITLE COMPANY Grantee: ARIZAGA SARA BERTHA HERNANDEZ Grantee: ARRIAGA SARA BERTHA HERNANDEZ Grantee: HERNANDEZ HUGO ALEJANDRO BECERRA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-199150 | 04/14/2022 | NOTICE | Grantor: CASTILLO VICENTE Grantor: HERNANDEZ ANA MARIA Grantor: HERNANDEZ HUGO WILSON Grantee: CASTILLO VICENTE Grantee: HERNANDEZ ANA MARIA Grantee: HERNANDEZ HUGO WILSON | Desc: CLEMIS HALLER SUBDIVISION Lot: 6 Block: 50",
+        "RP-2022-199149 | 04/14/2022 | W/D | Grantor: CASTILLO VINCENTE Grantee: HERNANDEZ ANA MARIA Grantee: HERNANDEZ HUGO WILSON | Desc: CLEMIS HALLER Lot: 6 Block: 50",
+        "RP-2022-180959 | 04/05/2022 | NOTICE | Grantor: GUEVARA JOSE MARTINEZ Grantor: HERNANDEZ ANA Grantor: HERNANDEZ HUGO WILSON Grantor: MEDRNA RICARDO MARTINEZ Grantee: GUEVARA JOSE MARTINEZ Grantee: HERNANDEZ ANA Grantee: HERNANDEZ HUGO WILSON Grantee: MEDRNA RICARDO MARTINEZ | Desc: ALDINE GARDENS SUBDIVISION Lot: 183",
+        "RP-2021-368418 | 06/30/2021 | W/D | Grantor: FAVER JACK M JR Grantor: FAVER YING W Grantee: ARRIAGA SARA BERTHA HERNANDEZ Grantee: HERNANDEZ HUGO ALEJANDRO BECERRA | Desc: CYPRESS LANDING EAST Sec: 12 Lot: 19 Block: 1 Related Docs",
+        "RP-2021-225780 | 04/27/2021 | W/D | Grantor: NORTHAM MARIA GUADALUPE Grantee: HERNANDEZ HUGO LINO MARES Grantee: VASQUEZ GLORIA NOEMI PEREZ | Desc: NORTH BELT FOREST Sec: 1 Lot: 55",
+        "RP-2021-161409 | 03/29/2021 | W/D | Grantor: REICHEK ANDREW Grantee: HERNANDEZ HUGO HANS Grantee: XIANG HELEN | Desc: CAMPBELL COURT Lot: 3 Block: 1",
+        "RP-2020-632513 | 12/23/2020 | A/J | Grantor: CITIBANK N A Grantee: HERNANDEZ HUGO A SR | Comment: SEE INSTRUMENT",
+        "RP-2020-338680 | 07/29/2020 | W/D | Grantor: JAGNANAN ELIZABETH E Grantor: JAGNANAN FAIRWEATHER JENNIFER Grantee: HERNANDEZ HUGO | Desc: SOUTHWEST ADDITION Lot: 66",
+        "RP-2020-315736 | 07/16/2020 | LIEN | Grantor: ATTORNEY GENERAL OF TEXAS Grantor: RAMIREZ CAROLINA MERINO Grantee: HERNANDEZ HUGO SANCHEZ | Comment: SEE INSTRUMENT",
+        "RP-2020-232140 | 06/02/2020 | W/D | Grantor: BOUDREAUX BROOKE Grantee: GONZALEZ VALERIA Grantee: HERNANDEZ HUGO CESAR GONZALEZ | Desc: CLEARVIEW VILLAGE Sec: 5 Lot: 18 Block: 3",
+        "RP-2019-243419 | 06/10/2019 | NOTICE | Grantor: DE NO ERICKA JEANNE THOMAS Grantor: HERNANDEZ HUGO A Grantor: NAVARRO ODALIS Grantor: RUSH GREEN ASSETS LP Grantee: DE NO ERICKA JEANNE THOMAS Grantee: HERNANDEZ HUGO A Grantee: NAVARRO ODALIS Grantee: RUSH GREEN ASSETS LP | Desc: RECREATION FARMS ADDITION Lot: 1 Block: 16",
+        "RP-2019-243417 | 06/10/2019 | W/D | Grantor: DE NO ERICKA JEANNE THOMAS Grantor: RUSH GREEN ASSETS LIMITED PARTNERSHIP Grantee: HERNANDEZ HUGO A Grantee: NAVARRO ODALIS | Desc: RECREATION FARMS ADDITION Lot: 1 Block: 16",
+        "RP-2019-238238 | 06/06/2019 | REL | Grantor: FEDERAL DEPOSIT INSURANCE CORPORATION Grantor: JPMORGAN CHASE BANK Grantor: WASHINGTON MUTUAL BANK Grantor: WASHINGTON MUTUAL BANK FA Grantee: HERNANDEZ GUILLERMINA H Grantee: HERNANDEZ HUGO C | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2019-13622 | 01/11/2019 | REL | Grantor: PALACIOS HECTOR M Grantee: HERNANDEZ HUGO LINO MARES Grantee: VASQUEZ GLORIA NOEMI PEREZ | Desc: PARKWOOD ESTATES Sec: 1 Lot: 192",
+        "RP-2018-80461 | 02/27/2018 | W/D | Grantor: GARCIA ANSLEMO Grantee: HERNANDEZ HUGO LINO MAREZ Grantee: VASQUEZ GLORIA NOEMI PEREZ | Desc: PARKWOOD ESTATES Sec: 1 Lot: 192",
+        "RP-2018-162289 | 04/17/2018 | W/D | Grantor: THE GUEL FAMILY TRUST Grantee: HERNANDEZ HUGO | Desc: THE CORNERS OF INWOOD FOREST 1 Unit: 0236",
+        "RP-2017-565311 | 12/27/2017 | W/D | Grantor: FRAGA ANTONIO Grantor: FRAGA SARA Grantee: HERNANDEZ HUGO | Desc: SOUTH PARK Lot: 1 Block: 12",
+        "RP-2017-440375 | 10/06/2017 | NOTICE | Grantor: AGUIRRE PATRICIO L Grantor: ENRIQUEZ MA DEL CARMEN H Grantor: HERNANDEZ HUGO A Grantee: AGUIRRE PATRICIO L Grantee: ENRIQUEZ MA DEL CARMEN H Grantee: HERNANDEZ HUGO A | Desc: MISSION BEND Sec: 10 Lot: 21 Block: 20",
+        "RP-2017-440373 | 10/06/2017 | W/D | Grantor: AGUIRRE PATRICIO L Grantor: ENRIQUE MA DELCARMEN H Grantee: HERNANDEZ CLAUDIA N Grantee: HERNANDEZ HUGO A | Desc: MISSION BEND Sec: 10 Lot: 21 Block: 20",
+        "RP-2017-295633 | 07/03/2017 | REL | Grantor: CALIBER HOME LOANS INC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: HERNANDEZ HUGO GARCIA Grantee: MARTINEZ MADEJESUS MORALES | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2017-229424 | 05/25/2017 | NOTICE | Grantor: AYALA DORA Grantor: HERNANDEZ HUGO Grantor: STEWART EDWINA Grantor: STEWART TERRANCE Grantee: AYALA DORA Grantee: HERNANDEZ HUGO Grantee: STEWART EDWINA Grantee: STEWART TERRANCE | Desc: IMPERIAL RIDGE Sec: 1 Lot: 10 Block: 3 Related Docs",
+        "RP-2017-229422 | 05/25/2017 | W/D | Grantor: STEWART EDWINA Grantor: STEWART TERRENCE Grantee: AYALA DORA A Grantee: HERNANDEZ HUGO | Desc: IMPERIAL RIDGE Sec: 1 Lot: 10 Block: 3",
+        "RP-2017-120042 | 03/22/2017 | LIEN | Grantor: ATTORNEY GENERAL OFFICE Grantor: CUELLAR DELILAH MICHELLE Grantee: HERNANDEZ HUGO DAVID | Comment: SEE INSTRUMENT",
+        "RP-2016-327932 | 07/27/2016 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: HERNANDEZ ANA M Grantee: HERNANDEZ HUGO WILSON | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2016-297792 | 07/08/2016 | W/D | Grantor: HILL WENDALL PAUL Grantee: HERNANDEZ ANA MARIA Grantee: HERNANDEZ HUGO WILSON | Desc: ALDINE GARDENS SUBDIVISION Lot: 183"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-52299 | 02/12/2026 | D/T | Grantor: HERNANDEZ HUGO SALVADOR Grantee: CHAMPIONS FUNDING LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: FORTRA LAW | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9",
+        "RP-2026-298659 | 07/24/2026 | D/T | Grantor: HERNANDEZ HUGO BASURTO Grantee: CHAMPIONS FUNDING LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: FORTRA LAW | Desc: INWOOD FOREST Sec: 20 Lot: 1 Block: 1",
+        "RP-2025-75932 | 03/04/2025 | D/T | Grantor: HERNANDEZ HUGO Grantee: JMAC LENDING INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK MANN & GRAHAM L L P | Desc: INWOOD FOREST Sec: 5 Lot: 20 Block: 3",
+        "RP-2025-296095 | 07/29/2025 | D/T | Grantor: HERNANDEZ HUGO MEDEL Grantor: ORELLANA MACARIA GUADALUPE MUNIZ Grantee: CMG HOME LOANS Grantee: CMG MORTGAGE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: ADELAIDE Sec: 3 Lot: 7 Block: 5",
+        "RP-2024-96309 | 03/19/2024 | D/T | Grantor: CERVANTES KARLA SUCELLY JORDAN Grantor: HERNANDEZ HUGO JONAS Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: PROSPERITY BANK Trustee: ZALMAN DAVID | Desc: VICTOR PLACE Lot: 3 Block: 1",
+        "RP-2024-81435 | 03/08/2024 | D/T | Grantor: HERNANDEZ HUGO ALBERTO JR Grantor: IBARRA ALEJANDRO G BUENO Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: UNITED WHOLESALE MORTGAGE LLC Trustee: BLACK MANN & GRAHAM L L P | Desc: BUCKINGHAM PLACE Sec: 1 Lot: 254",
+        "RP-2024-80335 | 03/07/2024 | D/T | Grantor: HERNANDEZ HUGO B Grantee: 336 PLAZA LLC Trustee: NGUYEN TRANG MINH | Desc: INWOOD FOREST Sec: 20 Lot: 3 Block: 1",
+        "RP-2024-482121 | 12/27/2024 | NOTICE | Grantor: 4321 MT VERNON LLC Grantor: HERNANDEZ HUGO SALVADOR Grantee: 4321 MT VERNON LLC Grantee: HERNANDEZ HUGO SALVADOR | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9",
+        "RP-2024-482120 | 12/27/2024 | D/T | Grantor: HERNANDEZ HUGO SALVADOR Grantee: 4321 MT VERNON LLC Trustee: BRAMMER DONNA | Desc: FORESTWOOD Sec: 1 Lot: 3 Block: 9 Related Docs",
+        "RP-2024-452181 | 12/04/2024 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: W7 HOMES LLC Grantee: HERNANDEZ HUGO Grantee: W7 HOMES LLC | Desc: WILLOW RUN Sec: 3 Lot: 45 Block: 5",
+        "RP-2024-452180 | 12/04/2024 | D/T | Grantor: HERNANDEZ HUGO Grantee: W7 HOMES LLC Trustee: WIZIG SCOTT | Desc: WILLOW RUN Sec: 3 Lot: 45 Block: 5",
+        "RP-2024-345230 | 09/19/2024 | D/T | Grantor: HERNANDEZ HUGO FLORENCIO Grantee: TOP ONE HOUSING LLC Trustee: CARPENTER LAW FIRM | Desc: BRIARMEADOW Sec: 1 Lot: 30 Block: 3 Related Docs",
+        "RP-2023-60064 | 02/22/2023 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: NARES EDNA KAREN Grantor: REYNA ELIAS BADILLO Grantee: HERNANDEZ HUGO Grantee: NARES EDNA KAREN Grantee: REYNA ELIAS BADILLO | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1",
+        "RP-2023-60063 | 02/22/2023 | NOTICE | Grantor: HERNANDEZ HUGO Grantor: NARES EDNA KAREN Grantor: REYNA ELIAS BADILLO Grantee: HERNANDEZ HUGO Grantee: NARES EDNA KAREN Grantee: REYNA ELIAS BADILLO | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1 Related Docs",
+        "RP-2023-60062 | 02/22/2023 | D/T | Grantor: HERNANDEZ HUGO Grantor: NARES EDNA KAREN Grantee: REYNA ELIAS BADILLO Trustee: GINSBURG JASON I | Desc: WHITE OAK SPRINGS Sec: 1 Lot: 16 Block: 1",
+        "RP-2023-47255 | 02/13/2023 | CORREC | Grantor: HERNANDEZ ANA Grantor: HERNANDEZ HUGO WILSON Grantee: GUEVARA JOSE MARTINEZ Grantee: HUERTA ALICIA RODRIGUEZ Grantee: MARTINEZ CLAUDIA Grantee: MEDINA RICARDO MARTINEZ | Desc: ALDINE GARDENS SUBDIVISION Lot: 184",
+        "RP-2023-441922 | 11/20/2023 | REL | Grantor: HERNANDEZ HUGO L MARES Grantee: GUTKOWSKI CARL Grantee: GUTKOWSKI JEANNIE VIRGINIA | Desc: WESTFIELD ESTATES Sec: 2B Lot: 854-855 Related Docs",
+        "RP-2023-326915 | 08/25/2023 | D/T | Grantor: HERNANDEZ HUGO LINO MARES Grantor: VASQUEZ GLORIA NOEMI PEREZ Grantee: GARCIA ANSLEMO SR Trustee: PALACIOS HECTOR M | Desc: PARKWOOD ESTATES Sec: 1 Lot: 192",
+        "RP-2023-275525 | 07/24/2023 | NOTICE | Grantor: HERNANDEZ HUGO NAVA Grantor: HREAL COMPANY LLC Grantee: HERNANDEZ HUGO NAVA Grantee: HREAL COMPANY LLC | Desc: STERLING GREEN SOUTH Sec: 9 Lot: 9 Block: 1",
+        "RP-2023-275524 | 07/24/2023 | D/T | Grantor: HERNANDEZ HUGO NAVA Grantor: PONCE ELIZABETH RESENDIZ Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: ROCKET MORTGAGE LLC Trustee: GUTIERREZ ESTELLA | Desc: STERLING GREEN SOUTH Sec: 9 Lot: 9 Block: 1 Related Docs",
+        "RP-2023-249222 | 07/05/2023 | NOTICE | Grantor: DE REYES HILENIA AMELL Grantor: HERNANDEZ HUGO REYES Grantor: LONG LAKE LTD Grantee: AMELL DE REYES HILENIA Grantee: HERNANDEZ HUGO REYES Grantee: LONG LAKE LTD | Desc: MORTON CREEK RANCH Sec: 27 Lot: 13 Block: 1",
+        "RP-2023-249221 | 07/05/2023 | D/T | Grantor: DE REYES HILENIA AMELL Grantor: HERNANDEZ HUGO REYES Grantee: INTERLINC MORTGAGE SERVICES LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: MORTON CREEK RANCH Sec: 27 Lot: 13 Block: 1",
+        "RP-2023-104055 | 03/24/2023 | L/P | Grantor: HERNANDEZ HUGO L MARES Grantor: VASQUEZ GLORIA NOEMI PEREZ Grantee: GUTKOWSKI CARL Grantee: GUTKOWSKI JEANNIE VIRGINIA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-306476 | 06/13/2022 | AFFT | Grantor: HERNANDEZ ANA Grantor: HERNANDEZ HUGO WILSON Grantee: GUEVARA JOSE MARTINEZ Grantee: MEDINA RECARDO MARTINEZ Grantee: MEDINA RICARDO MARTINEZ | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-199150 | 04/14/2022 | NOTICE | Grantor: CASTILLO VICENTE Grantor: HERNANDEZ ANA MARIA Grantor: HERNANDEZ HUGO WILSON Grantee: CASTILLO VICENTE Grantee: HERNANDEZ ANA MARIA Grantee: HERNANDEZ HUGO WILSON | Desc: CLEMIS HALLER SUBDIVISION Lot: 6 Block: 50",
+        "RP-2022-180959 | 04/05/2022 | NOTICE | Grantor: GUEVARA JOSE MARTINEZ Grantor: HERNANDEZ ANA Grantor: HERNANDEZ HUGO WILSON Grantor: MEDRNA RICARDO MARTINEZ Grantee: GUEVARA JOSE MARTINEZ Grantee: HERNANDEZ ANA Grantee: HERNANDEZ HUGO WILSON Grantee: MEDRNA RICARDO MARTINEZ | Desc: ALDINE GARDENS SUBDIVISION Lot: 183",
+        "RP-2022-180958 | 04/05/2022 | W/D | Grantor: HERNANDEZ ANA Grantor: HERNANDEZ HUGO WILSON Grantee: GUEVARA JOSE MARTINEZ Grantee: MEDINA RECARDO MARTINEZ | Desc: ALDINE GARDENS SUBDIVISION Lot: 183 Related Docs",
+        "RP-2022-116961 | 03/04/2022 | AFFT | Grantor: HERNANDEZ HUGO Grantee: SEE INSTRUMENT | Desc: ALDINE GARDENS Sec: 2 Tract: 183 B-3",
+        "RP-2021-368419 | 06/30/2021 | D/T | Grantor: ARIZAGA SARA BERTHA HERNANDEZ Grantor: HERNANDEZ HUGO ALEJANDRO BECERRA Grantee: VANTAGE BANK TEXAS Trustee: ESPINOZA MARIN | Desc: CYPRESS LANDING EAST Sec: 12 Lot: 19 Block: 1",
+        "RP-2021-368417 | 06/30/2021 | P/A | Grantor: HERNANDEZ HUGO ALEJANDRO BECERRA Grantee: ARIZAGA SARA BERTHA HERNANDEZ | Desc: CYPRESS LANDING EAST Sec: 1 Block: 19 Unit: 12",
+        "RP-2021-161410 | 03/29/2021 | D/T | Grantor: HERNANDEZ HUGO HANS Grantor: XIANG HELEN Grantee: FLAGSTAR BANK Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: GIBSON MALCOLM D | Desc: CAMPBELL COURT Lot: 3 Block: 1",
+        "RP-2020-338681 | 07/29/2020 | D/T | Grantor: HERNANDEZ HUGO Grantor: RODRIGUEZ LUCIA Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: VICTORIAN FINANCE LLC Trustee: BURNS MICHAEL | Desc: SOUTHWEST ADDITION Lot: 66",
+        "RP-2020-232141 | 06/02/2020 | D/T | Grantor: GONZALEZ VALERIA Grantor: HERNANDEZ HUGO CESAR GONZALEZ Grantee: FAIRWAY INDEPENDENT MORTGAGE CXSRPORATICN Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: PORTERFIELD CYNTHIA | Desc: CLEARVIEW VILLAGE Sec: 5 Lot: 18 Block: 3",
+        "RP-2019-243419 | 06/10/2019 | NOTICE | Grantor: DE NO ERICKA JEANNE THOMAS Grantor: HERNANDEZ HUGO A Grantor: NAVARRO ODALIS Grantor: RUSH GREEN ASSETS LP Grantee: DE NO ERICKA JEANNE THOMAS Grantee: HERNANDEZ HUGO A Grantee: NAVARRO ODALIS Grantee: RUSH GREEN ASSETS LP | Desc: RECREATION FARMS ADDITION Lot: 1 Block: 16",
+        "RP-2019-243418 | 06/10/2019 | D/T | Grantor: HERNANDEZ HUGO A Grantor: NAVARRO ODALIS Grantee: RUSH GREEN ASSETS LIMITED PARTNERSHIP Trustee: COLLINS BRANDON L | Desc: RECREATION FARMS ADDITION Lot: 1 Block: 16",
+        "RP-2018-109569 | 03/15/2018 | AFFT | Grantor: HERNANDEZ HUGO Grantor: LOZANO BELEN Grantee: SEE INSTRUMENT | Desc: KENSWICK Sec: 1 Lot: 2 Block: 2",
+        "RP-2018-109568 | 03/15/2018 | AFFT | Grantor: HERNANDEZ HUGO Grantor: HERNANDEZ HUGO A Grantor: LOZANO BELEN Grantee: SEE INSTRUMENT | Desc: KENSWICK Sec: 1 Lot: 2 Block: 2",
+        "RP-2018-109567 | 03/15/2018 | D/T | Grantor: HERNANDEZ HUGO Grantor: HERNANDEZ HUGO A Grantor: LOZANO BELEN Grantee: FIRST COMMUNITY CREDIT UNION OF HOUSTON Trustee: BLACK MANN & GRAHAM LLP | Desc: KENSWICK Sec: 1 Lot: 2 Block: 2",
+        "RP-2017-565312 | 12/27/2017 | D/T | Grantor: HERNANDEZ HUGO Grantor: RIVERA IRENE Grantee: GEORGETOWN MORTGAGE LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: JONES BARBARA | Desc: SOUTH PARK Lot: 1 Block: 12",
+        "RP-2017-440375 | 10/06/2017 | NOTICE | Grantor: AGUIRRE PATRICIO L Grantor: ENRIQUEZ MA DEL CARMEN H Grantor: HERNANDEZ HUGO A Grantee: AGUIRRE PATRICIO L Grantee: ENRIQUEZ MA DEL CARMEN H Grantee: HERNANDEZ HUGO A | Desc: MISSION BEND Sec: 10 Lot: 21 Block: 20",
+        "RP-2017-440374 | 10/06/2017 | D/T | Grantor: HERNANDEZ CLAUDIA N Grantor: HERNANDEZ HUGO A Grantee: CALIBER HOME LOANS INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK THOMAS E JR | Desc: MISSION BEND Sec: 10 Lot: 21 Block: 20",
+        "RP-2017-275921 | 06/21/2017 | D/T | Grantor: HERNANDEZ HUGO GARCIA Grantor: MARTINEZ MA DE JESUS MORALES Grantee: CALIBER HOME LOANS INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BLACK THOMAS E JR | Desc: VILLAGE OF KINGS LAKE Sec: 1 Lot: 22 Block: 5 Related Docs",
+        "RP-2017-229424 | 05/25/2017 | NOTICE | Grantor: AYALA DORA Grantor: HERNANDEZ HUGO Grantor: STEWART EDWINA Grantor: STEWART TERRANCE Grantee: AYALA DORA Grantee: HERNANDEZ HUGO Grantee: STEWART EDWINA Grantee: STEWART TERRANCE | Desc: IMPERIAL RIDGE Sec: 1 Lot: 10 Block: 3 Related Docs",
+        "RP-2017-229423 | 05/25/2017 | D/T | Grantor: AYALA DORA A Grantor: HERNANDEZ HUGO Grantee: LOANDEPOT.COM LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: IMPERIAL RIDGE Sec: 1 Lot: 10 Block: 3",
+        "RP-2017-127179 | 03/27/2017 | AFFT | Grantor: HERNANDEZ HUGO WILSON Grantee: SEE INSTRUMENT | Desc: ALDINE GARDENS Sec: 2",
+        "RP-2016-245036 | 06/08/2016 | W/D | Grantor: HERNANDEZ ANA M Grantor: HERNANDEZ HUGO W Grantee: WELCOME GREGORY JOSEPH Grantee: WELCOME SHEILA MASON | Desc: BRAEWOOD GLEN Sec: 4 Lot: 11 Block: 8"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "NOTICE": 24,
+        "L/P": 3,
+        "REL": 10,
+        "W/D": 29,
+        "A/J": 2,
+        "DEED": 1,
+        "AFFT": 6,
+        "LIEN": 2,
+        "D/T": 24,
+        "CORREC": 1,
+        "P/A": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "57 instruments as grantee, 46 as grantor (index, name 'HERNANDEZ HUGO')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 366766.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 185950.36,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 70391.99,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 185950.36,
+        "impuestos_que_hereda": 6232.16,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 5578.51,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: COTA SUPERIOR: total adeudado de todos los anios (el condado no separa anios de la sentencia); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 201761.03,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 274932.66,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.818,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "improved_warning": {
+      "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "CONDICIONAL",
+    "rationale": "Techo teorico $274,933 >= cierre esperado $185,950. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 274932.66,
+    "all_in_cost_estimate": 201761.03,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "property_id": "harris-2027-01-acct-1124880000037",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "4322 REGENCY VILLA DR, HOUSTON, 77084",
+  "account_no": "1124880000037",
+  "cause_no": "202612089",
+  "intake": {
+    "scout_notes": {
+      "value": "Precinct 5; tipo EXE; sale# 22; sentencia 06/15/2026; anios_en_sentencia -; sin direccion publicada aun; sin apertura publicada aun; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "4322 REGENCY VILLA DR, HOUSTON, 77084",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "YARRINGTON JOHN (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "4322 REGENCY VILLA DR, HOUSTON, TX, 77084-3536",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "4992",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1146",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "1609",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1978",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "44928",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "181098",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "226026",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "208611",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 4992.0000xSF $44928",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 2159sf built 1978",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "04/24/2017 2017-RP-2017-179293 | 11/22/2023 2023-RP-2023-447208",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 37 BLK 2 BEAR CREEK VILLAGE SEC 11",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "11/22/2023",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2024,
+          "tax": 4132.35,
+          "penalties_interest": 1446.31,
+          "collection_penalty": 731.12,
+          "total": 6309.78
+        },
+        {
+          "year": 2025,
+          "tax": 3723.42,
+          "penalties_interest": 856.39,
+          "collection_penalty": 593.21,
+          "total": 5173.02
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 11482.8,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15",
+      "note": "el condado no lista los anios incluidos en la sentencia"
+    },
+    "post_judgment_taxes": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15",
+      "note": "sin anios de sentencia no se puede separar"
+    },
+    "current_year_estimate": {
+      "value": 3723.42,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "YARRINGTON JOHN 4322 REGENCY VILLA DR HOUSTON TX 77084 4322 REGENCY VILLA DR LT 37 BLK 2 BEAR CREEK VILLAGE SEC 11",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 226026.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=1124880000037",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.641918,
+        "lat": 29.837393
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1124880000037)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 5217,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1124880000037)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~56 x 98 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=1124880000037)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "EXE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202612089",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "06/15/2026",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2028-06-15: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202612089 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de YARRINGTON JOHN (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-326787 | 08/12/2026 | A/J | Grantor: HUNTER'S PARK COMMUNITY ASSOCIATION INC Grantee: YARRINGTON JOHN | Comment: SEE INSTRUMENT",
+        "RP-2025-305734 | 08/05/2025 | LIEN | Grantor: HUNTERS PARK COMMUNITY ASSOCIATION INC Grantee: YARRINGTON JOHN | Desc: BEAR CREEK VILLAGE Sec: 11 Lot: 37 Block: 2",
+        "RP-2023-447208 | 11/27/2023 | W/D | Grantor: ROCHA RAYMOND JOHN Grantee: YARRINGTON JOHN | Desc: BEAR CREEK VILLAGE - PATIO HOMES Sec: 11 Lot: 37 Block: 2",
+        "RP-2023-391134 | 10/11/2023 | REL | Grantor: FROST BANK Grantee: YARRINGTON JOHN P | Desc: ELRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs",
+        "RP-2023-386602 | 10/09/2023 | REL | Grantor: WELLS FARGO BANK N A Grantee: COWAN NANCY Grantee: YARRINGTON JOHN | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-370167 | 09/27/2023 | NOTICE | Grantor: COWAN NANCY Grantor: NGUYEN KONG Grantor: NGUYEN NANCY Grantor: YARRINGTON JOHN Grantor: YARRINGTON NANCY COWAN Grantee: COWAN NANCY Grantee: NGUYEN KONG Grantee: NGUYEN NANCY Grantee: YARRINGTON JOHN Grantee: YARRINGTON NANCY COWAN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4",
+        "RP-2023-370165 | 09/27/2023 | P/A | Grantor: YARRINGTON NANCY COWAN Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4",
+        "RP-2023-370164 | 09/27/2023 | PT REL | Grantor: AMERICAN EXPRESS NATIONAL BANK Grantor: REDMAN SHAWN R Grantee: YARRINGTON JOHN P | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs",
+        "RP-2023-370163 | 09/27/2023 | PT REL | Grantor: AMERICAN EXPRESS BANK FSB Grantor: AMERICAN EXPRESS NA Grantor: CLARK RICHARD Grantee: SMALL BUSINESS Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs",
+        "RP-2023-263068 | 07/14/2023 | A/J | Grantor: AMERICAN EXPRESS BANK FSB Grantor: AMERICAN EXPRESS NATIONAL BANK Grantee: YARRINGTON JOHN | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2022-313100 | 06/15/2022 | REL | Grantor: ELDRIDGE PARK HOMEOWNERS ASSOCIATION INC Grantor: TAYLOR TREY H Grantee: COWAN NANCY Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs",
+        "RP-2021-693435 | 12/03/2021 | LIEN | Grantor: ELDRIDGE PARK HOMEOWNERS ASSOCIATION INC Grantor: LAW OFFICE OF BRADY T WYATT III Grantor: PRINCIPAL MANAGEMENT GROUP OF HOUSTON Grantor: WYATT BRADY T III Grantee: COWAN NANCY Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4",
+        "RP-2021-531258 | 09/16/2021 | A/J | Grantor: AMERICAN EXPRESS NATIONAL BANK Grantee: YARRINGTON JOHN P | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-383315 | 08/20/2020 | L/P | Grantor: ELDRIDGE PARK HOMEOWNERS ASSOCIATION INC Grantee: COWEN NANCY Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs",
+        "RP-2019-349650 | 08/09/2019 | LIEN | Grantor: ELDRIDGE PARK HOMEOWNERS ASSOCIATION INC Grantor: LAW OFFICE OF BRADY T WYATT III Grantor: PRINCIPAL MANAGEMENT GROUP OF HOUSTON Grantor: WYATT BRADY T III Grantee: COWAN NANCY Grantee: YARRINGTON JOHN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4 Related Docs"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'YARRINGTON JOHN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-346530 | 08/25/2026 | P/A | Grantor: YARRINGTON JOHN Grantee: GAUDIELLO KARRIE | Comment: SEE INSTRUMENT",
+        "RP-2023-370167 | 09/27/2023 | NOTICE | Grantor: COWAN NANCY Grantor: NGUYEN KONG Grantor: NGUYEN NANCY Grantor: YARRINGTON JOHN Grantor: YARRINGTON NANCY COWAN Grantee: COWAN NANCY Grantee: NGUYEN KONG Grantee: NGUYEN NANCY Grantee: YARRINGTON JOHN Grantee: YARRINGTON NANCY COWAN | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4",
+        "RP-2023-370166 | 09/27/2023 | W/D | Grantor: COWAN NANCY Grantor: YARRINGTON JOHN Grantor: YARRINGTON NANCY COWAN Grantee: NGUYEN KONG Grantee: NGUYEN NANCY | Desc: ELDRIDGE PARK Sec: 1 Lot: 25 Block: 4"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'YARRINGTON JOHN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "A/J": 3,
+        "LIEN": 3,
+        "W/D": 2,
+        "REL": 3,
+        "NOTICE": 2,
+        "P/A": 2,
+        "PT REL": 2,
+        "L/P": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'YARRINGTON JOHN')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "15 instruments as grantee, 3 as grantor (index, name 'YARRINGTON JOHN')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'YARRINGTON JOHN')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 226026.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 114595.18,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 114595.18,
+        "impuestos_que_hereda": 11482.8,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 3437.86,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: COTA SUPERIOR: total adeudado de todos los anios (el condado no separa anios de la sentencia); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 133515.84,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 160522.33,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.693,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "improved_warning": {
+      "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "VIGILAR",
+    "rationale": "El condado aun no publica la apertura. Es casa (HCAD): valor de reventa y ocupacion sin verificar. Jurisdiccion: fuera de limites de ciudad en HCAD_Cities (probable condado no incorporado). Indice del Clerk (misma subdivision): lien (tipo exacto por leer). Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 160522.33,
+    "all_in_cost_estimate": 133515.84,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Visita al sitio: ocupacion y estado"
+    ]
+  }
+}

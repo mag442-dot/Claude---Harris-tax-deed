@@ -1,0 +1,565 @@
+{
+  "property_id": "harris-2027-01-acct-0332190190011",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "6734 ENGLAND ST HOUSTON 77021",
+  "account_no": "0332190190011",
+  "cause_no": "202435119",
+  "intake": {
+    "opening_bid": {
+      "value": 10918.7,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "scout_notes": {
+      "value": "Precinct 7; tipo SALE; sale# 9; sentencia 05/19/2025; anios_en_sentencia 2020 - 2024; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_site_address": {
+      "value": "6734 ENGLAND ST, HOUSTON, 77021",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner": {
+      "value": "DOMINGUEZ LUIS A (0.5000%); MOLINA GRISELDA (0.5000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "6732 ENGLAND ST, HOUSTON, TX, 77021-4916",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "C1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "5150",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1182",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1942",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "103000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "0",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "103000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "103000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Vacant Table Value 5150.0000xSF $103000",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "08/05/2008 2008-0497234 | 11/09/2018 2019-RP-2019-224279 | 12/02/2008 2009-0061190",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 11 BLK 19 FOSTER PLACE",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "11/09/2018",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2021,
+          "tax": 327.11,
+          "penalties_interest": 232.26,
+          "collection_penalty": 104.83,
+          "total": 664.2
+        },
+        {
+          "year": 2022,
+          "tax": 1587.56,
+          "penalties_interest": 936.66,
+          "collection_penalty": 474.14,
+          "total": 2998.36
+        },
+        {
+          "year": 2023,
+          "tax": 1700.57,
+          "penalties_interest": 799.27,
+          "collection_penalty": 466.77,
+          "total": 2966.61
+        },
+        {
+          "year": 2024,
+          "tax": 2155.13,
+          "penalties_interest": 754.29,
+          "collection_penalty": 539.56,
+          "total": 3448.98
+        },
+        {
+          "year": 2025,
+          "tax": 2188.99,
+          "penalties_interest": 503.48,
+          "collection_penalty": 379.13,
+          "total": 3071.6
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 13149.75,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 3071.6,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 2188.99,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 5260.59,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "DOMINGUEZ LUIS A MOLINA GRISELDA 6732 ENGLAND ST HOUSTON TX 77021 6734 ENGLAND ST LT 11 BLK 19 FOSTER PLACE",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0332190190011",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -95.357648,
+        "lat": 29.690923
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0332190190011)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 5134,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0332190190011)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~50 x 103 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0332190190011)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF HOUSTON",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "legal": {
+    "sale_type": {
+      "value": "SALE",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202435119",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "05/19/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-05-19: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202435119 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de DOMINGUEZ LUIS A (0.5000%); MOLINA GRISE en PACER",
+      "why": "requiere login/cuenta"
+    }
+  ],
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "RP-2026-489377 | 12/10/2026 | P/A | Grantor: DOMINGUEZ HAYDEE CECILIA Grantee: DOMINGUEZ DIANA ALEXANDRA Grantee: DOMINGUEZ LUIS JAVIER Grantee: ESTRADA JAVIER DOMINGUEZ | Desc: SPRINGBROOK Sec: 3 Lot: 61 Block: 1",
+        "RP-2026-489376 | 12/10/2026 | DEED | Grantor: DOMINGUEZ HAYDLEE Grantor: DOMINGUEZ JAVIER Grantee: DOMINGUEZ DIANA ALEXANDRA Grantee: DOMINGUEZ HAYDLEE Grantee: DOMINGUEZ JAVIER Grantee: DOMINGUEZ LUIS JAVIER | Desc: SPRINGBROOK Sec: 3 Lot: 61 Block: 1",
+        "RP-2026-370704 | 09/11/2026 | W/D | Grantor: DOMINGUEZ LUIS ANTONIO Grantor: DOMINGUEZ LUISA ELENA SALMERON DE Grantee: DOMINGUEZ LUIS ANTONIO Grantee: DOMINGUEZ LUISA ELENA SALMERON DE Grantee: THE DOMINGUEZ FAMILY TRUST | Desc: SABLERIDGE Sec: 2 Lot: 5 Block: 4",
+        "RP-2024-313502 | 08/27/2024 | NOTICE | Grantor: CAVALCANTE ROXANA Grantor: CAVALCANTE SCOTT E Grantor: DOMINGUEZ LUIS A Grantor: MARTINEZ OMAYRA Grantee: CAVALCANTE ROXANA Grantee: CAVALCANTE SCOTT E Grantee: DOMINGUEZ LUIS A Grantee: MARTINEZ OMAYRA | Desc: CYPRESSWOOD GLEN ESTATES Sec: 1 Lot: 17 Block: 4",
+        "RP-2024-313500 | 08/27/2024 | W/D | Grantor: CAVALCANTE ROXANA Grantor: CAVALCANTE SCOTT E Grantee: DOMINGUEZ LUIS A Grantee: MARTINEZ OMAYRA | Desc: CYPRESSWOOD GLEN ESTATES Sec: 1 Lot: 17 Block: 4",
+        "RP-2024-191270 | 05/28/2024 | REL | Grantor: WELLS FARGO BANK N A Grantee: DOMINGUEZ LUIS MANUEL RAMIREZ Grantee: SALAZAR PATRICIA ESTELA CHAPA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2023-340790 | 09/05/2023 | W/D | Grantor: LOS PINOS ESTATES GP LLC Grantor: LOS PINOS INVESTORS L P Grantee: DOMINGUEZ LUIS FERNANDEZ | Desc: LOS PINOS Sec: 1 Lot: 3 Block: 1 Related Docs",
+        "RP-2023-13899 | 01/13/2023 | REL | Grantor: IMPERIAL RIDGE HOMEOWNERS ASSOCIATION INC Grantor: MCLAIN MELISSA Grantee: DOMINGUEZ LUIS M RAMIREZ Grantee: RAMIREZ VANESSA | Desc: IMPERIAL TRACE Sec: 1 Lot: 62 Block: 4 Related Docs",
+        "RP-2022-506634 | 10/13/2022 | QCD | Grantor: DOMINGUEZ LUIS RAMON Grantee: DOMINGUEZ LUIS R Grantee: DOMINGUEZ YESENIA C Grantee: HERNANDEZ MARTHA A | Desc: REGENTS VILLAGE Lot: 6 Block: 2",
+        "RP-2022-505469 | 10/12/2022 | LIEN | Grantor: ARCHER NOW LLC Grantor: GOODWIN & COMPANY Grantor: HAYS CLINT Grantor: IMPERIAL RIDGE HOA Grantee: DOMINGUEZ LUIS Grantee: RAMIREZ VANESSA | Desc: IMPERIAL RIDGE Sec: 1 Lot: 62 Block: 4",
+        "RP-2022-361467 | 07/13/2022 | W/D | Grantor: DAVIDSON HOMES LLC Grantee: DOMINGUEZ LUIS ORLANDO COLON Grantee: NEGRON GRACE MARIE | Desc: ENCLAVE AT CYPRESS SPRINGS Lot: 7 Block: 1",
+        "RP-2021-664928 | 11/18/2021 | REL | Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantor: MOVEMENT MORTGAGE LLC Grantee: DOMINGUEZ LUIS ALBERTO Grantee: GONZALEZ YULIANA | Comment: SEE INSTRUMENT Related Docs",
+        "RP-2020-340187 | 07/29/2020 | NOTICE | Grantor: DOMINGUEZ LUIS M RAMIREZ Grantor: HENRY JAMES Grantor: HENRY LENDA Grantor: RAMIREZ VANESSA Grantee: DOMINGUEZ LUIS M RAMIREZ Grantee: HENRY JAMES Grantee: HENRY LENDA Grantee: RAMIREZ VANESSA | Desc: IMPERIAL RIDGE Sec: 1 Lot: 62 Block: 4",
+        "RP-2020-340185 | 07/29/2020 | W/D | Grantor: HENRY JAMES Grantor: HENRY LENDA Grantee: DOMINGUEZ LUIS M RAMIREZ Grantee: RAMIREZ VANESSA | Desc: IMPERIAL RIDGE Sec: 1 Lot: 62 Block: 4",
+        "RP-2020-147381 | 04/02/2020 | W/D | Grantor: KB HOME LONE STAR INC Grantee: DOMINGUEZ LUIS ALBERTO Grantee: GONZALEZ ALVAREZ YULIANA I | Desc: MILLS CROSSING Sec: 2 Lot: 18 Block: 3",
+        "RP-2019-340061 | 08/05/2019 | W/D | Grantor: NAVIDABRA INVESTMENTS LLC Grantee: DOMINGUEZ LUIS Grantee: MARTINEZ OMAYRA | Desc: SPENCER DAVIS Block: 1 Reserve: A",
+        "RP-2019-224279 | 05/29/2019 | W/D | Grantor: WEY OLUWATOYIN Grantee: DOMINGEZ LUIS ANTONIO Grantee: DOMINGUEZ LUIS Grantee: MOLINA GRISELDA | Desc: FOSTER PLACE Lot: 11 Block: 19",
+        "RP-2018-533227 | 11/28/2018 | AMEND | Grantor: CELAYA CONCEPCION CASTILLEJOS Grantee: DOMINGUEZ LUISA IRAZEMA RODRIGUEZ Grantee: MONTALVO JOSE ARTEMIO SANCHEZ | Desc: ARCADIAN GARDENS Sec: 4 Lot: 11",
+        "RP-2018-513535 | 11/13/2018 | W/D | Grantor: CELAYA CONCEPCION CASTILLEJOS Grantee: DOMINGUEZ LUISA IRAZEMA RODRIGUEZ Grantee: MONTALVO JOSE ARTEMIO SANCHEZ | Desc: ARCADIAN GARDENS Sec: 4 Lot: 11",
+        "RP-2018-488549 | 10/26/2018 | W/D | Grantor: HENRY MARCUS D Grantee: DOMINGUEZ LUISANA | Desc: CHOCOLATE BAYOU ESTATES Sec: 1 Lot: 9 Block: 2",
+        "RP-2016-359077 | 08/15/2016 | NOTICE | Grantor: DOMINGUEZ LUIS MANUEL RAMIREZ Grantor: GUIDRY MARVIN D Grantor: GUIDRY SHEILA Grantee: DOMINGUEZ LUIS MANUEL RAMIREZ Grantee: GUIDRY MARVIN D Grantee: GUIDRY SHEILA | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8",
+        "RP-2016-359075 | 08/15/2016 | W/D | Grantor: GUIDRY MARVIN Grantor: GUIDRY MARVIN D Grantor: GUIDRY SHEILA Grantee: DOMINGUEZ LUIS MANUEL RAMIREZ | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'DOMINGUEZ LUIS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_hits_grantor": {
+      "value": [
+        "RP-2026-370704 | 09/11/2026 | W/D | Grantor: DOMINGUEZ LUIS ANTONIO Grantor: DOMINGUEZ LUISA ELENA SALMERON DE Grantee: DOMINGUEZ LUIS ANTONIO Grantee: DOMINGUEZ LUISA ELENA SALMERON DE Grantee: THE DOMINGUEZ FAMILY TRUST | Desc: SABLERIDGE Sec: 2 Lot: 5 Block: 4",
+        "RP-2026-218985 | 06/03/2026 | FI STM | Grantor: DOMINGUEZ LUIS GONZALEZ Grantor: TRUJILLO OLIVIA GONZALEZ Grantee: NEWSPRING ACCEPTANCE CORPORATION | Desc: STONEFIELD TERRACE Sec: 2 Lot: 8 Block: 2",
+        "RP-2024-313502 | 08/27/2024 | NOTICE | Grantor: CAVALCANTE ROXANA Grantor: CAVALCANTE SCOTT E Grantor: DOMINGUEZ LUIS A Grantor: MARTINEZ OMAYRA Grantee: CAVALCANTE ROXANA Grantee: CAVALCANTE SCOTT E Grantee: DOMINGUEZ LUIS A Grantee: MARTINEZ OMAYRA | Desc: CYPRESSWOOD GLEN ESTATES Sec: 1 Lot: 17 Block: 4",
+        "RP-2024-313501 | 08/27/2024 | D/T | Grantor: DOMINGUEZ LUIS A Grantor: MARTINEZ OMAYRA Grantee: INTERLINC MORTGAGE SERVICES LLC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: POLUNSKY ALLAN B | Desc: CYPRESSWOOD GLEN ESTATES Sec: 1 Lot: 17 Block: 4",
+        "RP-2024-229941 | 06/25/2024 | AFFT | Grantor: DOMINGUEZ LUIS GONZALEZ Grantor: JARA GREGORIO TRUJILLO Grantee: TRUJILLO SANTIAGO EST | Desc: GREENWOOD MOBILE HOME PARK Lot: 15 Block: 3",
+        "RP-2024-225272 | 06/21/2024 | AFFT | Grantor: DOMINGUEZ LUIS GONZALEZ Grantor: JARA GREGORIO TRUJILLO Grantee: TRUJILLO ELENA EST | Desc: GREENWOOD MOBILE HOME PARK Lot: 15 Block: 3",
+        "RP-2024-179382 | 05/16/2024 | W/D | Grantor: DOMINGUEZ LUIS MANUEL RAMIREZ Grantor: SALAZAR PATRICIA ESTELA CHAPA Grantee: VALDES ROBERTO | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8",
+        "RP-2023-340792 | 09/05/2023 | PETN | Grantor: DOMINGUEZ LUIS FERNANDEZ Grantor: LOS PINOS ESTATES GP LLC Grantee: HARRIS COUNTY WATER CONTROL AND IMPROVEMENT DISTRICT NO 160 | Desc: LOS PINOS Sec: 1 Lot: 3 Block: 1",
+        "RP-2023-340791 | 09/05/2023 | D/T | Grantor: DOMINGUEZ LUIS FERNANDEZ Grantee: LOS PINOS INVESTORS L P Trustee: CAMPOS PRISCILIA | Desc: LOS PINOS Sec: 1 Lot: 3 Block: 1 Related Docs",
+        "RP-2022-506634 | 10/13/2022 | QCD | Grantor: DOMINGUEZ LUIS RAMON Grantee: DOMINGUEZ LUIS R Grantee: DOMINGUEZ YESENIA C Grantee: HERNANDEZ MARTHA A | Desc: REGENTS VILLAGE Lot: 6 Block: 2",
+        "RP-2022-361468 | 07/13/2022 | D/T | Grantor: DOMINGUEZ LUIS ORLANDO COLON Grantor: NEGRON GRACE MARIE Grantee: FLAGSTAR BANK FSB Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: VALBY SCOTT R | Desc: ENCLAVE AT CYPRESS SPRINGS Lot: 7 Block: 1",
+        "RP-2021-649734 | 11/10/2021 | AFFT | Grantor: DOMINGUEZ LUIS ALBERTO Grantor: GONZALEZ ALVAREZ YULIANA Grantee: SEE INSTRUMENT | Desc: MILLS CROSSING Sec: 2 Lot: 18 Block: 3",
+        "RP-2021-649733 | 11/10/2021 | D/T | Grantor: DOMINGUEZ LUIS ALBERTO Grantor: GONZALEZ ALVAREZ YULIANA Grantee: MID AMERICA MORTGAGE INC Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: BODE JEFFREY E | Desc: MILLS CROSSING Sec: 2 Lot: 18 Block: 3 Related Docs",
+        "RP-2021-261052 | 05/12/2021 | MTG | Grantor: DOMINGUEZ LUISANA Grantor: MENDEZ ALFONSO DOMINGUEZ Grantee: SECRETARY OF HOUSING AND URBAN DEVELOPMENT Trustee: SEE INSTRUMENT | Desc: CHOCOLATE BAYOU ESTATES Sec: 1 Lot: 9 Block: 2",
+        "RP-2020-340187 | 07/29/2020 | NOTICE | Grantor: DOMINGUEZ LUIS M RAMIREZ Grantor: HENRY JAMES Grantor: HENRY LENDA Grantor: RAMIREZ VANESSA Grantee: DOMINGUEZ LUIS M RAMIREZ Grantee: HENRY JAMES Grantee: HENRY LENDA Grantee: RAMIREZ VANESSA | Desc: IMPERIAL RIDGE Sec: 1 Lot: 62 Block: 4",
+        "RP-2020-340186 | 07/29/2020 | D/T | Grantor: DOMINGUEZ LUIS M RAMIREZ Grantor: RAMIREZ VANESSA Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: TOWN SQUARE MORTGAGE Grantee: TOWN SQUARE MORTGAGE AND INVESTMENTS INC Trustee: TROY D PHILLIPS PC | Desc: IMPERIAL RIDGE Sec: 1 Lot: 62 Block: 4",
+        "RP-2020-147382 | 04/02/2020 | D/T | Grantor: ALVAREZ YULIANA GONZALEZ Grantor: DOMINGUEZ LUIS ALBERTO Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: MOVEMENT MORTGAGE LLC Trustee: VALBY SCOTT R | Desc: MILLS CREEK CROSSING Sec: 2 Lot: 18 Block: 3 Related Docs",
+        "RP-2020-110812 | 03/11/2020 | T/L | Grantor: AGUILAR VERONICA Grantor: DOMINGUEZ LUIS Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "RP-2019-340626 | 08/05/2019 | T/L | Grantor: AGUILAR VERONICA Grantor: DOMINGUEZ LUIS A Grantee: INTERNAL REVENUE SERVICE | Comment: SEE INSTRUMENT",
+        "RP-2019-340062 | 08/05/2019 | D/T | Grantor: DOMINGUEZ LUIS Grantor: MARTINEZ OMAYRA Grantee: NAVIDABRA INVESTMENTS LLC Trustee: LANE BRENT A | Desc: SPENCER DAVIS Block: 1 Reserve: A",
+        "RP-2019-329322 | 07/30/2019 | FI STM | Grantor: DOMINGUEZ LUIS GONZALEZ Grantor: TRUJILLA GONZALEZ OLIVIA Grantee: PREFERRED CREDIT INC | Desc: STONEFIELD TERRACE Sec: 2 Lot: 8 Block: 2 Related Docs",
+        "RP-2019-232868 | 06/04/2019 | AFFT | Grantor: CONTRERAS BERFALIA Grantor: DOMINGUEZ LUISA ELENA SALMERON DE Grantee: REYES JOSE EST Grantee: REYES JOSE T EST Grantee: REYES JOSE TOBIAS EST | Desc: LAUREL OAKS Sec: 1 Lot: 20 Block: 1",
+        "RP-2018-564881 | 12/18/2018 | QCD | Grantor: DOMINGUEZ LUIS ALBERTO Grantor: DOMINGUEZ LUIS ALBERTO TORRES Grantee: MANCIA WILBER VILLATORO Grantee: MARQUINA TERESA D | Desc: LANEWOOD PLACE Lot: 2",
+        "RP-2018-488551 | 10/26/2018 | D/T | Grantor: DOMINGUEZ LUISANA Grantor: MENDEZ ALFONSO DOMINGUEZ Grantee: BANK OF NEW YORK MELLON TRUST COMPANY N A TRE Grantee: TEXAS DEPARTMENT OF HOUSING AND COMMUNITY AFFAIRS Trustee: IRVINE TIMOTHY K | Desc: CHOCOLATE BAYOU ESTATES Sec: 1 Lot: 9 Block: 2",
+        "RP-2018-488550 | 10/26/2018 | D/T | Grantor: DOMINGUEZ LUISANA Grantor: MENDEZ ALFONSO DOMINGUEZ Grantee: AMCAP MORTGAGE LTD Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Trustee: RAMIREZ RICHARD A | Desc: CHOCOLATE BAYOU ESTATES Sec: 1 Lot: 9 Block: 2",
+        "RP-2018-257116 | 06/11/2018 | MODIF | Grantor: DOMINGUEZ LUIS MANUEL RAMIREZ Grantor: SALAZAR PATRICIA ESTELA CHAPA Grantee: WELLS FARGO BANK N A | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8 Related Docs",
+        "RP-2016-359077 | 08/15/2016 | NOTICE | Grantor: DOMINGUEZ LUIS MANUEL RAMIREZ Grantor: GUIDRY MARVIN D Grantor: GUIDRY SHEILA Grantee: DOMINGUEZ LUIS MANUEL RAMIREZ Grantee: GUIDRY MARVIN D Grantee: GUIDRY SHEILA | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8",
+        "RP-2016-359076 | 08/15/2016 | D/T | Grantor: DOMINGUEZ LUIS MANUEL RAMIREZ Grantor: SALAZAR PATRICIA ESTELA CHAPA Grantee: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: REPUBLIC STATE MORTGAGE CO Trustee: WAGNON ROBERT H | Desc: FORESTWOOD Sec: 1 Lot: 12 Block: 8 Related Docs",
+        "RP-2016-290519 | 07/05/2016 | DEED | Grantor: CARR M R TRE Grantor: DOMINGUEZ LUIS A Grantor: MARTINEZ OMAYRA Grantee: DAVILLA THOMAS Grantee: DAVILLA UNCHALEE | Desc: 9 Lot: 14 Block: 2 Comment: INDIAN SHORES"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'DOMINGUEZ LUIS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "P/A": 1,
+        "DEED": 2,
+        "W/D": 13,
+        "NOTICE": 6,
+        "REL": 3,
+        "QCD": 3,
+        "LIEN": 1,
+        "AMEND": 1,
+        "FI STM": 2,
+        "D/T": 10,
+        "AFFT": 4,
+        "PETN": 1,
+        "MTG": 1,
+        "T/L": 2,
+        "MODIF": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'DOMINGUEZ LUIS')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "22 instruments as grantee, 29 as grantor (index, name 'DOMINGUEZ LUIS')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'DOMINGUEZ LUIS')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 103000.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 52221.0,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 11879.55,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 52221.0,
+        "impuestos_que_hereda": 5260.59,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 1566.63,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 63048.22,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 71009.14,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.634,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "CONDICIONAL",
+    "rationale": "Techo teorico $71,009 >= cierre esperado $52,221. Jurisdiccion: CITY OF HOUSTON. Legal bloqueado (demandados/citacion/bancarrota): nunca COMPRA FUERTE sin esa revision. Attorney review recommended.",
+    "bid_ceiling": 71009.14,
+    "all_in_cost_estimate": 63048.22,
+    "contradictions": [],
+    "conditions_to_buy": [
+      "Leer los gravamenes del Clerk con imagen (tipo, acreedor, si sobreviven la venta)",
+      "Confirmar demandados y citacion en hcdistrictclerk.com (login) y bancarrota en PACER",
+      "Pedir estado de cuenta actualizado de impuestos antes de pujar (crece con penalidades)",
+      "Confirmar apertura final el dia de la venta (el condado puede retirar o cambiar propiedades)",
+      "Verificar acceso legal/fisico, linderos y restricciones del lote"
+    ]
+  }
+}
