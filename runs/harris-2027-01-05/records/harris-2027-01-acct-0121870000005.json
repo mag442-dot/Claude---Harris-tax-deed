@@ -468,35 +468,141 @@
       "agent": "legal",
       "item": "Buscar bancarrota de THAYER GAYLORD A (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Pull the HCAD deed history/volume-page for Lot 5 Blk 14 East Houston and the Clerk image (pre-1960 or unindexed) to identify the vesting instrument",
+      "why": "index returned zero rows; HCAD roll lists no deed"
+    },
+    {
+      "agent": "title",
+      "item": "Confirm owner identity/status (Gaylord A Thayer; Des Moines IA address) and who was served",
+      "why": "hcdistrictclerk login / probate"
     }
   ],
   "title": {
     "rp_hits_grantee": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'THAYER GAYLORD')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Rows whose indexed legal matches the HCAD legal (pipe-separated: file | date | type | names | legal). Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution. Grantor and grantee sides are combined here."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'THAYER GAYLORD')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "See rp_hits_grantee: legal-description rows (both sides) are listed there; name-only hits are NOT repeated because identity/legal could not be confirmed (same-name risk)."
     },
     "rp_type_counts": {
       "value": {},
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'THAYER GAYLORD')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'THAYER GAYLORD')",
+      "value": "0 legal-matched instruments (deep search 2026-12-15); see title_summary",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'THAYER GAYLORD')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": null,
+        "note": "no instrument found"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No instrument indexed for EAST HOUSTON Lot 5 Block 14: legal search (Desc 'EAST HOUSTON' + Lot 5 + Block 14; also Block 14 partitioned 1960-1999 / 2000-2012 / 2013-2026 and Lot 5 partitioned in 4 date bands) shows Block 14 lots 1, 2, 4, 6, 12 and 16 only, never 5; EAST HOUSTON GARDENS (a different subdivision) excluded. Name search 'THAYER GAYLORD' (grantee/grantor; also +A, +ALLEN, 'THAYER G' 73/87 rows with no Gaylord, 'THAYER' capped at 200) returned 0 rows. HCAD lists no deed. The vesting instrument is likely pre-1960 (index images start 11/1/1960), filed under a different description, or unindexed."
+    },
+    "mortgages": {
+      "value": {
+        "open_deeds_of_trust": [],
+        "history": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Nothing indexed on the lot or the owner name; absence is weak evidence (see vesting_deed)."
+    },
+    "liens_federal": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search": "0 rows for THAYER GAYLORD"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No federal lien found; 'THAYER' alone is capped at 200 rows and was not attributed."
+    },
+    "liens_city_county": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search": "0 rows"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None found. Neighboring lots in Block 14 carry City of Houston deeds from tax sales (2006/2016 JONES KEN CONST) but none on lot 5."
+    },
+    "liens_hoa_lispendens": {
+      "value": {
+        "on_lot_legal": [],
+        "lis_pendens": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None indexed."
+    },
+    "child_support_liens": {
+      "value": {
+        "found": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None found (0 name rows)."
+    },
+    "restrictions": {
+      "value": {
+        "found": "none read"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "East Houston subdivision restrictions not located/read."
+    },
+    "tdhca_status": {
+      "value": {
+        "manufactured_home": "not checked; HCAD building sqft 0",
+        "real_property_election": "n/a"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "mhweb not queried."
+    },
+    "owner_deceased_heirs": {
+      "value": {
+        "deceased": "unknown",
+        "indicators": "HCAD mailing address is '612 LOCUST ST LBBY LOBBY, DES MOINES IA 50309' (an office-lobby/mail address, possibly a fiduciary/agent), no probate or heirship instrument indexed",
+        "record_title_matches_taxed_owner": "UNKNOWN: no vesting instrument indexed"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Out-of-state office address suggests an absentee/fiduciary owner; verify who was served in the tax suit."
+    },
+    "title_summary": {
+      "value": "Zero instruments found for EAST HOUSTON Lot 5 Block 14 and zero for 'Thayer Gaylord' in the Clerk index (deep legal search with spelling/date-band variants), so the vesting deed, any deed of trust or lien could not be established and record title vs taxed owner is UNKNOWN (likely pre-1960 or differently indexed). Absence of liens is therefore weak evidence only. Owner has an out-of-state office-lobby mailing address; death/heirs unknown.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
+      "retrieved_at": "2026-12-15",
+      "note": "Index-only; no document image read, so nothing here is verified. Attorney/title-company review recommended."
     }
   },
   "valuation": {

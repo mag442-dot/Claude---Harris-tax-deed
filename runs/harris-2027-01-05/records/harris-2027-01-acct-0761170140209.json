@@ -354,35 +354,184 @@
       "agent": "reviewer",
       "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
       "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
+    },
+    {
+      "agent": "title",
+      "item": "Open image of RP-2023-107825 (and any probate/heirship instrument for Beaulah Marie Washington) to confirm grantor authority and the chain gap",
+      "why": "images/paid or unavailable to agent; index only"
+    },
+    {
+      "agent": "title",
+      "item": "Confirm identity of 'Eric Carr' IRS liens (RP-2026-142924, RP-2019-196514, RP-2017-173359, 20100374368) vs the seller of this lot, and whether any attach",
+      "why": "needs document images (SSN-redacted; address/middle name)"
+    },
+    {
+      "agent": "title",
+      "item": "Search liens against the LLC by an index method that accepts '&' (clerk counter/paid search) or by TX SOS name variants",
+      "why": "web name search returned 0 rows for every E&F spelling"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "RP-2023-107825 | 03/28/2023 | W/D | Grantor: CARR ERIC; Grantor: WASHINGTON BEAULAH MARIE EST; Grantee: E&F CONSTRUCTION ENTERPRISES LLC | PARKHURST ESTATES Lot 209 Block 14 (4 pp)",
+        "M006603 | 01/11/1989 | REL | Grantor: AMERICAN SAV BANK; Grantee: OVERSTREET CECIL ETAL; OVERSTREET FRANK W ETAL | PARKHURST EST Sec 1 Lot 209 Block 14",
+        "C931880 | 06/17/1969 | W/D | Grantor: BOSLEY JERRY DALE ETAL; BOSLEY PAULETTE K ETAL; Grantee: MCMILLAN BERTHA | PARKHURST Sec 1 Lot 209 Block 14",
+        "C614954 | 11/28/1967 | W/D | Grantor: AVERY ROBERT L ETAL; Grantee: BOSLEY JERRY DALE ETAL | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "C352460 | 08/08/1966 | W/D | Grantor: OVERSTREET CECIL ETAL; Grantee: AVERY ROBERT L ETAL | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "B914949 | 07/02/1964 | ASSGN | Grantor: FIRST CONTL CORP; Grantee: AMERICAN IRVING SAV BANK | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "B903406 | 06/12/1964 | ASSGN | Grantor: UNITED MTG CO OF HO INC; Grantee: FIRST CONTL CORP | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "B800340 | 12/04/1963 | REL | Grantor: BENJAMIN FRANKLIN S&L A.; Grantee: BARCLAY DEWEY A ETAL | PARKHURST ESTS Lot 209 Block 14",
+        "B793628 | 11/18/1963 | W/D | Grantor: WHITE ISOBEL ETAL; WHITE JAMES L ETAL; Grantee: OVERSTREET FRANK W ETAL | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "B790761 | 11/12/1963 | D/T | Grantor: OVERSTREET CECIL ETAL; OVERSTREET FRANK W ETAL; Grantee: BRISTOW MARVIN S TR; UNITED MTG CO OF HO INC | PARKHURST ESTS Sec 1 Lot 209 Block 14",
+        "B763652 | 09/25/1963 | W/D | Grantor: DEVINE EDWARD E ETAL; Grantee: WHITE JAMES L | PARKHURST ESTS Lot 209 Block 14"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'E')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Rows whose indexed legal matches the HCAD legal (pipe-separated: file | date | type | names | legal). Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution. Grantor and grantee sides are combined here."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'E')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "See rp_hits_grantee: legal-description rows (both sides) are listed there; name-only hits are NOT repeated because identity/legal could not be confirmed (same-name risk)."
     },
     "rp_type_counts": {
-      "value": {},
+      "value": {
+        "ASSGN": 2,
+        "D/T": 1,
+        "REL": 2,
+        "W/D": 6
+      },
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'E')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'E')",
+      "value": "11 legal-matched instruments (deep search 2026-12-15); see title_summary",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'E')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "RP-2023-107825",
+        "date_recorded": "03/28/2023",
+        "type": "W/D (warranty deed)",
+        "pages": 4,
+        "grantors": [
+          "CARR ERIC",
+          "WASHINGTON BEAULAH MARIE EST"
+        ],
+        "grantee": "E&F CONSTRUCTION ENTERPRISES LLC",
+        "legal_as_indexed": "PARKHURST ESTATES Lot 209 Block 14",
+        "matches_taxed_owner": "yes by name (HCAD 'E & F CONSTRUCTION ENTERPRISES LLC'; HCAD deed ref 2023-RP-2023-107825)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Found by legal-description search (Desc PARKHURST + Lot 209 + Block 14). Image not read: capacity of the estate grantor (executor/heirs) and Carr's interest are unverified. Record chain has a gap: the last indexed instruments before 2023 are 1969 (C931880 W/D to MCMILLAN BERTHA) and 1989 (M006603 REL); no indexed instrument puts title in Carr or in Beaulah Marie Washington (probate/heirship or an un-indexed deed likely)."
+    },
+    "mortgages": {
+      "value": {
+        "open_deeds_of_trust": [],
+        "history": [
+          "B790761 D/T 11/12/1963 OVERSTREET -> BRISTOW MARVIN S TR / UNITED MTG CO; assigned B903406 (1964) and B914949 (1964) to AMERICAN IRVING SAV BANK; REL M006603 01/11/1989 AMERICAN SAV BANK -> OVERSTREET (index only)",
+          "B800340 REL 12/04/1963 Benjamin Franklin S&L -> Barclay Dewey (earlier owner)"
+        ],
+        "after_2023_deed": "no D/T indexed on lot 209 after RP-2023-107825"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No deed of trust indexed on the lot since 1963; the 1963 D/T appears released by M006603 (1989) but that release is seen only in the index (inferred, image not read)."
+    },
+    "liens_federal": {
+      "value": {
+        "on_lot_legal": [],
+        "same_name_hits_not_attributed": [
+          "RP-2026-142924 T/L 04/15/2026 IRS vs 'CARR ERIC'",
+          "RP-2019-196514 T/L 05/13/2019 IRS vs 'CARR ERIC S'",
+          "RP-2017-173359 T/L 04/24/2017 IRS vs 'CARR ERIC S'",
+          "20100374368 T/L 09/01/2010 IRS vs 'CARR ERIC S'"
+        ]
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Debtor is the SELLER (Eric Carr), not the taxed owner (E&F LLC); the liens carry no legal description and identity is NOT confirmed (no middle name/address). Eric Carr appears as co-grantor with E&F CONSTRUCTION ENTERPRISES on 2022 deeds (RP-2022-217825/6/7, Liberty Road Manor), so he is likely the LLC's principal, but that does not prove these liens belong to him. Because no indexed instrument shows Carr holding title before 2023, whether an NFTL filed before 03/28/2023 attached to this lot is unresolved. A federal lien is not extinguished by a county tax sale unless the IRS is properly notified/joined (26 USC 7425; 120-day redemption right). Ages: 2010 lien ~16 yrs and 2017/2019 liens 7-9 yrs (10-yr collection period may have lapsed for 2010 absent refiling; do not treat as expired). No IRS release seen."
+    },
+    "liens_city_county": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search_on_LLC": "NOT POSSIBLE: 8 grantor/grantee name variants of 'E&F / E & F CONSTRUCTION ENTERPRISES (LLC)' returned 0 rows although the index does contain the LLC (RP-2023-107825 and 2022 deeds), so the index name search does not match this entity string."
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No City of Houston/Harris County/state lien indexed on lot 209 (legal search), but LLC-name lien search could not be run. Lien instruments often carry no legal description."
+    },
+    "liens_hoa_lispendens": {
+      "value": {
+        "on_lot_legal": [],
+        "lis_pendens_on_lot": [],
+        "name_search_on_LLC": "not possible (see liens_city_county)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No HOA lien/L/P indexed against Parkhurst Estates Sec 1 Lot 209 Block 14."
+    },
+    "child_support_liens": {
+      "value": {
+        "found": []
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Child-support (OAG) liens attach to individuals; none indexed on lot; the owner is an LLC. Seller Carr not searched for OAG liens."
+    },
+    "restrictions": {
+      "value": {
+        "found": "none read",
+        "recorded_restrictions_indexed_on_lot": []
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Subdivision-wide restrictions for PARKHURST ESTATES Sec 1 were not located/read (they are indexed by subdivision without lot). Check deed restrictions before any duplex plan."
+    },
+    "tdhca_status": {
+      "value": {
+        "manufactured_home": "not checked; HCAD shows 0 building sqft (vacant) but year_improved 1950",
+        "real_property_election": "n/a"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "TDHCA mhweb not queried (no evidence of a manufactured home). Physical inspection should confirm no structure/home."
+    },
+    "owner_deceased_heirs": {
+      "value": {
+        "owner_type": "LLC",
+        "deceased": "n/a for the LLC",
+        "related": "grantor 'WASHINGTON BEAULAH MARIE EST' is a deceased estate (2023 deed); 2013 AFFT 20130195757 (heirship-type affidavit) names 'WASHINGTON BEAULAH MARIE EST ETAL' but carries no legal description and is NOT attributed to this lot",
+        "record_title_matches_taxed_owner": "yes by name (inferred)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Check Texas SOS/Comptroller status of the LLC (activity/registered agent) for service and redemption."
+    },
+    "title_summary": {
+      "value": "Vesting deed RP-2023-107825 (03/28/2023, W/D, Carr + Estate of Beaulah Marie Washington -> E&F Construction Enterprises LLC) matches the taxed owner. Lot 209 has no deed of trust, lien or lis pendens indexed after 1989. Gaps: LLC-name lien search is impossible with the index (0 rows for every spelling), the pre-2023 chain has a hole (1969/1989 -> 2023), and IRS tax liens exist against 'Eric Carr' (2010-2026) with unconfirmed identity and no lot link. Index-only; images not read.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
+      "retrieved_at": "2026-12-15",
+      "note": "Index-only; no document image read, so nothing here is verified. Attorney/title-company review recommended."
     }
   },
   "valuation": {

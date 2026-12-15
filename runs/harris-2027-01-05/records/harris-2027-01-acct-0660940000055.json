@@ -359,44 +359,208 @@
       "agent": "legal",
       "item": "Buscar bancarrota de BENCHMARK HOLDINGS LLC (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Read images of 20130612492, RP-2017-380193, RP-2019-437451, RP-2023-428441 to confirm that lots 55 & 57 South End Gardens are covered and who holds record title/lien today",
+      "why": "images; index legal does not match the HCAD legal"
+    },
+    {
+      "agent": "title",
+      "item": "Confirm releases RP-2026-163418/163419/182613 fully release the 2021 A/Js (not partial)",
+      "why": "index only"
+    },
+    {
+      "agent": "title",
+      "item": "Confirm Mahavir Irrevocable Trust was a defendant in the tax suit (cause_no in record)",
+      "why": "hcdistrictclerk login"
     }
   ],
   "title": {
     "rp_hits_grantee": {
       "value": [
-        "RP-2017-478499 | 10/31/2017 | REL | Grantor: BARR MONICA Grantor: CORPORATION SERVICE COMPANY Grantor: PROSPERITY BANK Grantee: BENCHMARK HOLDINGS LLC | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2017-478487 | 10/31/2017 | REL | Grantor: BARR MONICA Grantor: CORPORATION SERVICE COMPANY Grantor: PROSPERITY BANK Grantee: BENCHMARK HOLDINGS LLC | Comment: SEE INSTRUMENT Related Docs"
+        "20130612492 | 12/09/2013 | W/D | Grantor: STEELE-SCHROEDER GENERAL LLC ETAL; STEELE-SCHROEDER PARTNERS LTD ETAL; Grantee: BENCHMARK HOLDING LLC | ROBERTS C M Misc 1.589 Abstract 661 (4 pp; legal as indexed does not name South End Gardens)",
+        "20130612493 | 12/09/2013 | PT REL | Grantor: RIVERSOURCE LIFE INSURANCE COMPANY; Grantee: NORTHSIDE INDUSTRIAL PARK LP; SCHROEDER PARTNERSHIP LTD; STEELE SCHROEDER PARTNERS LTD | SOUTH END GARDENS (same-day, next file no.)",
+        "RP-2017-380193 | 08/23/2017 | D/T | Grantor: BENCHMARK HOLDING LLC; Grantee: MAHAVIR IRREVOCABLE TRUST; Trustee: MORBIA PRADIP JETHALAL | SOUTH END GARDENS (15 pp, no lot in index)",
+        "RP-2019-437451 | 10/02/2019 | DEED | Grantor: BENCHMARK HOLDING LLC; SPENCER NICKOLAS A; SPENCER NICKOLAS ANTHONY; Grantee: MAHAVIR IRREVOCABLE TRUST | ROBERTS C M Abstract 0661 1,589 (11 related pp)",
+        "RP-2023-428441 | 11/09/2023 | W/D | Grantor: CHHEDA PRADEEP VISHANJI TRE; MAHAVIR IRREVOCABLE TRUST; Grantee: BENCHMARK HOLDING LLC | no legal in index (4 pp)",
+        "D986802 | 09/28/1973 | ASSGN | Grantor: FILTER FAB INC; Grantee: FORT BEND FED S&LAR | SOUTH END GDNS Lot 55",
+        "E866743 | 08/23/1976 | FI STM | Grantor: BUMPERS ANNETTE ETAL; BUMPERS NORMAN R ETAL; Grantee: FORT BEND FED S&LAR | SOUTH END GDNS Lot 55 (5 pp)"
       ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BENCHMARK HOLDINGS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Rows whose indexed legal matches the HCAD legal (pipe-separated: file | date | type | names | legal). Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution. Grantor and grantee sides are combined here."
     },
     "rp_hits_grantor": {
-      "value": [
-        "RP-2026-163418 | 04/28/2026 | REL | Grantor: BENCHMARK HOLDINGS LLC Grantor: BUILDING MATERIAL TRADING INC Grantor: CAI YI JING Grantor: ENG DAVID Grantor: TANG DAVID Grantor: TRADE RESOURCES INC Grantee: SEE INSTRUMENT | Comment: SEE INSTRUMENT Related Docs",
-        "RP-2017-463269 | 10/23/2017 | W/D | Grantor: BENCHMARK HOLDINGS LLC Grantee: HU STEVE S Grantee: HU XIAOLEI | Desc: SCOTTCREST Lot: 3 Block: 11"
-      ],
+      "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BENCHMARK HOLDINGS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "See rp_hits_grantee: legal-description rows (both sides) are listed there; name-only hits are NOT repeated because identity/legal could not be confirmed (same-name risk)."
     },
     "rp_type_counts": {
       "value": {
-        "REL": 3,
-        "W/D": 1
+        "ASSGN": 1,
+        "D/T": 1,
+        "DEED": 1,
+        "FI STM": 1,
+        "PT REL": 1,
+        "W/D": 2
       },
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BENCHMARK HOLDINGS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "2 instruments as grantee, 2 as grantor (index, name 'BENCHMARK HOLDINGS')",
+      "value": "7 legal-matched instruments (deep search 2026-12-15); see title_summary",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BENCHMARK HOLDINGS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "20130612492 (HCAD cites 2013-0612492)",
+        "film_code": "ER052091177",
+        "date_recorded": "12/09/2013 (HCAD shows 12/04/2013)",
+        "type": "W/D",
+        "pages": 4,
+        "grantors": [
+          "STEELE-SCHROEDER GENERAL LLC ETAL",
+          "STEELE-SCHROEDER PARTNERS LTD ETAL"
+        ],
+        "grantee_as_written": "BENCHMARK HOLDING LLC (HCAD: BENCHMARK HOLDINGS LLC)",
+        "legal_as_indexed": "ROBERTS C M, 1.589 acres, Abstract 661 (index does NOT show South End Gardens or lots 55/57)",
+        "later_instruments": [
+          "RP-2017-380193 D/T to Mahavir Irrevocable Trust (SOUTH END GARDENS)",
+          "RP-2019-437451 DEED Benchmark Holding LLC + Nickolas A. Spencer -> Mahavir Irrevocable Trust (ROBERTS C M Abs 661, 1.589)",
+          "RP-2023-428441 W/D Mahavir Irrevocable Trust / Chheda (trustee) -> Benchmark Holding LLC (no legal indexed)"
+        ],
+        "matches_taxed_owner": "UNCERTAIN: name differs by one letter (HOLDING vs HOLDINGS) and title may have left and re-entered Benchmark (2019 -> 2023); needs images"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Lots 55 and 57 of SOUTH END GARDENS were searched by number under 'SOUTH END GARDENS', 'SOUTH END GDNS', 'SOUTH END': only Lot 55 has rows (1973/1976 Fort Bend Fed S&L), Lot 57 none; most South End Gardens instruments carry no lot. The same-day PT REL 20130612493 is indexed to SOUTH END GARDENS, which suggests (not proves) the 2013 deed covers these lots. 2019 trustee's/foreclosure-type deed to Mahavir and the 2023 deed back to Benchmark could change who holds record title. Index only; all images unread."
+    },
+    "mortgages": {
+      "value": {
+        "deed_of_trust": {
+          "instrument": "RP-2017-380193",
+          "filed": "08/23/2017",
+          "grantor": "BENCHMARK HOLDING LLC",
+          "beneficiary": "MAHAVIR IRREVOCABLE TRUST",
+          "trustee": "MORBIA PRADIP JETHALAL",
+          "legal_as_indexed": "SOUTH END GARDENS (no lot)",
+          "release_seen": false,
+          "status_note": "RP-2019-437451 (10/02/2019, deed from Benchmark with Nickolas A Spencer to Mahavir) probably resulted from foreclosure/deed-in-lieu of the secured tract; RP-2023-428441 (11/09/2023) conveys back to Benchmark. A release of the 2017 D/T is not indexed."
+        },
+        "other": "RP-2017-380194 D/T same date for ULLRICH SUBDIVISION Lots 13-14 Blk 3 (other parcel, not attributed)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "A recorded D/T on South End Gardens with no release in the index could survive the tax sale if the deed of trust holder was not made a party to the tax suit (tax liens are senior to it, but a lender not joined is not cut off). Check whether the Mahavir Irrevocable Trust was a defendant. Foreclosure/reconveyance facts need the images."
+    },
+    "liens_federal": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search": "'BENCHMARK HOLDING(S)' as grantor/grantee: no T/L (IRS) rows"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No federal tax lien found by entity name (both HOLDING and HOLDINGS LLC; uncapped, 6-20 rows). 'BENCHMARK' alone is capped at 200 (mostly Benchmark Mortgage) and unusable."
+    },
+    "liens_city_county": {
+      "value": {
+        "judgment_liens_on_entity": [
+          {
+            "instrument": "RP-2021-706816",
+            "filed": "12/10/2021",
+            "type": "A/J",
+            "creditor": "MAHAVIR IRREVOCABLE TRUST; MORBIA PRADIP J",
+            "debtors_as_written": [
+              "BENCHMARK HOLDING LLC",
+              "BUILDING MATERIAL TRADING INC",
+              "CAI YI JING",
+              "ENG DAVID",
+              "TRADE RESOURCES INC"
+            ],
+            "release": "RP-2026-163418 REL 04/28/2026 (debtors incl. Benchmark Holdings LLC / Tang David) and RP-2026-163419 REL 04/28/2026 Benchmark+Tang David -> Mahavir (index only; may be partial/limited to the Ullrich lots sold that day)"
+          },
+          {
+            "instrument": "RP-2021-25570",
+            "filed": "01/15/2021",
+            "type": "A/J",
+            "creditor": "PATRICK O'CONNOR & ASSOCIATES L.P.",
+            "debtor_as_written": "BENCHMARK HOLDING LLC",
+            "release": "RP-2026-182613 REL 05/11/2026 (index only)"
+          }
+        ],
+        "city_county_liens_on_lot": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Abstracts of judgment against the LLC attach to all its Harris County realty; both appear released in 2026 but only the index was read (inferred) and a release could be partial. 1991 State of Texas LIEN N439970 vs 'BENCHMARK HOLDINGS INC' is a different entity (Inc), released 1992 (N475803): not attributed. No City/county lien found on the lots."
+    },
+    "liens_hoa_lispendens": {
+      "value": {
+        "on_lot_legal": [],
+        "lis_pendens": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None indexed on South End Gardens Lots 55/57 or against the LLC."
+    },
+    "child_support_liens": {
+      "value": {
+        "found": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Not applicable to an LLC; none found."
+    },
+    "restrictions": {
+      "value": {
+        "found": "none read"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "South End Gardens restrictions not located/read."
+    },
+    "tdhca_status": {
+      "value": {
+        "manufactured_home": "not checked; HCAD building sqft 0",
+        "real_property_election": "n/a"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "mhweb not queried."
+    },
+    "owner_deceased_heirs": {
+      "value": {
+        "owner_type": "LLC",
+        "deceased": "n/a",
+        "record_title_matches_taxed_owner": "uncertain (see vesting_deed; HOLDING vs HOLDINGS; 2019 deed to Mahavir, 2023 deed back)"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Check LLC status at TX SOS (the 2013 grantee spelling 'Benchmark Holding LLC' should be tied to the HCAD 'Benchmark Holdings LLC')."
+    },
+    "title_summary": {
+      "value": "Taxed owner Benchmark Holdings LLC; HCAD deed ref = 20130612492 (12/09/2013) from Steele-Schroeder to 'Benchmark Holding LLC', but the index legal is C M Roberts 1.589 ac, not South End Gardens lots 55/57 (a same-day partial release is indexed to South End Gardens). Red flags: D/T RP-2017-380193 to Mahavir Irrevocable Trust on South End Gardens with no release indexed; a 2019 deed from Benchmark/Spencer to Mahavir (RP-2019-437451) and a 2023 deed back (RP-2023-428441), so record title may not be Benchmark. Two 2021 A/Js against the LLC appear released in 2026 (index only). Images required.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
+      "retrieved_at": "2026-12-15",
+      "note": "Index-only; no document image read, so nothing here is verified. Attorney/title-company review recommended."
     }
   },
   "valuation": {

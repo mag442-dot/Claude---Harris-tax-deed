@@ -354,35 +354,159 @@
       "agent": "reviewer",
       "item": "Leer el Clerk por descripcion legal y confirmar el dia de la venta que no este cancelada",
       "why": "modo barato: el indice por nombre subestima; las cancelaciones no aparecen en la web"
+    },
+    {
+      "agent": "title",
+      "item": "Check whether Jim Long (co-grantee on D209121) / heirs were named as defendants in the tax suit and read the deed image D209121",
+      "why": "needs hcdistrictclerk login and clerk image"
+    },
+    {
+      "agent": "title",
+      "item": "Confirm owner deceased status (probate search Harris County Probate Court)",
+      "why": "separate court index/login"
     }
   ],
   "title": {
     "rp_hits_grantee": {
-      "value": [],
+      "value": [
+        "D209121 | 11/03/1970 | W/D (vol 8200 pg 459) | Grantor: ROCHELLE BERTRAND W ETAL; ROCHELLE NAOMI ETAL; Grantee: LONG GLADYS SMITH ETAL; LONG JIM ETAL | TRINITY GDNS #3 Lot 1274 Block 1"
+      ],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LONG GLADYS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Rows whose indexed legal matches the HCAD legal (pipe-separated: file | date | type | names | legal). Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution. Grantor and grantee sides are combined here."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LONG GLADYS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "See rp_hits_grantee: legal-description rows (both sides) are listed there; name-only hits are NOT repeated because identity/legal could not be confirmed (same-name risk)."
     },
     "rp_type_counts": {
-      "value": {},
+      "value": {
+        "W/D": 1
+      },
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LONG GLADYS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'LONG GLADYS')",
+      "value": "1 legal-matched instruments (deep search 2026-12-15); see title_summary",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'LONG GLADYS')",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "Clerk RP index only (no images). Legal search = Subdivision/Lot/Block fields, which match as substrings; rows were filtered to the exact lot/block/section before attribution."
+    },
+    "vesting_deed": {
+      "value": {
+        "instrument": "D209121",
+        "film_code": "122230036",
+        "date_recorded": "11/03/1970",
+        "type": "W/D",
+        "volume_page": "8200/459",
+        "pages": 2,
+        "grantors": [
+          "ROCHELLE BERTRAND W ETAL",
+          "ROCHELLE NAOMI ETAL"
+        ],
+        "grantees": [
+          "LONG GLADYS SMITH ETAL",
+          "LONG JIM ETAL"
+        ],
+        "legal_as_indexed": "TRINITY GDNS #3 Lot 1274 Block 1",
+        "matches_taxed_owner": "partially: HCAD lists only LONG GLADYS SMITH (100%); record grantees also include LONG JIM ETAL"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Pre-2008 format instrument (letter+digits file no.). Found only under the abbreviation 'TRINITY GDNS' (searching 'TRINITY GARDENS' returned 0 rows). It is the ONLY instrument of any kind indexed on this lot; no later deed, so the 1970 deed is the vesting deed (index only; image not read)."
+    },
+    "mortgages": {
+      "value": {
+        "open_deeds_of_trust": [],
+        "history": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No deed of trust, release or assignment indexed on Trinity Gdns #3 Lot 1274 Block 1 (variants tried: TRINITY, TRINITY GDNS, TRINITY GARDENS; with/without block; section filter returns 0 because the index omits the section)."
+    },
+    "liens_federal": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search": "'LONG GLADYS SMITH' as grantor: 0 rows; as grantee: 1 row (the 1970 deed). 'LONG GLADYS' (8 grantee / 11 grantor rows) are other properties/other Gladys (Gladys Inez / Gladys I) and no IRS/DOJ rows appear."
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No federal lien found. Identity of other 'Long Gladys' rows not confirmed and none is a lien. 'SMITH GLADYS' search hit the 200-row cap and is not usable."
+    },
+    "liens_city_county": {
+      "value": {
+        "on_lot_legal": [],
+        "name_search": "none found"
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "No city/county/state lien indexed on the lot legal or against 'LONG GLADYS SMITH'. Searches under the co-grantee 'LONG JIM' return 81-110 rows of unrelated Long Jims/Jimmys: not attributed."
+    },
+    "liens_hoa_lispendens": {
+      "value": {
+        "on_lot_legal": [],
+        "lis_pendens": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None indexed."
+    },
+    "child_support_liens": {
+      "value": {
+        "found": []
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "None found by name (limited; a child-support lien against Jim Long could not be attributed)."
+    },
+    "restrictions": {
+      "value": {
+        "found": "none read"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Trinity Gardens Sec 3 restrictions not located/read."
+    },
+    "tdhca_status": {
+      "value": {
+        "manufactured_home": "not checked; HCAD building sqft 0",
+        "real_property_election": "n/a"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "mhweb not queried."
+    },
+    "owner_deceased_heirs": {
+      "value": {
+        "deceased": "unknown",
+        "indicators": "grantee since 1970 (56 yrs); no probate/heirship instrument indexed under the name or the lot; HCAD mailing address 7408 Wileyvale Rd Houston 77016",
+        "record_title_matches_taxed_owner": "partially (co-grantee LONG JIM ETAL of record is not on the HCAD roll; may be a spouse/co-owner or his heirs)"
+      },
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-15",
+      "note": "Cannot confirm death or heirs from the index. A co-owner of record who is not a named tax defendant is a service/title risk to raise with counsel."
+    },
+    "title_summary": {
+      "value": "Only record on the lot: 1970 W/D D209121 to Gladys Smith Long and Jim Long (co-grantee not on HCAD). No later deed, deed of trust, lien, lis pendens or release indexed (index-only). Risks: undisclosed co-owner of record (Jim Long) and probable aged/deceased owner with no heirship record; image not read.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (legal-description search by Subdivision/Lot/Block + name searches grantee/grantor; index only)",
+      "retrieved_at": "2026-12-15",
+      "note": "Index-only; no document image read, so nothing here is verified. Attorney/title-company review recommended."
     }
   },
   "valuation": {
