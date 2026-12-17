@@ -316,10 +316,16 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia 10/09/2025 (ventana TRCP 329 hasta 2027-10-09 si hubo publicacion; no verificado). Demandados, citacion y bancarrota bloqueados (District Clerk login / PACER). HOA (Inwood Forest CIA) tiene lis pendens de oct-2026 sobre el predio: prioridad para abogado. Busqueda publica del cause 202279296 sin resultados. Flag for attorney review.",
       "status": "inferred",
-      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-      "retrieved_at": "2026-12-15"
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting; County Clerk RP index",
+      "retrieved_at": "2026-12-17"
+    },
+    "hoa_or_other_litigation": {
+      "value": "Lis pendens (L/P) RP-2026-434738 del 10/28/2026: Inwood Forest Community Improvement Association vs HERNANDEZ HUGO BASURTO, Sec 20 Lot 2 Blk 1 (coincide con hcad_legal LT 2 BLK 1 INWOOD FOREST SEC 20). Indica demanda HOA activa contra el dueno; el lis pendens puede sobrevivir a la venta por impuestos o requerir que la HOA sea parte; causa y monto NO leidos (indice sin imagen). Tambien NOTICE RP-2026-42426 (02/04/2026) y RP-2026-84497 (03/05/2026) de la HOA. Flag for attorney review.",
+      "status": "inferred",
+      "source": "County Clerk RP index (seccion title del registro)",
+      "retrieved_at": "2026-12-17"
     }
   },
   "human_blockers": [
@@ -332,6 +338,26 @@
       "agent": "legal",
       "item": "Buscar bancarrota de HERNANDEZ HUGO BASURTO (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de L/P RP-2026-434738 y NOTICE RP-2026-42426 (HOA): monto, tipo de lien y si el HOA es demandado/parte en el juicio fiscal",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de D/T RP-2026-298659 (Champions Funding, 07/24/2026) para confirmar que la garantia es solo Lot 1 y no incluye Lot 2",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de RP-2024-98249 (W/D Ho Nancy -> Ho Andy, 03/2024) y buscar la escritura banco -> Nancy Ho (2007); confirmar cadena",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer A/J RP-2025-260541 (Midland Funding vs HERNANDEZ HUGO) para ver si identifica al dueno (SSN/DL ultimos digitos)",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
     }
   ],
   "title": {
@@ -398,7 +424,7 @@
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: name 'HERNANDEZ HUGO' too generic, rows belong to many different people; do NOT attribute. See rp_hits_legal and liens fields. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_hits_grantor": {
       "value": [
@@ -452,7 +478,7 @@
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: name 'HERNANDEZ HUGO' too generic, rows belong to many different people; do NOT attribute. See rp_hits_legal and liens fields. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_type_counts": {
       "value": {
@@ -473,11 +499,104 @@
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "57 instruments as grantee, 46 as grantor (index, name 'HERNANDEZ HUGO')",
+      "value": "Name 'HERNANDEZ HUGO BASURTO' as grantee/grantor (since 05/2023: 5 + 1) and variants 'HERNANDEZ HUGO B' (6 + 2), plus legal search Sec 20 Lt 2 Blk 1 with spelling variants INWOOD FOREST / INWOD FOREST / INWOOD FST (pre-2008 'FST'). The earlier automatic name search 'HERNANDEZ HUGO' mixed many different people (57 EE/46 OR) and must not be attributed.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HERNANDEZ HUGO')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Supersedes earlier automatic result. Index only."
+    },
+    "vesting_deed": {
+      "value": "W/D RP-2023-171994 recorded 05/11/2023 (4 pgs): Grantor HO ANDY -> Grantee HERNANDEZ HUGO BASURTO, desc INWOOD FOREST Sec 20 Lot 2 Block 1. Matches HCAD (owner_since 05/11/2023, deed 2023-RP-2023-171994) and the taxed owner HERNANDEZ HUGO BASURTO.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Chain: HOUSTON NW DEVMT -> ARMSTRONG DONALD R / PATSY RUTH (W/D G018935 03/27/1979) -> foreclosure DEED 20070144726 03/08/2007 (Luchin Oscar/Sylvia / Reder trustee -> Bank of New York Trust/JPMorgan trustee) -> HO NANCY (deed not found in the index under this legal; she signs a D/T in 2007) -> QCD RP-2022-411592 08/11/2022 HO NANCY -> HO ANDY -> W/D RP-2023-171994 HO ANDY -> HERNANDEZ. ANOMALY: W/D RP-2024-98249 03/20/2024 HO NANCY -> HO ANDY recorded AFTER Andy sold to Hernandez (probably a re-recorded/cure deed; read it). The deed from the bank to Nancy Ho is missing from the index search (possible gap). Index only."
+    },
+    "mortgages": {
+      "value": [
+        "D/T 20070388788 06/26/2007: HO NANCY -> WORLD SAVINGS BANK FSB (Trustee BRADLEY GARY), 13 pgs, Lt 2 Blk 1 Sec 20; NO release seen in the index (Wells Fargo successor); property was later conveyed by QCD (2022) and W/D (2023), which does not release a lien. Probably paid off at the 2023 sale, but unconfirmed.",
+        "Older D/Ts released/obsolete: S869929 (1998 Armstrong -> NationsBank), T934009 (1999 -> Bank of America), V902150 (2002 Luchin -> First Banc Mtg), P332045 (1993 Source One) etc., closed by the 2007 foreclosure DEED 20070144726.",
+        "NO deed of trust by HERNANDEZ HUGO BASURTO on Lot 2 Block 1 found. The 07/24/2026 D/T RP-2026-298659 (Hernandez Hugo Basurto -> CHAMPIONS FUNDING LLC/MERS, trustee FORTRA LAW, 29 pgs) describes INWOOD FOREST Sec 20 Lot **1** Block 1 (adjacent lot 7642 Antoine, the owner's mailing address) -> NOT this lot. A third lot (Lot 3 Blk 1) has D/T RP-2024-80335 (Hernandez Hugo B -> 336 PLAZA LLC). Owner is a multi-lot investor/builder."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Cross-collateral risk: confirm from the image of RP-2026-298659 that only Lot 1 (not Lot 2) is the collateral. If the Champions D/T also covered Lot 2 it would be a lender with an unreleased lien but the index lists Lot 1 only. Index only."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No IRS/State lien indexed under 'HERNANDEZ HUGO BASURTO' (5 rows grantee, 1 grantor since 05/2023; all-time 'HERNANDEZ HUGO B' 6 EE / 2 OR) or on the legal. NOT ATTRIBUTED (same-name, common name 'HERNANDEZ HUGO', capped): A/J RP-2025-260541 07/05/2025 MIDLAND FUNDING LLC vs HERNANDEZ HUGO (no middle name, no legal) - identity cannot be confirmed from the index; an abstract of judgment would attach to all non-exempt real property of the debtor in Harris County if it is this owner. Also unrelated LIEN rows for other Hugo Hernandez names. Index only."
+    },
+    "liens_city_county": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No City of Houston / Harris County lien or A/J indexed on Sec 20 Lt 2 Blk 1 other than the 2019 tax-lien transfers to PROPEL TAX (prior owner HO NANCY): CONT RP-2019-491987, ASSGN RP-2019-518462 (City of Houston, Harris County, HCDE, Flood Control, Hospital, Lone Star, Port, ), ASSGN RP-2019-552389 (Aldine ISD) 11-12/2019 - property-tax lien transfers on the prior owner (tax lender Propel Tax); no release or payoff seen in the index. Their relation to the 2020s delinquency (2021+?) is for the tax agent."
+    },
+    "liens_hoa_lispendens": {
+      "value": [
+        "L/P RP-2026-434738 10/28/2026: Grantor INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION -> Grantee HERNANDEZ HUGO BASURTO, desc 'INWOD FOREST' Sec 20 Lot 2 Block 1 (2 pgs). LIS PENDENS filed by the HOA AFTER the tax judgment -> pending HOA suit/foreclosure on THIS lot.",
+        "NOTICE RP-2026-42426 02/04/2026: Grantors ARCHAMBAULT CHRIS, INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION -> Hernandez Hugo Basurto, Sec 20 Lot 2 Block 1 (2 pgs) - presumably HOA notice of assessment lien (HOA attorney The Porter Law Firm appears on the Lot 1 notice RP-2026-84497 03/05/2026). A sibling NOTICE RP-2026-84497 describes Lot 1 (not this lot).",
+        "RESTR 20130030166 01/22/2013 (Inwood Forest Community Improvement Association restrictions/amendment, Sec 20 Lot 2 Block 1 listed)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "HOA is NOT proven to be a party to the tax suit (cause 202279296, judgment unread). An HOA assessment lien/lis pendens can survive a tax sale unless the HOA was joined; lis pendens is a notice, not a lien. Index shows no release. Amounts unknown. Index only."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "None attributable. Hugo Hernandez is a common name; identity not established for anything but the rows above. Index only."
+    },
+    "restrictions": {
+      "value": "Recorded restrictions: RESTR 20130030166 (01/22/2013) Inwood Forest Community Improvement Association (mandatory CIA; see HOA notices/lis pendens 2026). Content not read.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Deed restrictions and dues apply to the lot; duplex use may be limited (subdivision restricted to single-family?) - physical/valuation agents should read RESTR 20130030166."
+    },
+    "tdhca_status": {
+      "value": "Not applicable: HCAD class A1, 5,514 sf residential built 1978 on 14,664 sf lot; no manufactured-home indicator.",
+      "status": "inferred",
+      "source": "HCAD fields in intake",
+      "retrieved_at": "2026-12-17"
+    },
+    "owner_deceased_heirs": {
+      "value": "No indication of death: no probate case for HERNANDEZ HUGO BASURTO (Harris probate index party search: 0 results), no heirship instrument under that name. Owner is active (D/T 07/24/2026, HOA notices 2026). Record title matches taxed owner.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/CourtSearch.aspx?CaseType=Probate",
+      "retrieved_at": "2026-12-17",
+      "note": "Common name 'Hernandez Hugo' also has AFFT rows from other persons (not attributed). Index only."
+    },
+    "title_summary": {
+      "value": "Record owner HERNANDEZ HUGO BASURTO by W/D RP-2023-171994 (05/11/2023, from Ho Andy) matches taxed owner; legal match (Inwood Forest Sec 20 Lt 2 Blk 1). KEY: LIS PENDENS RP-2026-434738 (10/28/2026) by Inwood Forest Community Improvement Association + HOA NOTICE RP-2026-42426 (02/04/2026), no release - likely survives the tax sale if HOA not joined. 2007 World Savings D/T 20070388788 (Nancy Ho) has no release in the index; 2019 Propel Tax lien transfers on prior owner no payoff seen; 2024 W/D Ho Nancy -> Ho Andy (RP-2024-98249) recorded after Andy's 2023 sale and the bank->Nancy Ho deed is not in the index (possible chain gap -> title-insurability issue). The 2026 Champions Funding D/T (RP-2026-298659) covers Lot 1, not Lot 2. Midland Funding A/J 2025 vs 'Hernandez Hugo' not attributed. Index only; nothing verified.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Surviving candidates: HOA lien/lis pendens (unreleased), unreleased 2007 D/T if lienholder not joined; chain gap 2007-2022."
+    },
+    "rp_hits_legal": {
+      "value": [
+        "RP-2023-171994 | 05/11/2023 | W/D | HO ANDY -> HERNANDEZ HUGO BASURTO | Sec 20 Lt 2 Blk 1",
+        "RP-2026-434738 | 10/28/2026 | L/P | INWOOD FOREST COMMUNITY IMPROVEMENT ASSOCIATION -> HERNANDEZ HUGO BASURTO | INWOD FOREST Sec 20 Lt 2 Blk 1",
+        "RP-2026-42426 | 02/04/2026 | NOTICE | HOA/Archambault -> Hernandez | Lt 2 Blk 1",
+        "20070388788 | 06/26/2007 | D/T | HO NANCY -> WORLD SAVINGS BANK FSB | Lt 2 Blk 1",
+        "RP-2022-411592 | 08/11/2022 | QCD | HO NANCY -> HO ANDY",
+        "RP-2024-98249 | 03/20/2024 | W/D | HO NANCY -> HO ANDY",
+        "20070144726 | 03/08/2007 | DEED | Luchin/Reder trustee -> BONY/JPMorgan trustee",
+        "RP-2019-491987/518462/552389 | 2019 | CONT/ASSGN | HO NANCY -> PROPEL TAX"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Key instruments from legal-description search (INWOOD FOREST, INWOD FOREST, INWOOD FST variants; 1960-2026); index only"
     }
   },
   "valuation": {
@@ -571,23 +690,27 @@
   },
   "review": {
     "decision": "VIGILAR",
-    "rationale": "Casa de 1978 (5,514 sf) en Houston, fuera de la estrategia de lotes. Hechos decisivos: el Clerk muestra un L/P del 10/28/2026 de la asociacion de propietarios (Inwood Forest CIA) sobre Lot 2 Blk 1, la misma descripcion del predio, posterior a la sentencia y posible gravamen que no se extingue, ademas de deeds of trust y filas LIEN/A/J con nombre comun que no se pueden atribuir. La apertura $64,699 es 10x la deuda de impuestos $6,232. Legal bloqueado. Attorney review recommended.",
+    "rationale": "Casa de 1978 (5,514 sf en lote de 14,664 sf) en Houston, fuera de la estrategia de lotes: se juzgaria como reventa/rehab. Hechos decisivos: la Inwood Forest CIA tiene un lis pendens (RP-2026-434738, 10/28/2026) y NOTICE (RP-2026-42426) sobre la misma descripcion legal, sin liberar y posteriores a la sentencia, que el modelo trata como cero; ademas hay un hueco en la cadena (falta la escritura banco a Nancy Ho 2007, W/D 2024 grabada despues de la venta de 2023) y un D/T de 2007 de World Savings sin release. La apertura de $64,699 es 10x la deuda de $6,232 y los anios de la sentencia son desconocidos. Legal bloqueado, COMPRA FUERTE no permitido; techo $274,933 optimista, con -20% a -30% queda ~$189-218k sin rehab. Attorney review recommended.",
     "bid_ceiling": 274932.66,
     "all_in_cost_estimate": 201761.03,
     "contradictions": [
-      "Cola de impuestos solo 2025 ($6,232) vs sentencia 10/09/2025 con anios desconocidos; apertura $64,699 sin explicar.",
-      "Modelo asume liens = 0 pero hay L/P de HOA RP-2026-434738 (desc coincide) y NOTICE RP-2026-42426/84497 de la asociacion que podrian sobrevivir.",
-      "D/T RP-2026-298659 (07/24/2026, CHAMPIONS FUNDING) esta sobre Lot 1 Blk 1, no Lot 2: posible error de indice o lote contiguo; no atribuible sin leer imagen.",
-      "LIEN (Procurador General RP-2020-315736, RP-2017-120042) y A/J (Midland RP-2025-260541) son de HUGO distintos (SANCHEZ, DAVID, sin segundo nombre): probablemente ajenos, no confirmado.",
-      "Area: hoja 3,870 sf vs edificio 5,514 sf; lote HCAD 14,664 vs GIS 14,193."
+      "valuation.liens_que_sobreviven = NO CUANTIFICADO pero title muestra L/P y NOTICE de HOA con descripcion coincidente, sin release; un lis pendens de la HOA es aviso de demanda activa; no se sabe si la HOA fue parte del juicio. Material y sin precio.",
+      "Cola de impuestos: solo 2025 ($6,232) esta pendiente, pero la sentencia es del 10/09/2025 (el 2025 se cobra desde 2026): los anios de la sentencia son desconocidos y no cuadran con la deuda actual; tax_tail = unknown, el modelo usa cota superior.",
+      "Apertura $64,699 es ~10x la deuda de impuestos: sin desglose.",
+      "Cause 202279296 (numeracion 2022) fue presentado antes de que Hernandez comprara (05/11/2023): el demandado original probablemente era Ho; confirmar si se sustituyo al dueno actual o se le cito.",
+      "Hueco/anomalia de cadena: falta escritura banco -> Nancy Ho (2007); W/D RP-2024-98249 (Ho Nancy -> Ho Andy) grabada despues de que Andy vendio en 2023; D/T 20070388788 (World Savings) sin release; transferencias a Propel 2019 sin payoff visible.",
+      "Area: hoja HCAD 3,870 sf vs edificio 5,514 sf; lote HCAD 14,664 vs GIS 14,193 sf.",
+      "El D/T Champions Funding RP-2026-298659 es de Lot 1 (lote vecino 7642), no de este lote; A/J Midland y LIENs de otros 'Hugo Hernandez' no atribuibles (nombre comun): banderas, no hechos.",
+      "expected_close_from_ratio $185,950 vs apertura x1.088 = $70,392: el ratio de lotes sobreestima casas; techo teorico sin rehab ni descuento por estado/ocupacion."
     ],
     "conditions_to_buy": [
-      "Leer RP-2026-434738 (L/P HOA) y RP-2026-42426: saldo de cuotas y si hay ejecucion de HOA pendiente",
-      "Explicar apertura $64,699 vs deuda $6,232",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
+      "Leer L/P RP-2026-434738 y NOTICE RP-2026-42426: monto de cuotas, si hay demanda/ejecucion de HOA y si la HOA es parte del juicio fiscal; payoff de HOA",
+      "Leer cause 202279296 (District Clerk, login): demandados, citacion, anios de sentencia y lienholders unidos; PACER para Hernandez Hugo Basurto",
+      "Pedir desglose de la apertura $64,699 vs deuda $6,232",
+      "Leer RP-2024-98249 y localizar la escritura banco -> Nancy Ho; confirmar release de D/T 20070388788 (World Savings/Wells Fargo)",
+      "Leer RP-2026-298659 para confirmar que solo cubre Lot 1; leer RESTR 20130030166",
+      "Visita al sitio: ocupacion y estado; cotizacion de rehab, comps; descuento 20-30% sobre HCAD; attorney review recommended",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

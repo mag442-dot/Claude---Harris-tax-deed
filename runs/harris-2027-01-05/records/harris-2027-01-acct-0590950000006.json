@@ -357,10 +357,17 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
       "status": "inferred",
       "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
       "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
     }
   },
   "human_blockers": [
@@ -373,6 +380,16 @@
       "agent": "legal",
       "item": "Buscar bancarrota de MANZO ORALIA (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de 20110111754 (release 2011) y de U213864 (D/T 2000) para confirmar que el release corresponde a ese D/T (indice muestra 'MANZO ORALLA')",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Confirmar con imagen que W/D U213863/U231653 es la escritura vigente a favor de MANZO ORALIA",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
     }
   ],
   "title": {
@@ -381,14 +398,14 @@
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MANZO ORALIA')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MANZO ORALIA')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_type_counts": {
       "value": {},
@@ -397,11 +414,96 @@
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'MANZO ORALIA')",
+      "value": "Search by name (MANZO ORALIA / ORALLA / O) as grantee and grantor and by legal (EAST BAYTOWN / EAST BYTWN Lt 6 Blk 5, 1960-2026): 4 instruments on the lot after 1997; no liens.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'MANZO ORALIA')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Supersedes the earlier automatic name search (see rp_hits_grantee/grantor; those used a truncated name). Index only, no images."
+    },
+    "vesting_deed": {
+      "value": "W/D 02/07/2000 file U213863 (film code U213863; index desc 'EAST BYTWN Lt 6 Blk 5') Grantor: MILLER A B ETAL / MILLER ANITA M ETAL -> Grantee: MANZO ORALIA. Second W/D U231653 02/17/2000 (desc 'EAST BAYTOWN Lt 6 Blk 5', 4 pgs) same parties, probably a re-recording/correction (not read). HCAD owner_since 02/04/2000 (differs from recording dates; HCAD does not list deed number). Record owner matches taxed owner MANZO ORALIA by name and legal description.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Pre-2008 instruments use letter-prefix numbers (e.g. U213863), not RP-. Index only; whether the 2000 deed is a general warranty with vendor's lien not read. Legal match: Lt 6 Blk 5 East Baytown. Index only (no images; image viewer needs login/payment); nothing here is verified."
+    },
+    "mortgages": {
+      "value": [
+        "D/T U213864 02/07/2000: Grantor MANZO ORALIA -> Grantee MILLER A B ETAL / MILLER ANITA M ETAL, Trustee SANDHOP JOHN R (7 pgs; seller-financed deed of trust recorded same day as the deed).",
+        "REL 20110111754 03/18/2011: Grantor MILLER A B ETAL / MILLER ANITA M ETAL -> Grantee 'MANZO ORALLA' (misspelled), Desc EAST BAYTOWN Lt 6 Blk 5 (3 pgs). Probably the release of U213864 (inferred from parties + legal; instrument not read; release 11 years after, still unconfirmed)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No other deed of trust by Manzo Oralia found as grantor (name search 'MANZO ORALIA' as grantor returned only U213864; 'MANZO ORALLA' as grantor: 0). Earlier chain liens (1982 H527360 Stout->Cope D/T released by K085136 in 1985; 1994 R091825 Blalock->Miller D/T, resolved by 1997 foreclosure DEED S731058) are old and index-consistent. Latest mortgage-type activity on the legal: 2011 release. No deed of trust after 2000 on Lt 6 Blk 5. Index only (no images; image viewer needs login/payment); nothing here is verified."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No IRS/DOJ/State of Texas lien indexed under 'MANZO ORALIA', 'MANZO ORALLA', or 'MANZO O' (3 hits total, all the deed/D-T/release above) nor on the legal description. Common-name cap not hit (<10 results). Name could be indexed with other spellings (e.g. 'MANZO ORALIA G'); not found. Not 'verified': index only."
+    },
+    "liens_city_county": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No City of Baytown / Harris County / state lien or A/J indexed on Lt 6 Blk 5 East Baytown or under owner name (searches by Desc EAST BAYTOWN / EAST BYTWN, 1960-2026, and by name). Tax liens are covered by the tax suit itself (tax agent). Index only."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No HOA lien, lis pendens, mechanic's lien or abstract of judgment found on the legal or under the owner name. East Baytown is an old subdivision; no HOA indexed. Index only."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Child-support liens (Attorney General) would be indexed as LIEN; none under owner name. Index only, not verified."
+    },
+    "restrictions": {
+      "value": "No restrictions/deed-restriction instrument (RESTR) found for East Baytown Lt 6 Blk 5 in the legal-description search; subdivision plat/restrictions not searched (maps index not queried). City of Baytown zoning applies.",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Legal-description search returned no RESTR instrument; plat/map index (MC.aspx) not searched."
+    },
+    "tdhca_status": {
+      "value": "Not applicable: HCAD class B2 (residential improved, not a manufactured home); no mobile-home indicator in HCAD buildings.",
+      "status": "inferred",
+      "source": "HCAD fields in intake (hcad_state_class B2)",
+      "retrieved_at": "2026-12-17",
+      "note": "TDHCA mhweb not queried; not needed unless a manufactured home is found on site (physical agent)."
+    },
+    "owner_deceased_heirs": {
+      "value": "No probate case found for MANZO ORALIA (Harris County Clerk probate index, party search, 0 results) and no AFFT/heirship instrument under her name. Not proven alive. Record title (Oralia Manzo, 2000) matches the taxed owner HCAD 'MANZO ORALIA'.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Probate index covers Harris probate courts only. AFFT index rows carry no content; heirship affidavit may exist without being searchable by name. Mailing address PO Box 3764 Baytown."
+    },
+    "title_summary": {
+      "value": "Chain (index, pre-2008 film codes): Stout (1982/84) -> Miller (W/D J836900 12/28/1984) -> Blalock (W/D R091824 10/07/1994, with D/T R091825 back to Miller) -> Miller by foreclosure DEED S731058 11/14/1997 -> MANZO ORALIA (W/D U213863 02/07/2000 + re-record U231653 02/17/2000). Only open item in the index: the 2000 vendor-type D/T U213864 (Manzo -> Miller) whose apparent release is 20110111754 (inferred, 'ORALLA' misspelling). No liens, A/J, lis pendens, HOA or federal liens on the legal or owner name; no probate. Cleanest of the four. Nothing verified: index only.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Surviving items: none identified in the index. Caveats: (1) read U213864 and 20110111754 to confirm the release; (2) tax suit defendants/service belong to legal agent; (3) 2000 duplicate deed U231653 not read."
+    },
+    "rp_hits_legal": {
+      "value": [
+        "U213863 | 02/07/2000 | W/D | Miller -> MANZO ORALIA | EAST BYTWN Lt 6 Blk 5",
+        "U231653 | 02/17/2000 | W/D | Miller -> MANZO ORALIA | EAST BAYTOWN Lt 6 Blk 5",
+        "U213864 | 02/07/2000 | D/T | MANZO ORALIA -> Miller; Trustee SANDHOP JOHN R",
+        "20110111754 | 03/18/2011 | REL | Miller -> MANZO ORALLA | EAST BAYTOWN Lt 6 Blk 5"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Key instruments from legal-description search (full lists in the Clerk RP index); index only"
     }
   },
   "valuation": {
@@ -495,21 +597,24 @@
   },
   "review": {
     "decision": "CONDICIONAL",
-    "rationale": "Casa de 1930 en Baytown, fuera de la estrategia de lotes (se juzga como reventa/rehab). Hechos decisivos: apertura $29,789 es 25% del valor HCAD $121,036 y siete veces la deuda de impuestos ($4,268), y no hay homestead en el roll ni filas del Clerk por nombre (indice por nombre, insuficiente). Legal esta bloqueado, asi que COMPRA FUERTE no esta permitido; con descuento de 20-30% al valor HCAD el techo teorico $89,326 sigue holgado, pero es optimista sin inspeccion. Attorney review recommended.",
+    "rationale": "Casa de 1930 en Baytown, fuera de la estrategia de lotes de Miguel: se juzga como reventa/rehab. Hechos decisivos: es la propiedad con el titulo mas limpio de las cuatro (sin liens, A/J, lis pendens, HOA ni federales en el indice por descripcion legal y nombre; sin homestead; unica fila abierta es un D/T de 2000 con liberacion probable de 2011) y la cola de impuestos es chica ($822 estimado). Pero legal sigue bloqueado (demandados, citacion y bancarrota sin leer), no se probo que la duena siga viva y el techo de $89,326 es optimista: con descuento de 20-30% por estado y ocupacion queda en ~$61-71k, antes de rehab. La apertura de $29,789 no es tope de puja. Attorney review recommended.",
     "bid_ceiling": 89326.5,
     "all_in_cost_estimate": 68028.71,
     "contradictions": [
-      "Area construida: hoja HCAD 1,104 sf vs detalle de edificios 1,756 sf; reventa depende de cual es.",
-      "Apertura $29,789 es ~7x el total de impuestos $4,268: falta explicar que incluye (costas, honorarios de abogado).",
-      "expected_close_from_ratio $61,365 (0.507 de lotes) vs apertura x1.088 = $32,411: el ratio de lotes sobreestima el cierre en casas; techo $89,326 es teorico.",
-      "Costos asumen liens = 0 (liens_que_sobreviven NO CUANTIFICADO) con titulo solo por nombre (0 filas, inferred)."
+      "Area construida: hoja HCAD 1,104 sf vs detalle de edificios 1,756 sf; la reventa depende de cual es.",
+      "Apertura $29,789 es ~7x la deuda de impuestos $4,268: no se explica que incluye (costas, honorarios).",
+      "expected_close_from_ratio $61,365 (0.507 de lotes) vs apertura x1.088 = $32,411: el ratio de lotes sobreestima el cierre en casas; el techo $89,326 es teorico y no incluye rehab ni descuento por estado/ocupacion (con -20% a -30% al valor, techo ~$61-71k).",
+      "valuation.liens_que_sobreviven = 'NO CUANTIFICADO' mientras title no muestra liens: el cero es solo por indice; la liberacion 2011 (20110111754, 'MANZO ORALLA') del D/T U213864 es inferida, no leida.",
+      "Duena fallecida/herederos: title no prueba que MANZO ORALIA este viva (0 probate, 0 AFFT); dueña desde 2000 con PO Box: ocupacion y vigencia sin confirmar.",
+      "Litigio: title.rp_hits_* quedaron 'SUPERSEDED' con listas vacias; la evidencia valida esta en rp_hits_legal y title_summary (consistente, sin cambio de decision)."
     ],
     "conditions_to_buy": [
-      "Explicar por que la apertura ($29,789) es muy superior a la deuda ($4,268): pedir desglose al Constable/abogado del condado",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
+      "Obtener demandados y metodo de citacion del cause 202367629 (District Clerk, login) y buscar bancarrota de MANZO ORALIA en PACER",
+      "Leer imagenes de U213864 (D/T 2000) y 20110111754 (release 2011) para confirmar la liberacion; confirmar W/D U213863/U231653 como escritura vigente",
+      "Pedir al Constable/abogado del condado el desglose de la apertura $29,789 vs deuda de impuestos $4,268",
+      "Visita al sitio: ocupacion, estado y area real (1,104 vs 1,756 sf); cotizacion de rehab y comps de reventa en Baytown; descuento 20-30% sobre HCAD",
+      "Estado de cuenta de impuestos actualizado antes de pujar (2026 vence 31-ene); attorney review recommended",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

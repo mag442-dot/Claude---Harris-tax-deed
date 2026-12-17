@@ -333,10 +333,17 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
       "status": "inferred",
       "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
       "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
     }
   },
   "human_blockers": [
@@ -349,6 +356,16 @@
       "agent": "legal",
       "item": "Buscar bancarrota de IDLEBIRD ELNORA S ESTATE OF (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagenes en el Clerk: E114714 (escritura), E109921 (D/T 1974), RP-2017-2103/2104 (affidavits heirship) y RP-2024-122558 (CONT Panacea Fund I LLC) para saldo/estado",
+      "why": "imagenes de RP requieren cuenta/pago en el Clerk"
+    },
+    {
+      "agent": "title",
+      "item": "Confirmar con la sentencia (cause 202502056) si Panacea Fund I LLC / Sombrero fueron demandados y si hay probate de Elnora S Idlebird y Eldridge W Idlebird",
+      "why": "hcdistrictclerk.com / probate requiere login"
     }
   ],
   "title": {
@@ -383,6 +400,93 @@
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'IDLEBIRD ELNORA')",
       "retrieved_at": "2026-12-15",
       "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "vesting_deed": {
+      "value": "Ultima escritura de transferencia en el indice: E114714, 03/27/1974, W/D, Thompson Mary Louise et al -> Idlebird Eldridge W et al y Idlebird Elnora S et al (SHEPHERD PK TER Sec 2 Lot 284 Blk 11). HCAD cita '1988-E114714' pero el indice fecha E114714 en 1974 (discrepancia de fecha en HCAD). No hay escritura posterior a nombre de otra persona; Elnora S Idlebird aparece como titular (con Eldridge W, cotitular presunto). Cadena previa: C682545 (03/28/1968, Roanoke Bldg Co -> Zuehlke Bill R) -> C686225 (04/04/1968 -> Thompson Mary Louise/Xavier J Jr) -> E114714.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen. Instrumentos pre-2008 en formato letra+numero. Eldridge W Idlebird (cotitular) no se confirma fallecido; su parte tambien podria estar en sucesion."
+    },
+    "mortgages": {
+      "value": [
+        "E109921 | 03/21/1974 | D/T | Idlebird Eldridge W et al + Idlebird Elnora S et al -> North Amer Mtg Co, trustee Hunt James R | SHEPHERD PK TER Sec 2 Lot 284 Blk 11 | liberacion NO vista en el indice por descripcion legal. Existe V734390 (04/17/2002, REL, varios bancos -> Idlebird Eldridge W et al / Elnora S) SIN descripcion y sin nombre de North American Mtg: no se puede atribuir. Deuda de 1974: probablemente prescrita/pagada pero no hay liberacion confirmada.",
+        "C684995 / D228226 (1968-1970, D/T Thompson -> Reagan State Bank, liberada por D228226 12/09/1970): cadena anterior, cerrada (inferido)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen. Ningun D/T posterior a 1974 sobre el lote."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin IRS/DOJ/estado sobre el lote en busqueda por descripcion legal ni por nombre Idlebird Elnora/Eldridge. IDLEBIRD es apellido raro pero hay muchos homonimos (83 filas como grantee 'IDLEBIRD'); A/J y LIEN vistas (Dodeka v Donald 2026, Integras v Tanzanea 2025, Texas AG v Gary Jerome 2020/2025, Midland v Shemeka/Shemiqua) son de otras personas sin descripcion: NO atribuidas."
+    },
+    "liens_city_county": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin liens de ciudad/condado/estado ni A/J sobre el lote. Los ASSGN de entidades fiscales (City of Houston, Harris County, HISD, etc. como cedentes) son transferencias de gravamen de impuestos a prestamistas de impuestos, ver 'tax_lender_liens'."
+    },
+    "tax_lender_liens": {
+      "value": [
+        "RP-2016-292704 | 07/06/2016 | CONT | Idlebird Derick -> Home Tax Solutions LLC | Lot 284 Blk 11 (Related Docs); RP-2016-319578 | 07/22/2016 | ASSGN | taxing units + Derick Idlebird -> Home Tax Solution LLC",
+        "RP-2017-22041 (01/18/2017 CONT), RP-2017-68908 (02/17/2017 ASSGN), RP-2017-544152 (12/12/2017 ASSGN Derick -> Home Tax Solutions), RP-2018-20897 (01/18/2018 ASSGN), RP-2019-25065 (01/22/2019 CONT), RP-2019-153535 (04/16/2019 ASSGN), RP-2020-28149 (01/21/2020 CONT), RP-2020-66591 (02/13/2020 ASSGN) - todos a Home Tax Solutions LLC",
+        "RP-2020-603322 | 12/09/2020 | CONT Derick -> Sombrero Property Tax Fund I LLC; RP-2020-632735 | 12/23/2020 | ASSGN taxing units -> Sombrero",
+        "RP-2020-626969 | 12/21/2020 | REL | Home Tax Solutions LLC -> Idlebird Derick (liberacion de la deuda con Home Tax; Related Docs)",
+        "RP-2021-677109 | 11/24/2021 | ASSGN Derick -> Panacea Fund I LLC; RP-2022-2209 | 01/03/2022 ASSGN; RP-2022-566501 | 11/29/2022 | CONT Derick -> Panacea Fund I LLC; RP-2022-595039 | 12/20/2022 ASSGN; RP-2024-122558 | 04/05/2024 | CONT Derick -> Panacea Fund I LLC; RP-2024-122557 | 04/05/2024 | ASSGN",
+        "Ultima liberacion vista: ninguna para Sombrero ni Panacea Fund I LLC. El prestamo de impuestos mas reciente (Panacea, 04/05/2024) figura SIN liberacion en el indice."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Prestamos de impuestos (Tax Code 32.06) firmados por DERICK IDLEBIRD (no por Elnora; presunto heredero/ocupante). El gravamen de transferencia de Panacea esta garantizado por la deuda fiscal de 2023-2024 y puede estar cubierto por la sentencia si Panacea es parte. PUEDE SOBREVIVIR a la venta si Panacea/Sombrero no fueron citados; confirmar con la sentencia/cause 202502056. Imagen no leida."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "No se ven lis pendens, HOA ni mechanic's liens sobre Lt 284 Blk 11. Se probo txtDesc 'SHEPHERD PARK TERRACE' y 'SHEPHERD PK'; no se busco 'Shepherd Park Terrace Civic Club' por nombre."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Ningun LIEN/AG Texas contra Idlebird Elnora/Eldridge. Hay LIEN del AG de Texas contra IDLEBIRD GARY JEROME (RP-2020-485709 10/09/2020; RP-2025-512640 12/30/2025): otra persona, sin descripcion legal; NO atribuido."
+    },
+    "restrictions": {
+      "value": "RESTR G514746 (04/28/1980) y Y302099 (AMEND 03/04/2005) aparecen en busqueda por nombre IDLEBIRD ELNORA/ELDRIDGE como firmantes, pero son de OTRA subdivision (Independence Heights Annex / otra; sin descripcion) - no se pudo vincular a Shepherd Park Terrace Sec 2. Restricciones de Shepherd Park Terrace Sec 2 no ubicadas.",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Buscar RESTR de la subdivision en el Clerk (plat/Vol-Pag) o con abogado/titulo."
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD clase A1 con mejora residencial 1969 (casa construida), no es casa movil. No se consulto TDHCA.",
+      "status": "inferred",
+      "source": "intake.hcad_state_class A1; intake.hcad_buildings",
+      "retrieved_at": "2026-12-17",
+      "note": null
+    },
+    "owner_deceased_heirs": {
+      "value": "HCAD: 'IDLEBIRD ELNORA S ESTATE OF'. En el indice: RP-2017-2103 y RP-2017-2104 (01/03/2017, AFFT, Henderson Gwen Stribling y Middleton Hilton -> 'Idlebird Elnora S EST', desc. Lot 284 Blk 11) = affidavits (tipicamente heirship) a favor de la sucesion. Persona vinculada: Derick Idlebird firma los prestamos de impuestos 2016-2024 (probable heredero). NO se vio PROB/orden de probate ni muerte de Eldridge W. Elnora S fallecida ~antes de 2017 (inferido por 'EST'). El 'Related Docs' de las CONT apunta a mas docs no leidos.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Probate de Harris esta en County Clerk (Probate Courts) y Harris County District Clerk: requiere login. Eldridge W (cotitular 1974) debe confirmarse tambien fallecido y sus herederos cubiertos por la citacion."
+    },
+    "title_summary": {
+      "value": "Casa 5403 Candlecrest. Titulo record: Eldridge W y Elnora S Idlebird (E114714, 1974); Elnora fallecida (affidavits 2017). Dueno gravado: D/T 1974 North Amer Mtg (E109921) sin liberacion en el indice (muy vieja). RIESGO PRINCIPAL: prestamos de impuestos 2016-2024 firmados por Derick Idlebird, el ultimo a Panacea Fund I LLC (RP-2024-122558, 04/05/2024) sin liberacion. Sin liens federales/ciudad/HOA/lis pendens/child support atribuibles al lote. Heirs no consolidados en escritura (solo affidavits). Quiet title probable.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (busqueda por descripcion legal SHEPHERD PARK TERRACE/SHEPHERD PK TER Sec 2 Lt 284 Blk 11, y por nombre IDLEBIRD ELNORA / ELDRIDGE / DERICK)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen."
     }
   },
   "valuation": {
@@ -476,23 +580,25 @@
   },
   "review": {
     "decision": "VIGILAR",
-    "rationale": "Casa de 1969 en Houston, fuera de la estrategia de lotes. Hechos decisivos: el dueno es ELNORA S IDLEBIRD ESTATE OF (sucesion; herederos/ocupantes y posible falta de citacion a herederos) y la apertura $138,428 es 16x los impuestos pendientes $8,395 (2025 salto a $5,699 desde $339 en 2024, posible perdida de exencion tras el fallecimiento). Titulo por nombre solo muestra 2 AFFT de 2017; legal bloqueado. Attorney review recommended.",
-    "bid_ceiling": 238265.99,
-    "all_in_cost_estimate": 189232.16,
+    "rationale": "Casa de 1969 en Houston (fuera de la estrategia de lotes; se juzga como reventa/rehab). Hecho 1: el prestamo de impuestos mas reciente (Panacea Fund I LLC, RP-2024-122558, y los de Sombrero) no tiene liberacion en el indice y el modelo de costos supone liens en cero; puede sobrevivir si Panacea no fue demandada. Hecho 2: dueno es sucesion de Elnora Idlebird (solo affidavits de 2017, sin probate; cotitular Eldridge sin confirmar) y legal sigue bloqueado, asi que hay riesgo de herederos no citados (TRCP 329 hasta 2027-12-15). Con descuento de 20-30% por estado y ocupacion el techo baja de $238,266 a ~$162-187k, y la apertura $138,428 es solo piso, no tope; el margen es delgado. Attorney review recommended.",
     "contradictions": [
-      "Dueno 'ESTATE OF' con escritura de 1988 y dueno desde 2013: herederos no confirmados, posible defecto de citacion/redencion de herederos.",
-      "Apertura $138,428 vs total adeudado $8,395: la sentencia lista 2015-2024 pero la cuenta solo muestra 2024-2025 con saldo; falta explicar (costas, anios pagados, otros acreedores).",
-      "Impuesto 2025 $5,699 vs $339 en 2024: salto de ~17x, posible exencion perdida.",
-      "Cola $13,568 incluye proxy 2026 inferred; AFFT de 2017 (RP-2017-2103/2104) sin leer, podrian ser de herederos.",
-      "Area: hoja 2,371 sf vs edificio 3,103 sf. Modelo asume liens = 0."
+      "Modelo de costos pone liens_que_sobreviven en 'NO CUANTIFICADO'/cero, pero title lista prestamos de impuestos 2016-2024 firmados por Derick Idlebird, el ultimo a Panacea (04/2024) sin REL: gravamen sobreviviente no atribuible con certeza (bandera, no hecho) pero material.",
+      "Sentencia lista 2015-2024 (diez anios) pero el condado solo muestra saldo 2024-2025 ($8,395): los anios viejos aparecen pagados, probablemente por los prestamistas de impuestos; la apertura $138,428 (16x la deuda) puede incluir ese reembolso al prestamista. Hipotesis no verificada.",
+      "Dueno HCAD 'ESTATE OF' + owner_since 2013 + escritura HCAD '1988-E114714' vs indice que fecha E114714 en 1974 y titulo record a Eldridge W y Elnora S: la sucesion de Elnora (affidavits 2017) y la de Eldridge no estan probadas ni consolidadas; herederos pudieron no ser citados.",
+      "Impuesto 2025 $5,699 vs $339 en 2024 (~17x): posible perdida de exencion tras el fallecimiento; HCAD hoy 'none on roll', consistente, pero la cola 2026 (proxy $5,699, inferred) puede ser mayor.",
+      "Techo $238,266 y cierre esperado $166,665 usan valor HCAD $328,727 completo sin descuento por estado/ocupacion (casa de 1969, probable ocupante Derick); con 20-30% de descuento el techo seria ~$162-187k, cerca o debajo del cierre esperado.",
+      "Area: building_sqft 2,371 vs edificio 3,103 sf en hcad_buildings; D/T 1974 (E109921) sin liberacion (probablemente prescrito, no concluido)."
     ],
     "conditions_to_buy": [
-      "Verificar sucesion/probate y herederos u ocupantes; leer AFFT RP-2017-2103 y 2104",
-      "Explicar apertura $138,428 vs deuda $8,395",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
-    ]
+      "Leer las imagenes de RP-2024-122558 / RP-2024-122557 (Panacea) y los CONT/ASSGN de Sombrero y obtener carta de saldo; confirmar si Panacea/Sombrero fueron demandados en el cause 202502056 (attorney review recommended)",
+      "Confirmar demandados, metodo de citacion y bancarrota del cause 202502056 (District Clerk login / PACER); descartar citacion por publicacion a herederos",
+      "Buscar probate/heirship de Elnora S y Eldridge W Idlebird y leer los AFFT RP-2017-2103/2104",
+      "Explicar la apertura $138,428 vs deuda visible $8,395 (costas, reembolso a prestamista, otras jurisdicciones) con el aviso/lista del condado",
+      "Visita exterior para ocupacion y estado; cotizacion de rehab; valorar con descuento 20-30% sobre HCAD antes de fijar la puja maxima (la apertura no es tope)",
+      "Estado de cuenta de impuestos actualizado y presupuesto del recibo 2026 (vence 31-ene-2027)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
+    ],
+    "bid_ceiling": 238265.99,
+    "all_in_cost_estimate": 189232.16
   }
 }

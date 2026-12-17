@@ -64,3 +64,10 @@ COMPRA FUERTE · CONDICIONAL · VIGILAR · BAJA · DESCARTADA · SOLO CERCA DE L
 - 0836200000021 (0 Laurelwood Dr, Channelview, lote 7,114 sf): vendida en $25,000. Apertura $11,860 (2.1x), valor HCAD $43,158 (0.58 del valor; el modelo usa 0.507), $3.51/sf. El modelo daba cierre esperado $21,881 y techo $29,346: el precio quedo 14% sobre el cierre esperado y por debajo del techo.
 - Bobby Burns y (un) Wedgefield: no se vendieron (confirmar cual Wedgefield). Probable paso a RESALE.
 - Registro estructurado: `runs/harris-2026-12-01/resultados_subasta.csv`.
+
+## Aprendido en la revision profunda de enero 2027 (indice del Clerk)
+- El indice RP usa ortografias abreviadas o antiguas en la descripcion legal ("EAST BYTWN" por EAST BAYTOWN, "INWOD FOREST"/"INWOOD FST", "TRINITY GDNS", "SOUTHERN VIL", "HIGHLAND H"). Sin esas variantes se pierden escrituras, liens y lis pendens. Los instrumentos anteriores a 2008 usan film codes tipo U213863 o D277750 en vez de RP-.
+- El campo de nombre trunca en nombres con "&" (p. ej. "M & G Sales Inc", "E & F Construction", "Johnson & Starr"): devuelve 0 filas o llega al tope de 200. Buscar por descripcion legal y por variantes sin "&".
+- Los nombres comunes (Jones, Ramos, Rodriguez, Garcia) llegan al tope de 200 filas: usar rangos de fechas y no atribuir homonimos.
+- title_search.py busca por nombre y puede dar 0 filas por truncamiento: no sustituye la busqueda por descripcion legal de los agentes title. No correrlo sobre cuentas que ya tienen revision profunda (sobrescribe).
+- En venta de enero 2027 la revision profunda bajo 12 de 17 terrenos CONDICIONAL a VIGILAR (liens de la Ciudad/IRS/deeds of trust sin liberar, huecos de cadena, herederos). Con revision barata casi todo pasa; la profunda es la que discrimina.

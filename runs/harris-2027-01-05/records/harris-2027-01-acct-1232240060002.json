@@ -330,10 +330,17 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
       "status": "inferred",
       "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
       "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
     }
   },
   "human_blockers": [
@@ -346,6 +353,21 @@
       "agent": "legal",
       "item": "Buscar bancarrota de JOHNSON & STARR (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de RP-2025-97789 (DEED 03/19/2025): tipo real, quien es 'Johnson & Starr', y si es escritura de venta fiscal o ejecucion hipotecaria",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer en hcdistrictclerk.com el juicio de la causa 202229506: demandados (Barnwell Holly vs Johnson & Starr / Tax Lien Loan SPV), lienholders unidos y citacion",
+      "why": "hcdistrictclerk.com requiere login"
+    },
+    {
+      "agent": "title",
+      "item": "Leer LIEN 20150460634 (HOA 2015) y A/J 20100370136 y confirmar si siguen vigentes/ describen Lt 2 Blk 6",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
     }
   ],
   "title": {
@@ -354,14 +376,14 @@
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JOHNSON')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JOHNSON')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_type_counts": {
       "value": {},
@@ -370,11 +392,105 @@
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'JOHNSON')",
+      "value": "Legal search (CROSS CREEK Sec 1 Lot 2 Block 6, split by date, 51 rows) + names BARNWELL HOLLY (EE 12, OR 33) + TAX LIEN LOAN SPV. 'JOHNSON & STARR' name search not usable (cap 200). Original 'JOHNSON' search returned 0 because of capped/short name; superseded.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'JOHNSON')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Supersedes the earlier automatic name search (see rp_hits_grantee/grantor; those used a truncated name). Index only, no images."
+    },
+    "vesting_deed": {
+      "value": "DEED RP-2025-97789 recorded 03/19/2025 (HCAD says 03/07/2025), 4 pgs, desc CROSS CREEK Sec 1 Lot 2 Block 6. Index parties: Grantors ALLBRITTON TERRY CONST, BARNWELL HOLLY, HIGHLAND CREEK HOMEOWNERS ASSOCIATION, SECURITY NATIONAL MORTGAGE LOAN TRUST 2007-1, SN SERVICING CORPORATION, US BANK; Grantees JOHNSON & STARR and TAX LIEN LOAN SPV LLC. Type is 'DEED' (not W/D), and the grantor list is the former owner plus lienholders/HOA -> looks like a tax-foreclosure (constable/sheriff) deed or similar court-ordered conveyance, NOT an ordinary sale. Not read.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "ANOMALY: record title in the index is held by JOHNSON & STARR AND TAX LIEN LOAN SPV LLC (co-grantees), while the former owner was BARNWELL HOLLY (W/D X220562 11/26/2003 from DR HORTON; legal match). The tax sale list shows judgment 12/01/2023 cause 202229506; the defendant owner at judgment was presumably Barnwell Holly, who no longer held title after 03/2025. HCAD shows owner JOHNSON & STARR only. Which entity is 'Johnson & Starr' and what the 2025 deed really is must be read from the image. Index only."
+    },
+    "mortgages": {
+      "value": [
+        "D/T X220564 11/26/2003 BARNWELL HOLLY -> CH MTG CO IL / MERS, Trustee PRESENT RANDALL C (19 pgs). ASSGN 20070622552 10/15/2007 MERS -> US Bank NA / SECURITY NATIONAL MORTGAGE LOAN TRUST 2007-1. Foreclosure-type notices: TRSALE Y186983 (01/10/2005) and Y245110 (02/07/2005), REINST Y803755 (10/05/2005; reinstated), APPT 20110055714 (02/09/2011, substitute trustees), NOTICE 20110078451. NO release of the 2003 D/T seen in the index; the US Bank / Security National trust and SN Servicing are listed as GRANTORS on the 2025 DEED (suggests they were conveying/joined).",
+        "Tax-lien loans (property-tax lenders, secured by D/T/lien transfers): D/T 20090424099 09/17/2009 BARNWELL HOLLY -> GONZALEZ FINANCIAL HOLDINGS (trustee Gonzalez David D) with ASSGNs 2008; CONT/ASSGNs Propel Financial 2014-2016 -> REL RP-2017-495734 11/10/2017 (Propel/Propel Funding -> Barnwell, release); D/T RP-2017-419363 09/25/2017 BARNWELL HOLLY -> FGMS HOLDINGS LLC, Trustee CREEL LAW GROUP (4 pgs) + CONT/ASSGN 2017-2019 + ASSGN RP-2023-228776 06/21/2023 FGMS -> TAX LIEN LOAN SPV LLC; CONT RP-2023-158250 05/02/2023 and ASSGNs RP-2023-180223 / 190927 / 191319 (05/2023) of tax-unit liens to TAX LIEN LOAN SPV LLC. No release of the FGMS D/T or of the Gonzalez D/T seen."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "The 2025 deed grantee TAX LIEN LOAN SPV LLC is the tax-lien transferee: it appears as lender and as co-grantee. Pending: whether the 2025 DEED is the foreclosure of the FGMS/Tax Lien Loan lien (making the property owned by the lender while the county sells for 2023-25 taxes) or a prior tax sale deed. Index only."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No IRS/State of Texas lien indexed under BARNWELL HOLLY (EE 12 rows, OR 33 rows, all listed) or on the legal. Name search 'JOHNSON & STARR' is useless: '&' truncates to JOHNSON and hit the 200 cap (inferred coverage only); no STARR-bearing row other than the 2025 DEED itself. Entity identity of 'Johnson & Starr' (law firm? LLC?) unknown, so liens against it cannot be excluded."
+    },
+    "liens_city_county": {
+      "value": [
+        "Tax-unit lien assignments 2008-2023 (see mortgages): ASSGNs of Harris County, Cypress-Fairbanks ISD, HC MUD 157, ESD 9, HCDE, Flood Control, Hospital District, Lone Star College, Port of Houston liens from BARNWELL HOLLY to Gonzalez Financial (2008), Propel (2014-16), FGMS (2017-19), Tax Lien Loan SPV (2023)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "These are property-tax liens transferred to private lenders (Tex. Tax Code 32.06); the tax-sale judgment cause 202229506 is the vehicle; whether the transferee is a party/ is paid off is for the tax/legal agents. No city (Houston) lien on this lot in the index (Katy/MUD area)."
+    },
+    "liens_hoa_lispendens": {
+      "value": [
+        "HOA LIEN 20150460634 10/08/2015: ESTATES OF HIGHLAND CREEK HOMEOWNERS ASSOCIATION -> BARNWELL HOLLY, desc CROSS CREEK Sec 1 Lot 2 Block 6 (3 pgs); NO release seen. Earlier pattern: LIEN 20080282561 06/02/2008, L/P 20090521929 11/16/2009, A/J 20100370136 08/30/2010 (all HOA vs BARNWELL HOLLY, no legal description in the index -> owner-name match only, 'BARNWELL HOLLY' is a distinctive name so likely same person; not confirmed), REL 20070689468 11/20/2007 (earlier HOA lien released). Different/legal-less: LIEN Z482294 07/27/2006 (desc 'ESTATES OF HIGHLAN Sec 1 Block 6', no lot) not attributed.",
+        "HIGHLAND CREEK HOMEOWNERS ASSOCIATION is a GRANTOR of the 2025 DEED RP-2025-97789 (suggests the HOA was a party/lienholder conveying)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "HOA assessment liens (and especially a judgment/A-J or foreclosure of an HOA lien) can survive a tax sale if the HOA was not joined in the suit; here the HOA appears in the 2025 deed chain, so it was probably a party - read the deed and the tax judgment. Index only; no release of the 2015 lien."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No Attorney General child-support lien (LIEN with ATTORNEY GEN) under BARNWELL HOLLY; current owner entity unknown. Index only."
+    },
+    "restrictions": {
+      "value": "Estates of Highland Creek HOA (subdivision homeowners association) with recorded RESTR instrument 20070730033 12/07/2007 (a mass restrictions/amendment filing listing many owners incl. Barnwell Holly) -> subdivision is deed-restricted with a mandatory HOA. Content not read.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Deed restrictions of Cross Creek/Estates of Highland Creek not read; HOA assessments run with the land. Check whether a buyer takes subject to current-year assessments."
+    },
+    "tdhca_status": {
+      "value": "Not applicable: HCAD class A1, 2,722 sf residential built 2003; no manufactured-home indicator.",
+      "status": "inferred",
+      "source": "HCAD fields in intake",
+      "retrieved_at": "2026-12-17"
+    },
+    "owner_deceased_heirs": {
+      "value": "Not applicable to 'JOHNSON & STARR' (appears to be an entity/partnership). Former owner BARNWELL HOLLY: no probate case in the Harris probate index (party search BARNWELL, HOLLY: 0 results). No heirship affidavit visible.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/CourtSearch.aspx?CaseType=Probate",
+      "retrieved_at": "2026-12-17",
+      "note": "Entity type of 'Johnson & Starr' not established; if it is a law firm or trust, check the Texas SOS/assumed name index (AN.aspx) - not done."
+    },
+    "title_summary": {
+      "value": "Record owner (index) is JOHNSON & STARR / TAX LIEN LOAN SPV LLC by DEED RP-2025-97789 (03/19/2025), not the former owner BARNWELL HOLLY who is presumably the judgment defendant (cause 202229506, judgment 12/01/2023) -> OWNER/DEFENDANT MISMATCH: confirm the 2025 deed is not a prior tax-sale/lender foreclosure that already transferred title, and whether the current owner was served. Open lienholders in the index (no releases seen): 2003 D/T X220564 (CH Mtg/MERS -> US Bank / Security National Mortgage Loan Trust 2007-1), 2009 D/T 20090424099 (Gonzalez Financial), 2017 D/T RP-2017-419363 (FGMS -> assigned to TAX LIEN LOAN SPV 2023), HOA LIEN 20150460634 (Estates of Highland Creek HOA, 10/08/2015), 2008 HOA lien/2009 L/P/2010 A/J (no legal in index). Pro-surviving risk: HOA assessments/lien and any lienholder not joined in the tax suit. Index only; nothing verified.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "HIGH complexity; do not buy without reading RP-2025-97789 and the cause 202229506 judgment (defendants/lienholders joined)."
+    },
+    "rp_hits_legal": {
+      "value": [
+        "RP-2025-97789 | 03/19/2025 | DEED | Grantors ALLBRITTON/BARNWELL/HIGHLAND CREEK HOA/SECURITY NATIONAL MORTGAGE LOAN TRUST 2007-1/SN SERVICING/US BANK -> JOHNSON & STARR + TAX LIEN LOAN SPV LLC | CROSS CREEK Sec 1 Lt 2 Blk 6",
+        "X220562 | 11/26/2003 | W/D | DR HORTON -> BARNWELL HOLLY",
+        "X220564 | 11/26/2003 | D/T | BARNWELL HOLLY -> CH MTG CO IL/MERS",
+        "20070622552 | 10/15/2007 | ASSGN | MERS -> US BANK / SECURITY NATIONAL MORTGAGE LOAN TRUST 2007-1",
+        "20090424099 | 09/17/2009 | D/T | BARNWELL HOLLY -> GONZALEZ FINANCIAL HOLDINGS",
+        "RP-2017-419363 | 09/25/2017 | D/T | BARNWELL HOLLY -> FGMS HOLDINGS LLC",
+        "RP-2023-228776 | 06/21/2023 | ASSGN | FGMS -> TAX LIEN LOAN SPV LLC",
+        "20150460634 | 10/08/2015 | LIEN | ESTATES OF HIGHLAND CREEK HOA -> BARNWELL HOLLY | CROSS CREEK Sec 1 Lt 2 Blk 6",
+        "RP-2017-495734 | 11/10/2017 | REL | PROPEL -> BARNWELL HOLLY"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Key instruments from legal-description search (full lists in the Clerk RP index); index only"
     }
   },
   "valuation": {
@@ -468,23 +584,27 @@
   },
   "review": {
     "decision": "VIGILAR",
-    "rationale": "Casa de 2003 en Katy (no incorporado), ReSale, fuera de la estrategia de lotes. Hechos decisivos: la sentencia es del 12/01/2023 pero el dueno HCAD actual (JOHNSON & STARR, Austin) adquirio el 03/07/2025 (RP-2025-97789), es decir una transferencia posterior a la sentencia, posible defecto de citacion/parte no demandada; y la apertura es $50,000 (redonda, ReSale) contra solo $7,480 de impuestos. Legal bloqueado y anios en sentencia desconocidos. Attorney review recommended.",
+    "rationale": "Casa de 2003 en Katy (resale), fuera de la estrategia de lotes: se juzgaria como reventa/rehab. Hechos decisivos: el titulo en el indice paso a JOHNSON & STARR y TAX LIEN LOAN SPV LLC por la escritura RP-2025-97789 (03/2025), posterior a la sentencia del 12/01/2023, asi que el dueno actual no es el demandado probable (Barnwell Holly) y no se sabe si fue citado; ademas hay D/T sin liberar (2003 US Bank, 2009 Gonzalez, 2017 FGMS cedido a Tax Lien Loan SPV) y un lien de HOA de 2015 sin liberar que el modelo trata como cero. Legal bloqueado, COMPRA FUERTE no permitido; el techo $201,411 es optimista, con -20% a -30% queda ~$138-159k sin rehab. Attorney review recommended: es el caso mas complejo de las cuatro.",
     "bid_ceiling": 201410.92,
     "all_in_cost_estimate": 154390.67,
     "contradictions": [
-      "Dueno HCAD desde 03/07/2025 vs sentencia 12/01/2023: el demandado probablemente es el dueno anterior; el comprador posterior pudo no ser citado.",
-      "Apertura $50,000 vs deuda $7,480: 6.7x sin explicar (ReSale: venta previa no consumada).",
-      "taxes_in_judgment y post_judgment_taxes desconocidos: cola de impuestos $7,480 es cota, no verificada.",
-      "Area: hoja 2,274 sf vs edificio 2,722 sf.",
-      "Techo $201,411 / cierre $138,749 teoricos; liens = 0 con indice por nombre ('JOHNSON', 0 filas, nombre generico de una entidad)."
+      "Escritura posterior a la sentencia: RP-2025-97789 (03/19/2025; HCAD owner_since 03/07/2025) vs judgment 12/01/2023 (cause 202229506): el dueno actual probablemente no es el demandado; riesgo de citacion/defecto. Tambien no cuadra que el condado venda en 'ReSale' una propiedad cuya escritura 2025 incluye a un prestamista de tax lien como co-grantee.",
+      "valuation.liens_que_sobreviven = NO CUANTIFICADO y all_in_costs no incluye: D/T X220564 (2003), 20090424099 (2009), RP-2017-419363 (2017, cedido a TAX LIEN LOAN SPV 2023) sin liberacion en el indice, ni el HOA LIEN 20150460634 (desc coincide). Pueden o no sobrevivir segun quien fue parte del juicio; material.",
+      "Cola de impuestos: tax.buyer_tax_tail_estimate = unknown (sin anios de sentencia); valuation usa $7,480 como cota superior de todos los anios, no una cola real.",
+      "Apertura $50,000 (cifra redonda, ReSale) vs deuda $7,480 y valor $273,666: no es tope ni refleja gravamenes; falta desglose.",
+      "Area: hoja HCAD 2,274 sf vs edificio 2,722 sf.",
+      "Entidad 'JOHNSON & STARR' no identificada (busqueda por nombre inutil por tope de 200); no se pueden excluir liens/bancarrota contra ella.",
+      "expected_close_from_ratio $138,749 vs apertura x1.088 = $54,400: el ratio de lotes sobreestima casas; techo teorico sin rehab ni descuento por estado/ocupacion."
     ],
     "conditions_to_buy": [
-      "Leer la escritura RP-2025-97789 y confirmar si el nuevo dueno fue demandado/citado en el cause 202229506",
-      "Explicar por que es ReSale y el origen de la apertura de $50,000",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
+      "Leer RP-2025-97789 (tipo real, quien es Johnson & Starr, si es venta fiscal o ejecucion) y el judgment del cause 202229506: demandados, lienholders unidos y metodo de citacion (District Clerk, login)",
+      "Confirmar por que el condado vuelve a vender (ReSale) si la escritura 2025 ya transfirio el predio",
+      "Leer HOA LIEN 20150460634 y A/J 20100370136; payoff de HOA; confirmar si la HOA fue parte (aparece como grantor en la escritura 2025)",
+      "Estado de los D/T 2003/2009/2017 (releases o payoff letters) y si Tax Lien Loan SPV fue parte",
+      "PACER para Johnson & Starr y Barnwell Holly; buscar entidad en Texas SOS",
+      "Visita al sitio: ocupacion y estado; cotizacion de rehab, comps; descuento 20-30% sobre HCAD; estado de impuestos con anios de sentencia",
+      "Attorney review recommended antes de cualquier puja",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

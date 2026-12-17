@@ -327,10 +327,17 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
       "status": "inferred",
       "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
       "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
     }
   },
   "human_blockers": [
@@ -343,6 +350,21 @@
       "agent": "legal",
       "item": "Buscar bancarrota de HILL R G & MARY (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de RP-2024-9043 (NOTICE City of Baytown 01/09/2024) y de los LIEN 2008/2012/2013 de City of Baytown contra Hill para ver si describen 3419 Michigan St / Lt 1 Blk 16",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
+    },
+    {
+      "agent": "title",
+      "item": "Leer probate case 465321 (Estate of Mary Lou Hill) y confirmar si R G Hill sigue vivo y si Lt 1 Blk 16 paso a heirs o al Mary Lou Hill Family Trust",
+      "why": "Imagenes/expediente probate requieren login; confirmacion de identidad exige leer documentos"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagen de N511527 (W/D 1992) y de RP-2017-114761 (release tax lien 2017)",
+      "why": "Imagenes del Clerk requieren login/pago (ViewEdocs); el indice no basta para verificar"
     }
   ],
   "title": {
@@ -351,14 +373,14 @@
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HILL R')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_hits_grantor": {
       "value": [],
       "status": "inferred",
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HILL R')",
       "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "note": "SUPERSEDED: automatic search with a truncated/short name; see rp_hits_legal and title_summary. Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
     },
     "rp_type_counts": {
       "value": {},
@@ -367,11 +389,98 @@
       "retrieved_at": "2026-12-15"
     },
     "rp_summary": {
-      "value": "0 instruments as grantee, 0 as grantor (index, name 'HILL R')",
+      "value": "Name 'HILL R' (original search) was too short and returned nothing; redone by legal (EAST BAYTOWN and EAST BYTWN Lt 1 Blk 16), 'HILL R G' grantee 236 / grantor 99 rows, and probate index.",
       "status": "inferred",
-      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'HILL R')",
-      "retrieved_at": "2026-12-15",
-      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Supersedes the earlier automatic name search (see rp_hits_grantee/grantor; those used a truncated name). Index only, no images."
+    },
+    "vesting_deed": {
+      "value": "W/D N511527 01/24/1992 Grantor: SIMMONS FIRST NATL BPB -> Grantee: HILL MARY L ETAL / HILL R G ETAL, desc 'EAST BYTWN Lot 1 Block 16' (2 pgs). HCAD owner_since 01/15/1992. Record owner matches HCAD 'HILL R G & MARY' by name and legal description.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Pre-2008 film-code number. The older description spelling 'EAST BYTWN' (not 'EAST BAYTOWN') is why a plain legal search missed it. Index only."
+    },
+    "mortgages": {
+      "value": [
+        "D/T H939892 05/11/1983 Herrera Ernest/Virginia -> CENTURY S&L ASSN, Trustee PARK RICHARD W (Lt 1 Blk 16; prior owner; superseded by foreclosure DEED N260334 08/06/1991 (Crowder trustee / Herrera -> SIMMONS FIRST NATL BPB); no release seen but foreclosed 1991).",
+        "No deed of trust by HILL R G / HILL MARY L on Lt 1 Blk 16 found after the 1992 purchase (D/Ts by Hill found for other lots: 1990-1993 and 1996, none with Lt 1 Blk 16)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Hill's purchase money mortgage, if any, was not indexed under this legal (Simmons First financed? not found). Grantor search 'HILL R G' returned 99 rows (cap 200 not reached); none cite Lt 1 Blk 16. Index only (no images; image viewer needs login/payment); nothing here is verified."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No IRS/State of Texas/DOJ lien indexed under 'HILL R G', 'HILL MARY' with desc BAYTOWN. 'HILL R G' as grantee returned 236 rows (not capped at 200 because date-split) but IRS lien rows would appear as LIEN rows: only City of Baytown and one HOA lien (Quail Hollow, other lot). Common-name risk (R G Hill); identity confirmed only by co-names HILL MARY LOU / HILL RONNIE G and legal description. Not verified."
+    },
+    "liens_city_county": {
+      "value": [
+        "REL RP-2017-114761 03/17/2017: HARRIS COUNTY + taxing units (Linebarger Goggan) -> HILL MARY LOU / HILL RONNIE G, desc EAST BAYTOWN Lot 1 Block 16 (4 pgs) = release of a prior tax-judgment lien on THIS lot (inferred).",
+        "NOT ATTRIBUTABLE TO THE LOT (no legal description in index, owner-name only, identity partly same-name): City of Baytown LIENs 20080213741 (04/29/2008), 20120475780 (10/12/2012), 20130128330 (03/20/2013); NOTICE RP-2024-9043 (01/09/2024, City of Baytown, Grantees HILL MARY L / HILL R G + others, 'SEE INSTRUMENT', 2 pgs, no release seen); many City of Baytown A/J and RELs 2005-2025 (e.g. 20060076065-094, 20140458175-20140550763, RP-2025-260816/820/823). Hill R G / Hill Ronnie G own/owned many Baytown lots, so these most likely relate to other lots (code-enforcement/mowing/demolition liens)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Whether any City of Baytown lien or the 2024 NOTICE burdens Lt 1 Blk 16 requires reading the images. The tax sale extinguishes only liens of parties joined in the suit; city nuisance liens of a non-party could survive -> counsel review. Index only."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "No HOA lien, lis pendens or mechanic's lien indexed on Lt 1 Blk 16 East Baytown (legal search 1960-2026 returned only deeds/D-Ts/tax release). Unrelated: Quail Hollow HOA lien RP-2016-169550 against Hill R G (Quail Hollow Add. Sec 2 Lot 2, released RP-2017-291280) -> different legal, not attributed."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "None indexed under HILL R G / HILL MARY. Index only."
+    },
+    "restrictions": {
+      "value": "No RESTR instrument on East Baytown Lt 1 Blk 16 in the legal search; plat/restriction maps index not searched.",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17"
+    },
+    "tdhca_status": {
+      "value": "Not applicable: HCAD class A1 single-family (two residential buildings 1780 sf and 1446 sf built 1939); no manufactured-home indicator.",
+      "status": "inferred",
+      "source": "HCAD fields in intake (hcad_state_class A1)",
+      "retrieved_at": "2026-12-17"
+    },
+    "owner_deceased_heirs": {
+      "value": "LIKELY DECEASED CO-OWNER. Harris probate index: case 465321, 'IN THE ESTATE OF: MARY LOU HILL, DECEASED', status Closed, filed 03/15/2018, applicant HILL, RONNIE GLEN. The 1992 deed grantees are HILL MARY L ETAL + HILL R G ETAL, a 2023 City of Baytown release names 'HILL R G TRE', 'HILL RONNIE G TRE' and 'MARY LOU HILL FAMILY TRUST', and other Baytown lots are conveyed by 'Hill Mary Lou / Hill Ronnie Glen'. Identity of Mary Lou Hill (probate) with the HCAD co-owner 'MARY' is inferred (same name + same family co-names), NOT confirmed. No deed from Hill to a trust or heirs found on Lt 1 Blk 16 (record title still Simmons -> Hill). Status of R G Hill himself unknown (no probate case found for him).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/CourtSearch.aspx?CaseType=Probate",
+      "retrieved_at": "2026-12-17",
+      "note": "Probate index party search (Hill + first names tried: R, R G, Ronnie, Ronald Glen, Mary Lou: only 465321 matches the family). Heirship status of the Hill estate is a TRCP 329/service risk for the tax suit (legal agent). Index only; case file not read (probate images from 2008 need login)."
+    },
+    "title_summary": {
+      "value": "Chain: Matthews -> Herrera (W/D H939891 05/11/1983, D/T to Century S&L H939892) -> foreclosure DEED N260334 08/06/1991 to Simmons First Natl -> HILL MARY L / HILL R G (W/D N511527 01/24/1992). Taxing-unit lien on this lot released 03/17/2017 (RP-2017-114761, inferred). No deed of trust, HOA, lis pendens, federal or A/J indexed on the legal after 1992. RISKS: (1) Mary Lou Hill appears deceased (probate 465321, 2018) while record title is unchanged -> heirs/estate and the 2023 Mary Lou Hill Family Trust may need service; (2) Hill R G is a prolific Baytown owner with many City of Baytown liens/A/Js and a 01/09/2024 City NOTICE (RP-2024-9043) with no legal description; cannot attribute to this lot from the index. Index only; nothing verified.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Surviving candidates (not proven): City of Baytown liens/notice if they describe this lot and the City was not a party to the tax suit; heirs' rights if not served."
+    },
+    "rp_hits_legal": {
+      "value": [
+        "N511527 | 01/24/1992 | W/D | SIMMONS FIRST NATL BPB -> HILL MARY L / HILL R G | EAST BYTWN Lt 1 Blk 16",
+        "N260334 | 08/06/1991 | DEED | Crowder trustee / Herrera -> SIMMONS FIRST NATL BPB | EAST BAYTOWN Lt 1 Blk 16",
+        "H939892 | 05/11/1983 | D/T | Herrera -> CENTURY S&L ASSN",
+        "H939891 | 05/11/1983 | W/D | MATTHEWS KATHRYN -> Herrera",
+        "RP-2017-114761 | 03/17/2017 | REL | Harris County et al. -> HILL MARY LOU / HILL RONNIE G | EAST BAYTOWN Lt 1 Blk 16"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+      "retrieved_at": "2026-12-17",
+      "note": "Key instruments from legal-description search (full lists in the Clerk RP index); index only"
     }
   },
   "valuation": {
@@ -465,23 +574,25 @@
   },
   "review": {
     "decision": "VIGILAR",
-    "rationale": "Casa de 1939 con dos estructuras en Baytown, fuera de la estrategia de lotes. Hechos decisivos: el dueno HCAD (HILL R G & MARY, desde 1992) tiene direccion de envio 'c/o' un tercero, lo que sugiere dueno fallecido/sucesion o ausente, y el indice del Clerk por nombre dio 0 filas (busqueda 'HILL R' no concluyente). Apertura $31,280 es 15% del valor $203,580 pero 8x la deuda $3,928. Legal bloqueado; ocupacion probable. Attorney review recommended.",
+    "rationale": "Casa de 1939 en Baytown (dos edificios), fuera de la estrategia de lotes: se juzgaria como reventa/rehab. Hechos decisivos: la copropietaria MARY (probable Mary Lou Hill, probate 465321 cerrado en 2018) parece fallecida y no hay escritura a herederos ni al Family Trust, asi que los herederos o el trust pudieron no ser citados (riesgo de TRCP 329 hasta 2028-05-13); ademas hay liens y un NOTICE de la Ciudad de Baytown (RP-2024-9043) contra los mismos nombres que no se pueden descartar y que el modelo asume en cero. Legal esta bloqueado, asi que COMPRA FUERTE no esta permitido, y el techo $153,020 es optimista: con -20% a -30% queda ~$106-121k sin rehab. Attorney review recommended; reconsiderar si se confirma citacion a herederos y que los liens son de otros lotes.",
     "bid_ceiling": 153019.74,
     "all_in_cost_estimate": 111565.18,
     "contradictions": [
-      "Dueno de 1992 con c/o tercero (CARLOS ANGEL VAZQUEZ): posible sucesion/heredero u ocupante; tax/legal no lo analizan.",
-      "Area: hoja 2,901 sf vs edificios 1,780+1,446 = 3,226 sf.",
-      "Apertura $31,280 vs deuda $3,928 sin explicar.",
-      "Lote HCAD 7,150 sf vs GIS 8,264 sf (16% de diferencia).",
-      "Techo $153,020 y cierre esperado $103,215 (ratio de lotes) son optimistas para una casa probablemente ocupada; liens = 0 sin leer el Clerk."
+      "Dueno fallecido: HCAD/tax listan 'HILL R G & MARY' como demandados, pero title indica probable muerte de Mary Lou Hill (probate 465321, 2018) y un Family Trust 2023 sin escritura sobre Lt 1 Blk 16; no se sabe si fueron citados. Inferido, no confirmado.",
+      "Liens de Ciudad de Baytown (LIEN 2008/2012/2013 y NOTICE RP-2024-9043, sin descripcion legal) contra los mismos nombres: son banderas no atribuibles, pero valuation.liens_que_sobreviven = NO CUANTIFICADO y all_in_costs no los incluye; la venta solo extingue liens de partes unidas al juicio.",
+      "Area: hoja HCAD 2,901 sf vs edificios 1,780 + 1,446 = 3,226 sf; lote HCAD 7,150 sf vs GIS 8,264 sf (+16%).",
+      "Apertura $31,280 es ~8x la deuda de impuestos $3,928: falta explicar el desglose.",
+      "expected_close_from_ratio $103,215 vs apertura x1.088 = $34,032: el ratio de lotes sobreestima casas; techo $153,020 teorico, sin rehab ni descuento por estado/ocupacion.",
+      "Mailing en nombre de '% CARLOS ANGEL VAZQUEZ' (702 Gresham): posible ocupante o administrador no identificado; ocupacion sin confirmar."
     ],
     "conditions_to_buy": [
-      "Confirmar si algun dueno (R G o Mary Hill) esta fallecido (obituario/probate) y quien ocupa la casa (c/o Vazquez)",
-      "Explicar apertura $31,280 vs deuda $3,928",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
+      "Leer probate 465321 y confirmar si R G Hill vive y si Lt 1 Blk 16 paso a herederos o al Mary Lou Hill Family Trust; confirmar que herederos/trust fueron demandados y citados en cause 202434365 (District Clerk, login)",
+      "Leer imagenes de RP-2024-9043 y LIEN 20080213741/20120475780/20130128330 para saber si describen Lt 1 Blk 16; obtener payoff si si, y confirmar si la Ciudad fue parte del juicio",
+      "Buscar bancarrota de HILL R G y MARY en PACER",
+      "Leer N511527 (W/D 1992) y RP-2017-114761 (release de tax lien)",
+      "Visita al sitio: ocupacion (Vazquez), estado de los dos edificios; cotizacion de rehab y comps; descuento 20-30% sobre HCAD",
+      "Pedir desglose de la apertura $31,280 vs deuda $3,928; attorney review recommended",
+      "Confirmar el dia de la venta (2027-01-05) que no este cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
     ]
   }
 }

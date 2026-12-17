@@ -1,511 +1,610 @@
 {
- "property_id": "harris-2027-01-acct-0690320070002",
- "sale_id": "harris-2027-01-05",
- "county": "Harris",
- "address": "1002 S SHEPHERD DR. BAYTOWN 77520",
- "account_no": "0690320070002",
- "cause_no": "202375499",
- "intake": {
-  "opening_bid": {
-   "value": 29588.98,
-   "status": "verified",
-   "source": "candidatos.csv (scout)",
-   "retrieved_at": "2026-12-15"
-  },
-  "scout_notes": {
-   "value": "Precinct 8; tipo Sale; sale# 7; sentencia 12/15/2025; anios_en_sentencia 2021 - 2024; fuente https://www.hctax.net/Property/listings/taxsalelisting",
-   "status": "verified",
-   "source": "candidatos.csv (scout)",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_site_address": {
-   "value": "1002 S SHEPHERD DR, BAYTOWN, 77520",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_owner": {
-   "value": "KIMBALL JENNIFER A ESTATE OF (1.0000%)",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_mailing_address": {
-   "value": "1002 S SHEPHERD DR, BAYTOWN, TX, 77520-5841",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_state_class": {
-   "value": "A1",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_sqft": {
-   "value": "7425",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_acres": {
-   "value": "0.1704",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_building_sqft": {
-   "value": "1285",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_year_improved": {
-   "value": "1951",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_value": {
-   "value": "31928",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_building_value": {
-   "value": "72795",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_market_value": {
-   "value": "104723",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_prior_market_value": {
-   "value": "120957",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_exemptions": {
-   "value": "none on roll",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_homestead_on_roll": {
-   "value": "no",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_land_detail": {
-   "value": "Res Improved Table Value 7040.0000xSF $30272 | Res Improved Table Value 385.0000xSF $1656",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_buildings": {
-   "value": "Residential 1285sf built 1951",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_deeds_recorded": {
-   "value": "",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_legal": {
-   "value": "LT 2 BLK 7 DANUBINA COURT SEC 2A",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  },
-  "hcad_owner_since": {
-   "value": "06/13/2019",
-   "status": "verified",
-   "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "tax": {
-  "delinquent_by_year": {
-   "value": [
-    {
-     "year": 2022,
-     "tax": 594.94,
-     "penalties_interest": 351.01,
-     "collection_penalty": 141.89,
-     "total": 1087.84
+  "property_id": "harris-2027-01-acct-0690320070002",
+  "sale_id": "harris-2027-01-05",
+  "county": "Harris",
+  "address": "1002 S SHEPHERD DR. BAYTOWN 77520",
+  "account_no": "0690320070002",
+  "cause_no": "202375499",
+  "intake": {
+    "opening_bid": {
+      "value": 29588.98,
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2023,
-     "tax": 668.56,
-     "penalties_interest": 314.22,
-     "collection_penalty": 147.41,
-     "total": 1130.19
+    "scout_notes": {
+      "value": "Precinct 8; tipo Sale; sale# 7; sentencia 12/15/2025; anios_en_sentencia 2021 - 2024; fuente https://www.hctax.net/Property/listings/taxsalelisting",
+      "status": "verified",
+      "source": "candidatos.csv (scout)",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2024,
-     "tax": 811.09,
-     "penalties_interest": 283.88,
-     "collection_penalty": 164.24,
-     "total": 1259.21
+    "hcad_site_address": {
+      "value": "1002 S SHEPHERD DR, BAYTOWN, 77520",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     },
-    {
-     "year": 2025,
-     "tax": 760.74,
-     "penalties_interest": 174.96,
-     "collection_penalty": 140.36,
-     "total": 1076.06
+    "hcad_owner": {
+      "value": "KIMBALL JENNIFER A ESTATE OF (1.0000%)",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_mailing_address": {
+      "value": "1002 S SHEPHERD DR, BAYTOWN, TX, 77520-5841",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_state_class": {
+      "value": "A1",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_sqft": {
+      "value": "7425",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_acres": {
+      "value": "0.1704",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_sqft": {
+      "value": "1285",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_year_improved": {
+      "value": "1951",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_value": {
+      "value": "31928",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_building_value": {
+      "value": "72795",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_market_value": {
+      "value": "104723",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_prior_market_value": {
+      "value": "120957",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_exemptions": {
+      "value": "none on roll",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_homestead_on_roll": {
+      "value": "no",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_land_detail": {
+      "value": "Res Improved Table Value 7040.0000xSF $30272 | Res Improved Table Value 385.0000xSF $1656",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_buildings": {
+      "value": "Residential 1285sf built 1951",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_deeds_recorded": {
+      "value": "",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_legal": {
+      "value": "LT 2 BLK 7 DANUBINA COURT SEC 2A",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
+    },
+    "hcad_owner_since": {
+      "value": "06/13/2019",
+      "status": "verified",
+      "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
+      "retrieved_at": "2026-12-15"
     }
-   ],
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15",
-   "note": "statement as of 12/15/2026"
   },
-  "total_due_all_years": {
-   "value": 4553.3,
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15"
+  "tax": {
+    "delinquent_by_year": {
+      "value": [
+        {
+          "year": 2022,
+          "tax": 594.94,
+          "penalties_interest": 351.01,
+          "collection_penalty": 141.89,
+          "total": 1087.84
+        },
+        {
+          "year": 2023,
+          "tax": 668.56,
+          "penalties_interest": 314.22,
+          "collection_penalty": 147.41,
+          "total": 1130.19
+        },
+        {
+          "year": 2024,
+          "tax": 811.09,
+          "penalties_interest": 283.88,
+          "collection_penalty": 164.24,
+          "total": 1259.21
+        },
+        {
+          "year": 2025,
+          "tax": 760.74,
+          "penalties_interest": 174.96,
+          "collection_penalty": 140.36,
+          "total": 1076.06
+        }
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15",
+      "note": "statement as of 12/15/2026"
+    },
+    "total_due_all_years": {
+      "value": 4553.3,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15"
+    },
+    "taxes_in_judgment": {
+      "value": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15",
+      "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+    },
+    "post_judgment_taxes": {
+      "value": 1076.06,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15"
+    },
+    "current_year_estimate": {
+      "value": 760.74,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15",
+      "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
+    },
+    "buyer_tax_tail_estimate": {
+      "value": 1836.8,
+      "status": "inferred",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15",
+      "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
+    },
+    "assessed_owner_county": {
+      "value": "KIMBALL JENNIFER A ESTATE OF 1002 S SHEPHERD DR BAYTOWN TX 77520 1002 S SHEPHERD DR LT 2 BLK 7 DANUBINA COURT SEC 2A",
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15"
+    },
+    "appraised_value_county": {
+      "value": 104723.0,
+      "status": "verified",
+      "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
+      "retrieved_at": "2026-12-15"
+    }
   },
-  "taxes_in_judgment": {
-   "value": [
-    2021,
-    2022,
-    2023,
-    2024
-   ],
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15",
-   "note": "from county sale list ('Tax Years in Judgement'); a range 'a - b' is expanded to every year from a to b"
+  "physical": {
+    "parcel_centroid": {
+      "value": {
+        "lon": -94.956726,
+        "lat": 29.729767
+      },
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
+      "retrieved_at": "2026-12-15"
+    },
+    "lot_sqft_gis": {
+      "value": 7170,
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
+      "retrieved_at": "2026-12-15",
+      "note": "area del poligono (aprox.); compara con HCAD land_ar"
+    },
+    "lot_dimensions_est": {
+      "value": "~62 x 127 ft (rectangulo minimo rotado)",
+      "status": "inferred",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
+      "retrieved_at": "2026-12-15",
+      "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
+    },
+    "fema_effective_zone": {
+      "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "zona con mayor area dentro del predio (NFHL efectivo)"
+    },
+    "fema_zone_shares": {
+      "value": {
+        "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
+      },
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15",
+      "note": "% del area del predio por zona"
+    },
+    "fema_sfha_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway": {
+      "value": "no",
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "floodway_pct": {
+      "value": 0.0,
+      "status": "verified",
+      "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
+      "retrieved_at": "2026-12-15"
+    },
+    "parcel_city": {
+      "value": "CITY OF BAYTOWN",
+      "status": "verified",
+      "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
+      "retrieved_at": "2026-12-15"
+    }
   },
-  "post_judgment_taxes": {
-   "value": 1076.06,
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15"
+  "legal": {
+    "sale_type": {
+      "value": null,
+      "status": "unknown",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "cause_no": {
+      "value": "202375499",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "judgment_date": {
+      "value": "12/15/2025",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "redemption_or_new_trial_risk": {
+      "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-12-15: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
+      "status": "inferred",
+      "source": "calculo propio sobre lista oficial",
+      "retrieved_at": "2026-12-15",
+      "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
+    },
+    "redemption_note": {
+      "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
+      "status": "inferred",
+      "source": "inferido de HCAD jur_exempt",
+      "retrieved_at": "2026-12-15",
+      "note": "No es asesoria legal: attorney review recommended"
+    },
+    "tax_suit_defendants": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "service_method": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://www.hcdistrictclerk.com",
+      "retrieved_at": "2026-12-15",
+      "note": "hcdistrictclerk.com requiere login"
+    },
+    "bankruptcy": {
+      "value": null,
+      "status": "blocked",
+      "source": "https://pacer.uscourts.gov",
+      "retrieved_at": "2026-12-15",
+      "note": "PACER requiere cuenta"
+    },
+    "legal_summary": {
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
+      "status": "inferred",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
+      "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
+    }
   },
-  "current_year_estimate": {
-   "value": 760.74,
-   "status": "inferred",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15",
-   "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
-  },
-  "buyer_tax_tail_estimate": {
-   "value": 1836.8,
-   "status": "inferred",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15",
-   "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
-  },
-  "assessed_owner_county": {
-   "value": "KIMBALL JENNIFER A ESTATE OF 1002 S SHEPHERD DR BAYTOWN TX 77520 1002 S SHEPHERD DR LT 2 BLK 7 DANUBINA COURT SEC 2A",
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15"
-  },
-  "appraised_value_county": {
-   "value": 104723.0,
-   "status": "verified",
-   "source": "https://www.hctax.net/property/listings/saledetail?account=0690320070002",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "physical": {
-  "parcel_centroid": {
-   "value": {
-    "lon": -94.956726,
-    "lat": 29.729767
-   },
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
-   "retrieved_at": "2026-12-15"
-  },
-  "lot_sqft_gis": {
-   "value": 7170,
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
-   "retrieved_at": "2026-12-15",
-   "note": "area del poligono (aprox.); compara con HCAD land_ar"
-  },
-  "lot_dimensions_est": {
-   "value": "~62 x 127 ft (rectangulo minimo rotado)",
-   "status": "inferred",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/Parcels/MapServer/0 (HCAD_NUM=0690320070002)",
-   "retrieved_at": "2026-12-15",
-   "note": "aproximacion geometrica, NO es un levantamiento topografico; forma irregular puede engañar"
-  },
-  "fema_effective_zone": {
-   "value": "X (AREA OF MINIMAL FLOOD HAZARD)",
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15",
-   "note": "zona con mayor area dentro del predio (NFHL efectivo)"
-  },
-  "fema_zone_shares": {
-   "value": {
-    "X (AREA OF MINIMAL FLOOD HAZARD)": 100.0
-   },
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15",
-   "note": "% del area del predio por zona"
-  },
-  "fema_sfha_pct": {
-   "value": 0.0,
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "floodway": {
-   "value": "no",
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "floodway_pct": {
-   "value": 0.0,
-   "status": "verified",
-   "source": "FEMA NFHL MapServer layer 28 (hazards.fema.gov)",
-   "retrieved_at": "2026-12-15"
-  },
-  "parcel_city": {
-   "value": "CITY OF BAYTOWN",
-   "status": "verified",
-   "source": "https://www.gis.hctx.net/arcgis/rest/services/HCAD/HCAD_Cities/MapServer/0",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "legal": {
-  "sale_type": {
-   "value": null,
-   "status": "unknown",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "cause_no": {
-   "value": "202375499",
-   "status": "verified",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "judgment_date": {
-   "value": "12/15/2025",
-   "status": "verified",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  },
-  "redemption_or_new_trial_risk": {
-   "value": "Ventana TRCP 329 (2 anios desde la sentencia) sigue abierta hasta 2027-12-15: aplica SOLO si algun demandado fue citado por publicacion (no verificado)",
-   "status": "inferred",
-   "source": "calculo propio sobre lista oficial",
-   "retrieved_at": "2026-12-15",
-   "note": "calculo de fechas; el metodo de citacion esta bloqueado (District Clerk requiere login). Revisar con abogado."
-  },
-  "redemption_note": {
-   "value": "Sin homestead en el roll de HCAD: normalmente el plazo de redencion es corto (confirmar plazo y prima con abogado); si el dueno fuera de edad avanzada/exento por otra via, revisar.",
-   "status": "inferred",
-   "source": "inferido de HCAD jur_exempt",
-   "retrieved_at": "2026-12-15",
-   "note": "No es asesoria legal: attorney review recommended"
-  },
-  "tax_suit_defendants": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://www.hcdistrictclerk.com",
-   "retrieved_at": "2026-12-15",
-   "note": "hcdistrictclerk.com requiere login"
-  },
-  "service_method": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://www.hcdistrictclerk.com",
-   "retrieved_at": "2026-12-15",
-   "note": "hcdistrictclerk.com requiere login"
-  },
-  "bankruptcy": {
-   "value": null,
-   "status": "blocked",
-   "source": "https://pacer.uscourts.gov",
-   "retrieved_at": "2026-12-15",
-   "note": "PACER requiere cuenta"
-  },
-  "legal_summary": {
-   "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
-   "status": "inferred",
-   "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "human_blockers": [
-  {
-   "agent": "legal",
-   "item": "Leer demandados y citacion del cause 202375499 en hcdistrictclerk.com (login)",
-   "why": "requiere login/cuenta"
-  },
-  {
-   "agent": "legal",
-   "item": "Buscar bancarrota de KIMBALL JENNIFER A ESTATE OF (1.0000%) en PACER",
-   "why": "requiere login/cuenta"
-  },
-  {
-   "agent": "reviewer",
-   "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
-   "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
-  }
- ],
- "title": {
-  "rp_hits_grantee": {
-   "value": [
-    "RP-2023-469749 | 12/14/2023 | REL | Grantor: GREEN TREE SERVICING LLC Grantor: MORTGAGE ELECTRONIC REGISTRATION SYSTEMS INC Grantee: KIMBALL JENNIFER L | Comment: SEE INSTRUMENT Related Docs"
-   ],
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  },
-  "rp_hits_grantor": {
-   "value": [],
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  },
-  "rp_type_counts": {
-   "value": {
-    "REL": 1
-   },
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
-   "retrieved_at": "2026-12-15"
-  },
-  "rp_summary": {
-   "value": "1 instruments as grantee, 0 as grantor (index, name 'KIMBALL JENNIFER')",
-   "status": "inferred",
-   "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
-   "retrieved_at": "2026-12-15",
-   "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
-  }
- },
- "valuation": {
-  "value_base": {
-   "value": 104723.0,
-   "status": "inferred",
-   "source": "HCAD real_acct.txt tot_mkt_val",
-   "retrieved_at": "2026-12-15",
-   "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
-  },
-  "value_low": {
-   "value": null,
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "sin comparables no se inventa rango"
-  },
-  "value_high": {
-   "value": null,
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "sin comparables no se inventa rango"
-  },
-  "comps": {
-   "value": [],
-   "status": "unknown",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "no accesibles desde este entorno"
-  },
-  "expected_close_from_ratio": {
-   "value": 53094.56,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
-  },
-  "expected_close_from_premium": {
-   "value": 32192.81,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "apertura x 1.088 (benchmark del playbook)"
-  },
-  "all_in_costs": {
-   "value": {
-    "puja_esperada": 53094.56,
-    "impuestos_que_hereda": 1836.8,
-    "quiet_title_supuesto": 4000,
-    "cierre_supuesto": 1592.84,
-    "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
-   },
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
-  },
-  "all_in_cost_at_expected_close": {
-   "value": 60524.2,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15"
-  },
-  "bid_ceiling": {
-   "value": 75671.46,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
-  },
-  "margin_at_expected_close": {
-   "value": 0.73,
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15",
-   "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
-  },
-  "exit_strategy_used": {
-   "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15"
-  },
-  "improved_warning": {
-   "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
-   "status": "inferred",
-   "source": "calculo propio (scripts/valuation.py)",
-   "retrieved_at": "2026-12-15"
-  }
- },
- "review": {
-  "decision": "BAJA",
-  "rationale": "Casa de 1951 (1,285 sf) en Baytown a nombre de una sucesion (ESTATE OF KIMBALL), fuera de la estrategia de lotes para duplex. Hechos decisivos: dueno fallecido/sucesion con herederos y ocupacion desconocidos, y apertura de $29,589 frente a solo $4,553 de impuestos totales ($3,477 en sentencia), 8.5x, sin explicacion. El techo teorico $75,671 usa el valor HCAD completo; con descuento de 20-30% por estado/ocupacion baja a ~$53-60k, cerca del cierre esperado. Attorney review recommended.",
-  "contradictions": [
-   "Apertura $29,589 vs deuda $4,553 (total) y ~$3,477 en sentencia 2021-2024: 6.5x-8.5x; el registro no explica que otros montos incluye.",
-   "Dueno HCAD 'ESTATE OF' (sucesion) vs liberacion en el indice a 'KIMBALL JENNIFER L' (inicial distinta de 'A'): identidad no confirmada, herederos/ocupacion no verificados.",
-   "Valor HCAD baja de $120,957 a $104,723; el techo $75,671 ignora condicion y ocupacion de la casa (descuento 20-30% no aplicado).",
-   "Cierre esperado por razon $53,095 vs por prima $32,193; sentencia 12/15/2025, TRCP 329 hasta 12/2027, citacion no verificada.",
-   "Cola de impuestos $1,837 cubre solo 2025 + proxy 2026; los anos de Baytown/otras jurisdicciones no confirmados."
+  "human_blockers": [
+    {
+      "agent": "legal",
+      "item": "Leer demandados y citacion del cause 202375499 en hcdistrictclerk.com (login)",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "legal",
+      "item": "Buscar bancarrota de KIMBALL JENNIFER A ESTATE OF (1.0000%) en PACER",
+      "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Leer instrumentos del Clerk por descripcion legal con imagen y confirmar citacion/demandados",
+      "why": "indice por nombre incompleto; imagenes y District Clerk requieren login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagenes RP-2026-135023/135024, 389216/390270, 396710-396713 (Pagan -> Two Track LLC) y N993677 (QCD 1992); confirmar relacion con Kimball y buscar probate/heirship de Jennifer A Kimball",
+      "why": "imagenes de RP y probate/District Clerk requieren cuenta/login"
+    }
   ],
-  "bid_ceiling": 75671.46,
-  "all_in_cost_estimate": 60524.2,
-  "conditions_to_buy": [
-   "Si Miguel quiere revisarla igual: pedir al abogado el estado de la sucesion y el proceso de citacion a herederos",
-   "Confirmar demandados y metodo de citacion (citacion por publicacion = riesgo TRCP 329) en hcdistrictclerk.com (login) y bancarrota en PACER (cause 202375499)",
-   "Leer el indice del Clerk por DESCRIPCION LEGAL (no por nombre) y las imagenes de cada instrumento; el indice por nombre subestima (attorney review recommended)",
-   "Aclarar por que la apertura difiere de la deuda de impuestos en sentencia (costas, honorarios, otras jurisdicciones) en el aviso/ lista del condado (apertura 6x la deuda)",
-   "Verificar ocupacion (casa) y estado por visita exterior",
-   "Pedir estado de cuenta de impuestos actualizado antes de pujar y presupuestar el recibo 2026 (vence 31-ene-2027)",
-   "Confirmar el dia de la venta (lista fisica del Constable en la sala) que la venta no este CANCELADA; el sitio web del condado no muestra cancelaciones"
-  ]
- }
+  "title": {
+    "rp_hits_grantee": {
+      "value": [
+        "(Hallazgo previo descartado: RP-2023-469749 REL Green Tree/MERS -> Kimball Jennifer L = homonima, Baybrook Sec 3 Lt 3 Blk 6, NO es este lote)"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Reemplaza la busqueda por nombre del 2026-12-15 que atribuia por error la fila de otra Jennifer. Same-name risk."
+    },
+    "rp_hits_grantor": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "rp_type_counts": {
+      "value": {
+        "REL": 1
+      },
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
+      "retrieved_at": "2026-12-15"
+    },
+    "rp_summary": {
+      "value": "1 instruments as grantee, 0 as grantor (index, name 'KIMBALL JENNIFER')",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'KIMBALL JENNIFER')",
+      "retrieved_at": "2026-12-15",
+      "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "vesting_deed": {
+      "value": "Ultima escritura a Kimball: N993677 | 12/09/1992 | QCD (quitclaim) | Fuller Roy L -> Kimball Jennifer A | DANUBINA CT Sec 2A Lot 2 Blk 7. Cadena: J711400 (09/26/1984 W/D Pitts Calvin Morgan Est -> Thulis Brian Lee/Charlotte) -> K186385 (09/03/1985 W/D Thulis -> Pitts Calvin Morgan Est) -> K238097 (10/08/1985 -> Pitts John R Jr Tre) -> L386024 (10/19/1987 -> Pitts John Randall Sr) -> [eslabon faltante: Pitts -> Fuller Roy L / Alpha Jennifer] -> N993677 (1992 QCD). Un QCD no garantiza titulo. HCAD 'owner since 06/13/2019' sin escritura en el indice: probablemente orden de probate/affidavit sin indexar por descripcion.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen. Falta la escritura Pitts->Fuller/Alpha; no hay W/D a la sucesion Kimball."
+    },
+    "mortgages": {
+      "value": [
+        "L386025 | 10/19/1987 | D/T Alpha Jennifer + Fuller Roy L -> Pitts John Randall Sr (trustee Lannie Andrew J) DANUBINA CT Lot 2 Blk 7; ASSGN L386026 (Pitts Sr a si mismo); liberacion NO vista en el indice. 39 anios: probablemente prescrita (Tex. CPRC 16.035; no concluyo 'extinguida').",
+        "J711401 | 09/26/1984 | D/T Thulis -> Pitts Calvin Morgan Est: liberada por K186386 (09/03/1985 REL).",
+        "Sin D/T a nombre de Jennifer A Kimball sobre Lot 2. RP-2023-469749 (12/14/2023 REL Green Tree/MERS -> Kimball Jennifer L) y D/T 20140542398 pertenecen a BAYBROOK Sec 3 Lt 3 Blk 6: HOMONIMA (Jennifer L), NO atribuir. D/T de 1976-1980 de Jennifer Ann Kimball son de otros lotes (Scott W, Whiting H, Jones, Arlington Hts)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen."
+    },
+    "liens_federal": {
+      "value": [
+        "H977471 | 06/06/1983 | T/L (tax lien) | Kimball Jennifer A et al + Kimball Reuben K Jr -> IRS (sin descripcion legal) | LIBERADA: J381652 | 02/23/1984 | REL IRS -> Kimball Jennifer A et al/Reuben K Jr (visto solo en indice). Anterior a la compra de 1992 y liberado: no afecta al lote (inferido)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Identidad: Jennifer A/Ann Kimball + Reuben K Jr (Baytown/Houston); confirmada solo por nombre. No hay lien federal posterior a 1984."
+    },
+    "liens_city_county": {
+      "value": [
+        "M740412 | 07/26/1990 | A/J | City of Baytown -> Kimball Jennifer A et al + Kimball Reuben Jack (sin descripcion) | LIBERADO: R190829 | 12/15/1994 | REL City of Baytown et al -> Kimball Jennifer A/Reuben Jack (solo indice). A/J 1990 anterior; liberado.",
+        "H068429 | 07/27/1981 | A/J Earl McMillian Inc -> A-1 Home Imprmt Cntr, Kimball Jack, Kimball Jennifer: sin liberacion vista, 45 anios, anterior a 1992 (inferido: prescrito/caducado, no concluido)"
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin liens municipales/county posteriores a 1994 sobre el lote ni contra Jennifer A Kimball."
+    },
+    "tax_lender_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin CONT/ASSGN de prestamistas de impuestos vistos sobre Lot 2 Blk 7 (los ASSGN 2026 son de Pagan a Two Track, ver owner_deceased_heirs)."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin lis pendens, HOA ni mechanic's liens sobre Lot 2 Blk 7 Danubina Court Sec 2A (busqueda con 'DANUBINA COURT', 'DANUBINA CT' y 'DANUBINA COURTS'). V301229 LIEN Kimball Jennifer R -> Osman Shafie (2001) es de otra Jennifer (R), NO atribuido."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin LIEN de AG Texas contra Kimball Jennifer A."
+    },
+    "restrictions": {
+      "value": "No se ubicaron RESTR de Danubina Court Sec 2A en el indice por descripcion.",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Casa de 1951, lote 7,425 sf: pendiente revisar restricciones y plat con titulo."
+    },
+    "tdhca_status": {
+      "value": "N/A: HCAD A1, casa de 1951 de 1,285 sf (fija). No se consulto TDHCA.",
+      "status": "inferred",
+      "source": "intake.hcad_state_class A1",
+      "retrieved_at": "2026-12-17",
+      "note": null
+    },
+    "owner_deceased_heirs": {
+      "value": "HCAD: 'KIMBALL JENNIFER A ESTATE OF'. HALLAZGO CLAVE: en 2026 cuatro personas con apellido PAGAN (Jamie Renee 04/09/2026 RP-2026-135023/135024; John Christopher Jr 09/25/2026 RP-2026-389216/390270; Tara Michelle 09/30/2026 RP-2026-396710/396711; Travis Michael 09/30/2026 RP-2026-396712/396713) otorgaron a TWO TRACK LLC un W/D y un ASSGN cada uno sobre Danubina Court Sec 2A Lot 2 Blk 7. Probable cesion de interes de herederos de la sucesion (y de derechos de redencion/excedente); la relacion Pagan-Kimball no se prueba en el indice. No se vio PROB ni AFFT heirship de Jennifer A Kimball con ese nombre; la causa 202375499 es de 2023: los herederos Pagan/Two Track pudieron NO ser demandados.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Two Track LLC puede ser parte interesada: si es sucesora de heredero, tiene derecho de redencion (Tax Code 34.21; 6 meses en no-homestead segun la ley, confirmar) y puede impugnar citacion. Probate/heirship requiere login en District Clerk / Probate."
+    },
+    "title_summary": {
+      "value": "Casa S Shepherd Dr, Lt 2 Blk 7 Danubina Court 2A. Titulo record a Jennifer A Kimball por QCD de 1992 (N993677, eslabon previo incompleto). Liens viejos IRS (1983) y City of Baytown A/J (1990) liberados (indice). D/T 1987 de Pitts (L386025) sin liberacion (39 anios). Hit del record original (REL 2023) era de Jennifer L en Baybrook: HOMONIMA. NOVEDAD: 8 instrumentos de 2026 (W/D+ASSGN de 4 Pagan -> Two Track LLC) sobre el lote: terceros con interes aparente en el predio no nombrados en HCAD; posibles herederos/cesionarios. Sin lis pendens, HOA, child support. Quiet title casi seguro.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal DANUBINA COURT/CT Sec 2A Lot 2 Blk 7; nombre KIMBALL JENNIFER A/ANN; KIMBALL REUBEN; TWO TRACK LLC; PAGAN)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen."
+    }
+  },
+  "valuation": {
+    "value_base": {
+      "value": 104723.0,
+      "status": "inferred",
+      "source": "HCAD real_acct.txt tot_mkt_val",
+      "retrieved_at": "2026-12-15",
+      "note": "Valor de mercado HCAD 2026 como proxy; NO hay comparables (Texas no publica precios de venta)."
+    },
+    "value_low": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "value_high": {
+      "value": null,
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "sin comparables no se inventa rango"
+    },
+    "comps": {
+      "value": [],
+      "status": "unknown",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "no accesibles desde este entorno"
+    },
+    "expected_close_from_ratio": {
+      "value": 53094.56,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "valor HCAD x 0.507 (mediana cierre/valor de 14 lotes del 04/08/2026)"
+    },
+    "expected_close_from_premium": {
+      "value": 32192.81,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "apertura x 1.088 (benchmark del playbook)"
+    },
+    "all_in_costs": {
+      "value": {
+        "puja_esperada": 53094.56,
+        "impuestos_que_hereda": 1836.8,
+        "quiet_title_supuesto": 4000,
+        "cierre_supuesto": 1592.84,
+        "liens_que_sobreviven": "NO CUANTIFICADO (indice del Clerk sin leer)"
+      },
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "impuestos: buyer_tax_tail_estimate (inferred); quiet title y cierre son SUPUESTOS editables en params.json"
+    },
+    "all_in_cost_at_expected_close": {
+      "value": 60524.2,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "bid_ceiling": {
+      "value": 75671.46,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "(valor/(1+0.25) - impuestos - quiet title)/(1+cierre); margen = retorno sobre costo; salida REVENTA al valor HCAD"
+    },
+    "margin_at_expected_close": {
+      "value": 0.73,
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15",
+      "note": "retorno sobre costo total si se gana a la puja esperada y se revende al valor HCAD"
+    },
+    "exit_strategy_used": {
+      "value": "resale (duplex NO evaluado: faltan costo de construccion, zonificacion/restricciones y topografia)",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    },
+    "improved_warning": {
+      "value": "Propiedad con mejoras: el valor HCAD no refleja deterioro/ocupacion; revender al valor HCAD es optimista sin inspeccion.",
+      "status": "inferred",
+      "source": "calculo propio (scripts/valuation.py)",
+      "retrieved_at": "2026-12-15"
+    }
+  },
+  "review": {
+    "decision": "BAJA",
+    "rationale": "Casa de 1951 (1,285 sf) en Baytown, fuera de la estrategia de lotes; se juzga como reventa/rehab y no pasa. Hecho 1: cuatro Pagan otorgaron 8 instrumentos (W/D + ASSGN) a Two Track LLC en 2026 (abril-septiembre), posteriores a la sentencia del 12/15/2025, sobre un predio cuyo dueno HCAD es una sucesion: hay herederos/cesionarios con derecho de redencion y de impugnar la citacion (TRCP 329 hasta 2027-12-15) que posiblemente no fueron demandados. Hecho 2: la cadena tiene un hueco (Pitts -> Fuller/Alpha), el vesting es un QCD de 1992 y el owner_since 2019 de HCAD no tiene escritura en el indice. Con descuento de 20-30% el techo baja de $75,671 a ~$51-59k frente a una apertura de $29,589 (8.5x la deuda de $4,553) sin explicar; el margen no compensa el riesgo. Attorney review recommended.",
+    "contradictions": [
+      "Escrituras 2026 de cuatro Pagan a Two Track LLC (RP-2026-135023/135024, 389216/390270, 396710-396713) son posteriores a la sentencia 12/15/2025 y a la causa 202375499 (2023): demandado/dueno de sentencia (sucesion Kimball) vs terceros con interes aparente no demandados; el modelo de costos ni lo menciona.",
+      "Modelo pone liens_que_sobreviven en cero/no cuantificado, pero title lista D/T 1987 de Pitts (L386025) sin liberacion y A/J 1981 Earl McMillian (H068429) sin liberacion: banderas probablemente prescritas, no cuantificadas; no se pueden atribuir ni descartar con indice.",
+      "HCAD owner_since 06/13/2019 sin escritura en el indice vs vesting QCD 1992 (N993677) con eslabon faltante Pitts -> Fuller/Alpha: la cadena no cierra.",
+      "Apertura $29,589 vs deuda $4,553 total ($3,477 en sentencia 2021-2024): 6.5x-8.5x, sin explicar.",
+      "Cierre esperado por razon $53,095 vs por prima $32,193 y techo $75,671 al valor HCAD completo ($104,723, baja desde $120,957): sin descuento por estado/ocupacion, el techo real seria ~$51-59k.",
+      "El review previo hablaba de una liberacion 'Kimball Jennifer L': ya descartada en title (homonima en Baybrook); no usar."
+    ],
+    "conditions_to_buy": [
+      "No avanzar salvo que un abogado confirme en la sentencia del cause 202375499 quienes fueron demandados (herederos, Pagan, Two Track) y el metodo de citacion; bancarrota en PACER (attorney review recommended)",
+      "Leer imagenes de los 8 instrumentos Pagan -> Two Track LLC y N993677 (QCD 1992); buscar probate/heirship de Jennifer A Kimball",
+      "Obtener titulo/abogado para el hueco Pitts -> Fuller/Alpha y el D/T L386025 sin liberacion",
+      "Explicar apertura $29,589 vs deuda $4,553 con el aviso/lista del condado",
+      "Visita exterior para ocupacion y estado; cotizacion de rehab; valorar con descuento 20-30% sobre HCAD (apertura no es tope)",
+      "Estado de cuenta de impuestos actualizado y presupuesto del recibo 2026 (vence 31-ene-2027)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
+    ],
+    "bid_ceiling": 75671.46,
+    "all_in_cost_estimate": 60524.2
+  }
 }

@@ -323,10 +323,17 @@
       "note": "PACER requiere cuenta"
     },
     "legal_summary": {
-      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review.",
+      "value": "Sentencia y tipo de venta leidos del condado; demandados, citacion y bancarrota NO verificados (bloqueados). Flag for attorney review. Busqueda publica del cause sin resultados (17-dic-2026).",
       "status": "inferred",
       "source": "https://www.hctax.net/Property/listings/taxsalelisting (lista oficial del condado)",
       "retrieved_at": "2026-12-15"
+    },
+    "hoa_or_other_litigation": {
+      "value": null,
+      "status": "unknown",
+      "source": "busqueda publica web sin resultados; District Clerk bloqueado (login)",
+      "retrieved_at": "2026-12-17",
+      "note": "No verificado; revisar titulo y District Clerk"
     }
   },
   "human_blockers": [
@@ -339,6 +346,16 @@
       "agent": "legal",
       "item": "Buscar bancarrota de BERNABE JUAN CARLOS (1.0000%) en PACER",
       "why": "requiere login/cuenta"
+    },
+    {
+      "agent": "title",
+      "item": "Leer imagenes: RP-2021-194698, RP-2021-530657 (CORREC), RP-2024-73810 (AFFT), 20060079462 (D/T Accredited) y RP-2021-103068 (CONT TaxCore) para saldo/liberacion y ver si Bernabe es el mismo 'Bernabe Carlos'",
+      "why": "imagenes de RP requieren cuenta/pago en el Clerk"
+    },
+    {
+      "agent": "reviewer",
+      "item": "Obtener la sentencia del cause 202202252 (anios en sentencia, demandados) y explicar apertura $170,455 vs deuda $14,991",
+      "why": "el condado no lista los anios; District Clerk requiere login"
     }
   ],
   "title": {
@@ -406,6 +423,94 @@
       "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (grantee/grantor name search 'BERNABE JUAN')",
       "retrieved_at": "2026-12-15",
       "note": "Name search only; identity not confirmed (same-name risk); index only, no images; other spellings/entities not searched; verify with legal-description search."
+    },
+    "vesting_deed": {
+      "value": "RP-2021-194698 | 04/12/2021 | W/D | Saucedo Edmundo -> 'Bernabe Carlos' | COCO ESTATES Abstract 585 Tract 29. Corregida por RP-2021-530657 | 09/16/2021 | CORREC | Saucedo Betty Maritza + Saucedo Edmundo -> Bernabe Juan Carlos (MCCANN W Abstract 585, 2.3463 ac). HCAD fecha 04/09/2021 y cita 2021-RP-2021-530657; el indice da 04/12/2021 (deed) y 09/16/2021 (correction). Titular de record = Bernabe Juan Carlos, igual al dueno gravado (nombre completo coincide; el 'Jr' aparece en otras filas). Cadena previa: Y526467 (06/08/2005 W/D McGee James G -> Saucedo Edmundo).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen. Hay que leer ambas imagenes para confirmar que la correccion da el titulo pleno a Juan Carlos y si Betty Saucedo (conyuge) firmo."
+    },
+    "mortgages": {
+      "value": [
+        "Y526469 | 06/08/2005 | D/T Saucedo Edmundo -> LMN Mtg Fund I (trustee Black Thomas E Jr) Tract 29 | LIBERADA: RP-2017-467924 | 10/25/2017 | REL LMN Investors Inc/LMN Mortgage Fund I -> Saucedo Edmundo (MCCANN W Abstract 585, 2.3463) y Z460464 (2006, REL LMN, sin tramo); 20100399785 APPT y 20110485379 L/P LMN->Saucedo de 2010-2011 (codigo L/P no confirmado)",
+        "20060079462 | 09/27/2006 | D/T Saucedo Edmundo -> Accredited Home Lenders Inc (trustee Black Thomas E Jr) Tract 29 | liberacion NO vista con descripcion; posible 20130349090 (07/12/2013 REL MERS -> Saucedo Edmundo, sin descripcion; 20120263150 MODIF Infinity Loan Servicing) - NO vinculado con certeza.",
+        "Tras 04/2021: ningun D/T de Bernabe sobre Tract 29 en el indice (el D/T RP-2023-149554 es de Woodland Baptist Lot 5, otra propiedad)."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen."
+    },
+    "liens_federal": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin IRS/DOJ/estado sobre Tract 29 ni contra Bernabe Juan Carlos (27 filas, <200). No se vieron T/L ni NOTICE de lien federal. Los P/A (American Surety Co / Carmichael) son poderes de fianza de JCB Bail Bonds, no liens, y son sobre otras cosas."
+    },
+    "liens_city_county": {
+      "value": [
+        "Posibles A/J contra el dueno anterior SAUCEDO EDMUNDO (homonimo posible: 'Edmundo C'): 20090494800/20090494801 (10/30/2009, City of Houston/Greater East End Mgmt Dist/HISD/HC... A/J, sin descripcion: del este de Houston, probablemente OTRA propiedad), 20100186607 y 20130550500 (Mustang Machinery A/J), 20100360230 (Ready Cable), 2018-147157 (Greater East End Mgmt District). Atribucion a Tract 29 NO confirmada; un A/J inscrito mientras Saucedo fue dueno (2005-2021) se adheriria al lote si fue el mismo Saucedo."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Same-name risk: confirmar identidad (segundo nombre, domicilio) antes de atribuir. Si Saucedo era parte de la demanda de impuestos, estos A/J se extinguirian con la venta; si no, sobreviven."
+    },
+    "tax_lender_liens": {
+      "value": [
+        "RP-2019-324179 | 07/26/2019 | CONT Saucedo Betty + Edmundo -> TaxCore Lending LLC (Tract 29); ASSGN 2019-412703/412704 (09/17/2019)",
+        "RP-2019-575883 | 12/31/2019 | CONT -> TaxCore; ASSGN RP-2020-26018/26019 (01/21/2020)",
+        "RP-2021-103068 | 03/01/2021 | CONT -> TaxCore Lending LLC; ASSGN RP-2021-131929/131930 (03/15/2021 Waller ISD + otros -> TaxCore)",
+        "Liberacion de TaxCore: NO vista en el indice (se busco por descripcion y como grantee Saucedo); la venta a Bernabe del 04/12/2021 sugiere pago al cierre, sin prueba."
+      ],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Gravamen de transferencia (Tax Code 32.06) de Taxcore pudo pagarse al cierre de abril 2021 pero no hay REL en el indice. Si sigue abierto y Taxcore no fue demandado, puede sobrevivir. Leer imagenes."
+    },
+    "liens_hoa_lispendens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin lis pendens, HOA ni mechanic's liens sobre Tract 29 / Abst 585. AFFT RP-2024-73810 (03/04/2024) firmado por Bernabe Juan Carlos sobre COCO ESTATES Tract 29, 'Grantee: SEE INSTRUMENT' (contenido sin leer: puede ser affidavit de hechos/estado de la propiedad o de sucesion). Los 'L/P' de 2020 de Bernabe (Liberty Heights, Houston Harbor, Fidelity) son de otras propiedades."
+    },
+    "child_support_liens": {
+      "value": [],
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Sin LIEN de AG Texas contra Bernabe Juan Carlos."
+    },
+    "restrictions": {
+      "value": "No se encontraron restricciones de COCO ESTATES (unrestricted reserve 'U/R' en HCAD). Sin RESTR vistos en el indice para Tract 29.",
+      "status": "unknown",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Tract/acreage en Waller ISD; revisar plat y posible ordenanza/uso del suelo en fisico-riesgo."
+    },
+    "tdhca_status": {
+      "value": "HCAD clase A1 con mejoras de 2002 y 2015 (casa grande 11,783 sf). Casa fija; no se confirma 'casa movil'. No se consulto TDHCA.",
+      "status": "inferred",
+      "source": "intake.hcad_buildings",
+      "retrieved_at": "2026-12-17",
+      "note": null
+    },
+    "owner_deceased_heirs": {
+      "value": "Sin indicios de fallecimiento: ni 'ESTATE OF' en HCAD ni PROB/AFFT de heirship en el indice. Bernabe Juan Carlos Jr es activo (P/A 2026 de JCB Bail Bonds).",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Probate de Harris requiere login; no se verifico."
+    },
+    "title_summary": {
+      "value": "Dueno gravado Juan Carlos Bernabe (vesting RP-2021-194698 + CORREC RP-2021-530657, 2021, de Saucedo). Mortgage LMN liberado (2017); D/T Accredited 2006 y CONT TaxCore 2019-2021 sin liberacion vista. Sin liens federales/HOA/lis pendens/child support en el lote. Riesgo: A/J contra Saucedo (dueno anterior) no atribuido; prestamos de impuestos de TaxCore sin REL. Avisar: AFFT 2024-73810 del dueno sobre el lote sin leer. Homonimos: 17 grantee/10 grantor de Bernabe Juan Carlos(Jr) incluyen otros inmuebles, no atribuidos.",
+      "status": "inferred",
+      "source": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx (descripcion legal COCO ESTATES Tract 29 / Abstract 585 W McCann 2.3463 ac; nombre BERNABE JUAN CARLOS / CARLOS JR; SAUCEDO EDMUNDO; TAXCORE LENDING)",
+      "retrieved_at": "2026-12-17",
+      "note": "Solo indice del Clerk (sin imagenes); nada leido en imagen."
     }
   },
   "valuation": {
@@ -499,24 +604,26 @@
   },
   "review": {
     "decision": "VIGILAR",
-    "rationale": "Propiedad de 2.3 acres con casa de 11,783 sf en Cypress (no incorporado) valuada $1,423,180, fuera de la estrategia de lotes y de alto capital. Hechos decisivos: la apertura $170,455 es 11x la deuda $14,991 (anios en sentencia desconocidos) y el titulo por nombre, con 27 filas de un dueno con muchas operaciones (fianzas JCB Bail Bonds, L/P, NOTICE), solo permite atribuir con certeza CORREC 2021-530657 y AFFT 2024-73810 a este predio. Legal bloqueado; ocupacion y redencion probables en inmueble de este valor. Attorney review recommended.",
-    "bid_ceiling": 1086944.89,
-    "all_in_cost_estimate": 762189.59,
+    "rationale": "Propiedad de 2.3 acres con casa de ~11,783 sf valuada $1.42M en Cypress; esta fuera de la estrategia de lotes y es de capital muy alto, asi que se juzga como reventa/rehab. Hecho 1: la apertura $170,455 es 11x la deuda visible $14,991, los anios de la sentencia son desconocidos (la cola de impuestos es solo cota superior) y hay banderas sin cuantificar que el modelo pone en cero (D/T Accredited 2006 y prestamos TaxCore 2019-2021 sin liberacion, A/J contra el dueno anterior Saucedo sin atribuir). Hecho 2: el techo $1,086,945 sale de extrapolar la razon de lotes (0.507) a un inmueble de $1.4M, mientras la prima sobre apertura da ~$185k; con 20-30% de descuento el techo seguiria en ~$750-870k, sin utilidad practica. Legal bloqueado; ocupacion y redencion probables. Attorney review recommended.",
     "contradictions": [
-      "Apertura $170,455 vs deuda $14,991: diferencia sin explicar (otras jurisdicciones/costas).",
-      "Impuesto 2025 $9,199 vs $2,277 en 2024: salto, posible mejora nueva (casa de 11,783 sf de 2015) o perdida de exencion.",
-      "Area: hoja 8,405 sf vs edificios 11,783+1,330 = 13,113 sf.",
-      "Cierre esperado $721,552 (ratio de lotes 0.507) y techo $1,086,945 son extrapolaciones de lotes a una propiedad de $1.4M; no confiables.",
-      "AFFT RP-2024-73810 (03/04/2024, desc COCO ESTATES Tract 29) sin leer; contenido desconocido. Taxes_in_judgment desconocido, cola de impuestos no separable."
+      "Cierre esperado por razon $721,552 vs por prima sobre apertura $185,455: diferencia de casi 4x; el techo $1,086,945 y all_in $762,190 no son confiables (extrapolacion de lotes a casa de $1.4M, sin descuento por estado/ocupacion).",
+      "Modelo de costos supone liens en cero, pero title lista D/T Accredited (20060079462) sin liberacion vinculada, prestamos TaxCore (2019-2021) sin REL y A/J contra Saucedo (dueno 2005-2021) no atribuidos: banderas sin precio, posibles sobrevivientes si no fueron demandados.",
+      "Apertura $170,455 vs deuda $14,991 (11x): sin explicar; taxes_in_judgment desconocido, asi que la cola $14,991 (todos los anios) es cota superior y no separa post-judgment.",
+      "Impuesto 2025 $9,199 vs $2,277 en 2024: salto ~4x (mejora de 11,783 sf de 2015 nueva en roll o perdida de exencion).",
+      "Area: building_sqft 8,405 vs edificios 11,783 + 1,330 = 13,113 sf; lote HCAD 102,204 vs GIS 101,868 (coherente).",
+      "HCAD owner_since 04/09/2021 y deed '2021-RP-2021-530657' vs indice: deed 04/12/2021 (RP-2021-194698) y CORREC 09/16/2021; vesting depende de una correccion sin leer (firma de la conyuge Saucedo). AFFT RP-2024-73810 del dueno sobre el lote sin leer.",
+      "Dueno con alto volumen de operaciones y fianzas (JCB Bail Bonds): riesgo de liens/judgments por nombre 'Jr/Sr' no atribuidos; identidad no confirmada."
     ],
     "conditions_to_buy": [
-      "Leer AFFT RP-2024-73810 y CORREC RP-2021-530657 (imagenes)",
-      "Explicar apertura $170,455 vs deuda $14,991",
-      "Capital elevado: solo avanzar con attorney review y visita al sitio",
-      "Confirmar el dia de la venta que no este cancelada (el sitio web del condado no muestra cancelaciones; pedir la lista fisica del Constable)",
-      "Leer por descripcion legal (no por nombre) el indice del Clerk con imagenes: el indice por nombre subestima; attorney review recommended",
-      "Confirmar demandados, metodo de citacion y bancarrota (District Clerk login / PACER)",
-      "Estado de cuenta de impuestos actualizado antes de pujar; visita al sitio para ocupacion y estado (casa: fuera de la estrategia de lotes, juzgar como reventa/rehab con descuento 20-30% sobre HCAD)"
-    ]
+      "Obtener la sentencia del cause 202202252: anios incluidos, demandados (Saucedo, TaxCore, Accredited) y metodo de citacion; bancarrota en PACER (attorney review recommended)",
+      "Explicar apertura $170,455 vs deuda $14,991 con el aviso/lista del condado",
+      "Leer imagenes: AFFT RP-2024-73810, CORREC RP-2021-530657, RP-2021-194698, 20060079462 (D/T Accredited) y CONT RP-2021-103068 (TaxCore); pedir carta de saldo/liberacion",
+      "Visita al sitio para ocupacion (casa de 11,783 sf) y estado; cotizacion de rehab y avaluo/comps reales; valorar con descuento 20-30% sobre HCAD",
+      "Verificar capital requerido y plan de salida: la apertura no es tope; no usar el techo del modelo",
+      "Estado de cuenta de impuestos actualizado y presupuesto del recibo 2026 (vence 31-ene-2027)",
+      "Confirmar el día de la venta (2027-01-05) que no esté cancelada: el sitio web del condado no muestra el estado, solo las listas de la sala"
+    ],
+    "bid_ceiling": 1086944.89,
+    "all_in_cost_estimate": 762189.59
   }
 }
