@@ -160,48 +160,48 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
+      "retrieved_at": "2026-12-17",
+      "note": "statement as of 12/17/2026"
     },
     "total_due_all_years": {
       "value": 7479.55,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "taxes_in_judgment": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "el condado no lista los anios incluidos en la sentencia"
     },
     "post_judgment_taxes": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "sin anios de sentencia no se puede separar"
     },
     "current_year_estimate": {
       "value": 1744.1,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "JOHNSON & STARR 3432 GREYSTONE DR STE 200 AUSTIN TX 78731 20019 STERLING MEADOW CT LT 2 BLK 6 CROSS CREEK SEC 1",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1232240060002",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "appraised_value_county": {
       "value": 273666.0,

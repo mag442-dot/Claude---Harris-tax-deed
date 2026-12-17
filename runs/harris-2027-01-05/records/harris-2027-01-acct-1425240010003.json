@@ -147,54 +147,54 @@
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
+      "retrieved_at": "2026-12-17",
+      "note": "statement as of 12/17/2026"
     },
     "total_due_all_years": {
       "value": 3917.7,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "taxes_in_judgment": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "el condado no lista los anios incluidos en la sentencia"
     },
     "post_judgment_taxes": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "sin anios de sentencia no se puede separar"
     },
     "current_year_estimate": {
       "value": 1414.44,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "ESPLORA DEVELOPMENT LLC 3 SUGAR CREEK CENTER BLVD STE 140 SUGAR LAND TX 77478 BUCK ST LT 3 BLK 1 BUCK RESIDENCE",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "appraised_value_county": {
       "value": 66555.0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=1425240010003",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     }
   },
   "physical": {

@@ -132,62 +132,62 @@
       "value": [
         {
           "year": 2025,
-          "tax": 51721.73,
-          "penalties_interest": 11895.99,
+          "tax": 48151.54,
+          "penalties_interest": 11074.85,
           "collection_penalty": 0.0,
-          "total": 63617.72
+          "total": 59226.39
         }
       ],
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15",
-      "note": "statement as of 12/15/2026"
+      "retrieved_at": "2026-12-17",
+      "note": "statement as of 12/17/2026"
     },
     "total_due_all_years": {
-      "value": 63617.72,
+      "value": 59226.39,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "taxes_in_judgment": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "el condado no lista los anios incluidos en la sentencia"
     },
     "post_judgment_taxes": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "sin anios de sentencia no se puede separar"
     },
     "current_year_estimate": {
-      "value": 51721.73,
+      "value": 48151.54,
       "status": "inferred",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "base tax of 2025 as proxy for the 2026 bill (due 31 Jan); penalties not included"
     },
     "buyer_tax_tail_estimate": {
       "value": null,
       "status": "unknown",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15",
+      "retrieved_at": "2026-12-17",
       "note": "post-judgment years (statement totals incl. penalties) + current-year proxy; excludes later-year penalties and any account of other jurisdictions"
     },
     "assessed_owner_county": {
       "value": "PELICAN REEF SEABROOK TX LLC PO BOX 495 MOUND MN 55364 3802 NASA ROAD 1 89 TRS 18C 18F & 19 ABST 52 R MORRIS",
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     },
     "appraised_value_county": {
       "value": 5401503.0,
       "status": "verified",
       "source": "https://www.hctax.net/property/listings/saledetail?account=0410080080024",
-      "retrieved_at": "2026-12-15"
+      "retrieved_at": "2026-12-17"
     }
   },
   "physical": {
