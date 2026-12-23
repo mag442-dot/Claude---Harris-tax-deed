@@ -131,6 +131,20 @@
       "status": "verified",
       "source": "https://download.hcad.org/data/CAMA/2026/Real_acct_owner.zip#real_acct.txt",
       "retrieved_at": "2026-12-15"
+    },
+    "county_image_id": {
+      "value": "31523",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting",
+      "retrieved_at": "2026-12-23",
+      "note": "foto aerea del condado (verificada que existe el 2026-12-23 desde el navegador); archivo JPEG no descargado porque hctax.net no esta permitido en la red de la nube"
+    },
+    "county_image_url": {
+      "value": "https://www.hctax.net/Property/listings/image?id=31523",
+      "status": "verified",
+      "source": "https://www.hctax.net/Property/listings/taxsalelisting",
+      "retrieved_at": "2026-12-23",
+      "note": "foto aerea del condado (verificada que existe el 2026-12-23 desde el navegador); archivo JPEG no descargado porque hctax.net no esta permitido en la red de la nube"
     }
   },
   "tax": {
